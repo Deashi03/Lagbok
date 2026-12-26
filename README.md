@@ -224,3 +224,7 @@ Läsaren har en enda innehållsknapp, utan föregående/nästa länkar eller ver
 - Tar bort specialbyggd sifferpanel, extra `:`/`Gå`-rader, inbyggda sökknappar, fokusbryggor och automatisk växling till numeriskt tangentbord. Sök med iOS ordinarie Retur/Sök.
 - Behåller övriga nyheter från 1.7: registrerade lagsmeknamn och förbättrade juridiska hänvisningar. Ingen särskild Desktop-ändring behövs.
 - Ny version och serviceworker-cache för att befintliga iPhone-installationer ska få uppdateringen.
+
+## Version 1.7.5
+- Toppraden (version, sök och meny) är skarp igen i appen på iPhones hemskärm. iOS 26 och senare lägger en egen oskärpa under statusfältet om inte ett fast fält med täckande bakgrund ligger överst; toppfältet är nu ett sådant (`position:sticky`).
+- Ny version och serviceworker-cache så att befintliga installationer får uppdateringen. Appen behöver inte läggas till på nytt.
