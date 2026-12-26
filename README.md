@@ -228,3 +228,10 @@ Läsaren har en enda innehållsknapp, utan föregående/nästa länkar eller ver
 ## Version 1.7.5
 - Toppraden (version, sök och meny) är skarp igen i appen på iPhones hemskärm. iOS 26 och senare lägger en egen oskärpa under statusfältet om inte ett fast fält med täckande bakgrund ligger överst; toppfältet är nu ett sådant (`position:sticky`).
 - Ny version och serviceworker-cache så att befintliga installationer får uppdateringen. Appen behöver inte läggas till på nytt.
+
+## Version 1.7.6
+- **Rätt lydelse från första dagen:** när en ny lydelse träder i kraft visas den direkt, även när Riksdagens text inte anger att den gamla upphör. Den gamla ligger hopfälld som "Tidigare lydelse". Tidigare låg den gamla kvar som gällande, t.ex. i 4 kap. lagen om verksamhet med bostadskrediter efter den 20 november 2026.
+- **Ny lagdata från riksdagen.se:** 49 nya författningar, och tre upphävda är borttagna (de antecknas i `data/excluded.json`).
+- **Rättad tolkning av källan:** korta författningar delas inte längre vid en rad som råkar börja med ett paragrafnummer, paragrafer och rubriker som saknar ankare i källan (t.ex. 1 kap. 4 § vapenlagen) visas för sig, och författningar som ännu inte trätt i kraft visas som kommande. "Ny beteckning" räknas som att den gamla paragrafen upphör.
+- **Lydelse vid datum** använder datumen i källan när en ersatt lydelse sparas, inte importdagen. Ändringar som bara beror på tolkningen loggas inte som lagändringar.
+- **Granskningen** godtar det som har löpt ut sedan senaste importen, så att den inte blir röd bara för att ett datum passerar.

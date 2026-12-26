@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated": "2026-10-27T01:21:40+00:00",
+  "generated": "2026-12-26T17:46:54+00:00",
   "source": "Sveriges riksdag, Riksdagens öppna data",
   "laws": [
     {
@@ -2406,7 +2406,7 @@
       "aliases": [
         "KsL"
       ],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om förbud mot könsstympning av kvinnor och oskuldsingrepp på kvinnor",
       "section": "balkar",
       "parent": "1962:700"
@@ -2506,7 +2506,7 @@
       "name": "Förordningen om viss underrättelseskyldighet för Kriminalvården",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om viss underrättelseskyldighet för kriminalvården",
       "section": "balkar",
       "anchor": "2025:1053"
@@ -4966,7 +4966,7 @@
       "name": "Förordningen om undantag från vissa bestämmelser om sjukpenning med anledning av sjukdomen covid-19",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om undantag från vissa bestämmelser om sjukpenning med anledning av sjukdomen covid-19",
       "section": "balkar",
       "anchor": "2010:110"
@@ -5040,6 +5040,87 @@
       "check": "lag om införande av socialförsäkringsbalken",
       "section": "balkar",
       "parent": "2010:110"
+    },
+    {
+      "sfs": "2025:278",
+      "name": "Förordningen om tillämpning av den nordiska konventionen om social trygghet",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om tillämpning av den nordiska konventionen om social trygghet",
+      "section": "balkar",
+      "articleChapter": "K",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1871",
+      "name": "Förordningen om balanstal för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om balanstal för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1870",
+      "name": "Förordningen om inkomstbasbelopp för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om inkomstbasbelopp för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1872",
+      "name": "Förordningen om inkomstindex för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om inkomstindex för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1922",
+      "name": "Förordningen om ränta vid betalningsskyldighet för underhållsstöd för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta vid betalningsskyldighet för underhållsstöd för år 2027",
+      "section": "balkar",
+      "anchor": "2010:110"
+    },
+    {
+      "sfs": "2026:1865",
+      "name": "Förordningen om urbant avloppsvatten",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om urbant avloppsvatten",
+      "section": "balkar",
+      "anchor": "1998:808"
+    },
+    {
+      "sfs": "2013:391",
+      "name": "Förordningen om Domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
+      "section": "balkar",
+      "anchor": "2016:188"
+    },
+    {
+      "sfs": "2014:19",
+      "name": "Förordningen om formulär vid distansavtal och avtal utanför affärslokaler",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om formulär vid distansavtal och avtal utanför affärslokaler",
+      "section": "balkar",
+      "anchor": "2005:59"
     },
     {
       "sfs": "2014:322",
@@ -5560,7 +5641,7 @@
       "name": "Lagen om förverkande av alkohol m.m.",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om förverkande av alkohol m m",
       "section": "process"
     },
@@ -6073,6 +6154,24 @@
       "parent": "1942:740"
     },
     {
+      "sfs": "2026:2191",
+      "name": "Lagen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag med kompletterande bestämmelser till eu s förordning om överföring av straffrättsliga förfaranden",
+      "section": "process"
+    },
+    {
+      "sfs": "2026:2163",
+      "name": "Lagen om domstolar och domare",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om domstolar och domare",
+      "section": "process"
+    },
+    {
       "sfs": "1979:197",
       "name": "Bötesverkställighetsförordningen",
       "type": "förordning",
@@ -6131,6 +6230,16 @@
       "check": "förordning med kompletterande bestämmelser till eu s förordning om ömsesidigt erkännande av beslut om frysning och beslut om förverkande",
       "section": "process",
       "anchor": "2020:968"
+    },
+    {
+      "sfs": "2026:2202",
+      "name": "Förordningen med kompletterande bestämmelser till EU:s förordning om överföring av straffrättsliga förfaranden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning med kompletterande bestämmelser till eu s förordning om överföring av straffrättsliga förfaranden",
+      "section": "process",
+      "anchor": "2026:2191"
     },
     {
       "sfs": "1979:163",
@@ -6235,15 +6344,6 @@
       "check": "förordning om den tekniska lösningen för åtkomst till det decentraliserade it-systemet i enlighet med eu s förordning om europeiska utlämnandeorder och europeiska bevarandeorder för elektroniska bevis",
       "section": "process",
       "anchor": "2026:966"
-    },
-    {
-      "sfs": "2013:391",
-      "name": "Förordningen om Domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": true,
-      "check": "förordning om domarnämndens förordnande av särskilda ledamöter i allmän domstol och i allmän förvaltningsdomstol",
-      "section": "process"
     },
     {
       "sfs": "2017:1028",
@@ -6796,6 +6896,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om rättsväsendets digitalisering",
+      "section": "process"
+    },
+    {
+      "sfs": "2014:1085",
+      "name": "Förordningen om rättsväsendets informationshantering",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om rättsväsendets informationshantering",
       "section": "process"
     },
     {
@@ -7798,7 +7907,7 @@
       "name": "Förordningen med bemyndigande för kommuner och länsstyrelser att meddela lokala föreskrifter enligt ordningslagen",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning med bemyndigande för kommuner och länsstyrelser att meddela lokala föreskrifter enligt ordningslagen",
       "section": "polis",
       "anchor": "1993:1617"
@@ -9603,7 +9712,7 @@
       "name": "Lagen om rätt för Justitiekanslern att överklaga vissa beslut",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om rätt för justitiekanslern att överklaga vissa beslut",
       "section": "forvaltning"
     },
@@ -9792,7 +9901,7 @@
       "name": "Lagen om tystnadsplikt vid utkontraktering av teknisk bearbetning eller lagring av uppgifter",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om tystnadsplikt vid utkontraktering av teknisk bearbetning eller lagring av uppgifter",
       "section": "forvaltning"
     },
@@ -9837,7 +9946,7 @@
       "name": "Lagen om uppgiftsskyldighet för att motverka felaktiga utbetalningar från välfärdssystemen samt fusk, regelöverträdelser och brottslighet i arbetslivet",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om uppgiftsskyldighet för att motverka felaktiga utbetalningar från välfärdssystemen samt fusk regelöverträdelser och brottslighet i arbetslivet",
       "section": "forvaltning"
     },
@@ -12110,6 +12219,15 @@
       "section": "forvaltning"
     },
     {
+      "sfs": "1979:291",
+      "name": "Förordningen om tolktaxa",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om tolktaxa",
+      "section": "forvaltning"
+    },
+    {
       "sfs": "2023:462",
       "name": "Förordningen om transaktionskonto vid Utbetalningsmyndigheten",
       "type": "förordning",
@@ -12144,7 +12262,7 @@
       "name": "Förordningen om uppehållstillstånd för studerande på gymnasial nivå",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om uppehållstillstånd för studerande på gymnasial nivå",
       "section": "forvaltning",
       "anchor": "2017:353"
@@ -12403,6 +12521,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om överlåtelse av statens fasta egendom m m",
+      "section": "forvaltning",
+      "anchor": "2011:203"
+    },
+    {
+      "sfs": "1996:1191",
+      "name": "Förordningen om överlåtelse av statens lösa egendom",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om överlåtelse av statens lösa egendom",
       "section": "forvaltning",
       "anchor": "2011:203"
     },
@@ -12788,7 +12916,7 @@
       "name": "Lagen angående införande av lagen om testamente",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag angående införande av lagen om testamente",
       "section": "civil"
     },
@@ -13752,6 +13880,15 @@
       "section": "civil"
     },
     {
+      "sfs": "2026:1975",
+      "name": "Lagen om viss personuppgiftsbehandling vid Jämställdhetsmyndigheten",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": false,
+      "check": "lag om viss personuppgiftsbehandling vid jämställdhetsmyndigheten",
+      "section": "civil"
+    },
+    {
       "sfs": "1973:1165",
       "name": "Anläggningskungörelse",
       "type": "förordning",
@@ -14124,6 +14261,15 @@
       "section": "civil"
     },
     {
+      "sfs": "2026:2127",
+      "name": "Förordningen om insamling och rapportering av uppgifter om insolvensförfaranden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om insamling och rapportering av uppgifter om insolvensförfaranden",
+      "section": "civil"
+    },
+    {
       "sfs": "2001:386",
       "name": "Förordningen om inställande av vissa inskrivningsdagar enligt lagen om företagshypotek",
       "type": "förordning",
@@ -14235,6 +14381,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om rikets indelning i verksamhetsområden för hyresnämnd och arrendenämnd m m",
+      "section": "civil"
+    },
+    {
+      "sfs": "2026:2138",
+      "name": "Förordningen om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027",
       "section": "civil"
     },
     {
@@ -16963,7 +17118,7 @@
       "name": "Förordningen om särskild tillsyn över finansiella konglomerat",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om särskild tillsyn över finansiella konglomerat",
       "section": "foretag",
       "anchor": "2006:531"
@@ -17572,7 +17727,7 @@
       "name": "Lagen om gruppundantag för konkurrensbegränsande avtal om tekniköverföring",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om gruppundantag för konkurrensbegränsande avtal om tekniköverföring",
       "section": "marknad"
     },
@@ -17590,7 +17745,7 @@
       "name": "Lagen om gruppundantag för konkurrensbegränsande forsknings- och utvecklingsavtal",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om gruppundantag för konkurrensbegränsande forsknings- och utvecklingsavtal",
       "section": "marknad"
     },
@@ -17811,15 +17966,6 @@
       "section": "marknad"
     },
     {
-      "sfs": "2000:1175",
-      "name": "Lagen om talerätt för vissa utländska konsumentmyndigheter och konsumentorganisationer",
-      "type": "lag",
-      "aliases": [],
-      "chaptered": false,
-      "check": "lag om talerätt för vissa utländska konsumentmyndigheter och konsumentorganisationer",
-      "section": "marknad"
-    },
-    {
       "sfs": "2026:310",
       "name": "Lagen om tillhandahållande på marknaden av EU-gödselprodukter",
       "type": "lag",
@@ -17981,6 +18127,15 @@
       "section": "marknad"
     },
     {
+      "sfs": "2026:1969",
+      "name": "Produktansvarslagen",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "produktansvarslag",
+      "section": "marknad"
+    },
+    {
       "sfs": "2026:1739",
       "name": "Förordningen med kompletterande bestämmelser till EU-förordningen om ekodesign",
       "type": "förordning",
@@ -18117,15 +18272,6 @@
       "check": "förordning om fonogramersättning",
       "section": "marknad",
       "anchor": "1960:729"
-    },
-    {
-      "sfs": "2014:19",
-      "name": "Förordningen om formulär vid distansavtal och avtal utanför affärslokaler",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om formulär vid distansavtal och avtal utanför affärslokaler",
-      "section": "marknad"
     },
     {
       "sfs": "1986:1028",
@@ -19020,7 +19166,7 @@
       "name": "Lagen om arbetslivsutveckling",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om arbetslivsutveckling",
       "section": "arbete"
     },
@@ -19029,7 +19175,7 @@
       "name": "Lagen om arbetslivsutveckling",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om arbetslivsutveckling",
       "section": "arbete"
     },
@@ -19420,7 +19566,7 @@
       "name": "Lagen om rätt till ersättning när ett tillstånd för säsongsarbete återkallas",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om rätt till ersättning när ett tillstånd för säsongsarbete återkallas",
       "section": "arbete"
     },
@@ -21433,7 +21579,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag om nordisk konvention om socialt bistånd och sociala tjänster",
-      "section": "vard"
+      "section": "vard",
+      "articleChapter": "K"
     },
     {
       "sfs": "2026:1600",
@@ -21831,6 +21978,16 @@
       "chaptered": false,
       "check": "tandvårdslag",
       "section": "vard"
+    },
+    {
+      "sfs": "2026:1965",
+      "name": "Abortförordningen",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "abortförordning",
+      "section": "vard",
+      "anchor": "1974:595"
     },
     {
       "sfs": "2009:624",
@@ -22505,6 +22662,16 @@
       "anchor": "2006:496"
     },
     {
+      "sfs": "2018:224",
+      "name": "Förordningen om bostadsanpassningsbidrag",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om bostadsanpassningsbidrag",
+      "section": "vard",
+      "anchor": "2018:222"
+    },
+    {
       "sfs": "2001:709",
       "name": "Förordningen om cancerregister hos Socialstyrelsen",
       "type": "förordning",
@@ -22561,6 +22728,16 @@
       "check": "förordning om ersättning från staten i vissa fall vid ingripanden för att förhindra spridning av en smittsam sjukdom",
       "section": "vard",
       "anchor": "2004:168"
+    },
+    {
+      "sfs": "1994:1120",
+      "name": "Förordningen om ersättning för fysioterapi",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ersättning för fysioterapi",
+      "section": "vard",
+      "anchor": "1993:1652"
     },
     {
       "sfs": "1975:1157",
@@ -22740,7 +22917,7 @@
       "name": "Förordningen om genetisk integriet m.m.",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om genetisk integriet m m",
       "section": "vard",
       "anchor": "2006:351"
@@ -23274,7 +23451,7 @@
       "name": "Förordningen om Pensionsmyndighetens försäkringsverksamhet i premiepensionssystemet",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om pensionsmyndighetens försäkringsverksamhet i premiepensionssystemet",
       "section": "vard",
       "anchor": "2017:230"
@@ -24030,6 +24207,16 @@
       "section": "vard"
     },
     {
+      "sfs": "2026:1923",
+      "name": "Förordningen om statsbidrag till öppenvårdsapotek för inhalationsvägledning",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om statsbidrag till öppenvårdsapotek för inhalationsvägledning",
+      "section": "vard",
+      "anchor": "2009:366"
+    },
+    {
       "sfs": "1993:1090",
       "name": "Förordningen om stöd och service till vissa funktionshindrade",
       "type": "förordning",
@@ -24239,7 +24426,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av avtalet om social trygghet mellan sverige och filippinerna",
       "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2019:205"
     },
     {
       "sfs": "2022:301",
@@ -24249,17 +24437,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av avtalet om social trygghet mellan sverige och japan",
       "section": "vard",
-      "articleChapter": "K"
-    },
-    {
-      "sfs": "2025:278",
-      "name": "Förordningen om tillämpning av den nordiska konventionen om social trygghet",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om tillämpning av den nordiska konventionen om social trygghet",
-      "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2021:989"
     },
     {
       "sfs": "1985:949",
@@ -24560,7 +24739,9 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om tillämpning av konventionen om social trygghet mellan sverige och indien",
-      "section": "vard"
+      "section": "vard",
+      "anchor": "2013:524",
+      "articleChapter": "K"
     },
     {
       "sfs": "2015:225",
@@ -24570,7 +24751,8 @@
       "chaptered": false,
       "check": "förordning om tillämpning av konventionen om social trygghet mellan sverige och sydkorea",
       "section": "vard",
-      "articleChapter": "K"
+      "articleChapter": "K",
+      "anchor": "2014:834"
     },
     {
       "sfs": "1994:1193",
@@ -25858,7 +26040,7 @@
       "name": "Förordningen om bidrag till fristående gymnasieskolor och fristående gymnasiesärskolor i vissa fall",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om bidrag till fristående gymnasieskolor och fristående gymnasiesärskolor i vissa fall",
       "section": "utbildning"
     },
@@ -26266,7 +26448,7 @@
       "name": "Förordningen om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "section": "utbildning"
     },
@@ -26275,7 +26457,7 @@
       "name": "Förordningen om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om försöksverksamhet med tvåspråkig undervisning i grundskolan",
       "section": "utbildning"
     },
@@ -26901,6 +27083,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om ränta på studielån för 2026",
+      "section": "utbildning",
+      "anchor": "1999:1395"
+    },
+    {
+      "sfs": "2026:2134",
+      "name": "Förordningen om ränta på studielån för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på studielån för 2027",
       "section": "utbildning",
       "anchor": "1999:1395"
     },
@@ -28331,7 +28523,7 @@
       "name": "Förordningen om undantag från prövning av oredlighet i forskning inom det försvars- och säkerhetspolitiska området",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om undantag från prövning av oredlighet i forskning inom det försvars- och säkerhetspolitiska området",
       "section": "utbildning",
       "anchor": "2019:504"
@@ -28611,7 +28803,7 @@
       "name": "Förordningen om vissa särskilda uppgifter för Stockholms universitet som rör svenska som andraspråk och utbildning i svenska för invandrare",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om vissa särskilda uppgifter för stockholms universitet som rör svenska som andraspråk och utbildning i svenska för invandrare",
       "section": "utbildning",
       "anchor": "2010:800"
@@ -29316,7 +29508,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag om avtal med danmark om mervärdesskatt för den fasta vägförbindelsen över öresund",
-      "section": "skatt"
+      "section": "skatt",
+      "articleChapter": "K"
     },
     {
       "sfs": "2010:328",
@@ -31596,7 +31789,7 @@
       "name": "Lagen om särskild löneskatt på vissa förvärvsinkomster",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om särskild löneskatt på vissa förvärvsinkomster",
       "section": "skatt"
     },
@@ -31983,7 +32176,7 @@
       "name": "Lagen om uppskovsbelopp vid betydande samhällsförflyttning",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om uppskovsbelopp vid betydande samhällsförflyttning",
       "section": "skatt"
     },
@@ -32010,7 +32203,7 @@
       "name": "Lagen om utdebitering och utbetalning av skatt vid ändring i rikets indelning i kommuner och regioner",
       "type": "lag",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "lag om utdebitering och utbetalning av skatt vid ändring i rikets indelning i kommuner och regioner",
       "section": "skatt"
     },
@@ -32124,6 +32317,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "tulldatalag",
+      "section": "skatt"
+    },
+    {
+      "sfs": "2026:2158",
+      "name": "Lagen om skatteavtal mellan Sverige och Nederländerna",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": false,
+      "check": "lag om skatteavtal mellan sverige och nederländerna",
       "section": "skatt"
     },
     {
@@ -33132,6 +33334,16 @@
       "anchor": "2000:981"
     },
     {
+      "sfs": "2026:1869",
+      "name": "Förordningen om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027",
+      "section": "skatt",
+      "anchor": "2000:981"
+    },
+    {
       "sfs": "1998:1394",
       "name": "Förordningen om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter under år 1999",
       "type": "förordning",
@@ -33401,7 +33613,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2014",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2014",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33411,7 +33623,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2016",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt och koldioxidskatt för år 2016",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33461,7 +33673,7 @@
       "name": "Förordningen om fastställande av omräknade belopp för energiskatt på elektrisk kraft för år 2015",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för energiskatt på elektrisk kraft för år 2015",
       "section": "skatt",
       "anchor": "1994:1776"
@@ -33581,6 +33793,16 @@
       "anchor": "2016:1067"
     },
     {
+      "sfs": "2026:1860",
+      "name": "Förordningen om fastställande av omräknade belopp för skatt på kemikalier i viss elektronik för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för skatt på kemikalier i viss elektronik för år 2027",
+      "section": "skatt",
+      "anchor": "2016:1067"
+    },
+    {
       "sfs": "2024:1061",
       "name": "Förordningen om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2025",
       "type": "förordning",
@@ -33597,6 +33819,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2026",
+      "section": "skatt",
+      "anchor": "2018:696"
+    },
+    {
+      "sfs": "2026:1862",
+      "name": "Förordningen om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för skatt på vissa nikotinhaltiga produkter för år 2027",
       "section": "skatt",
       "anchor": "2018:696"
     },
@@ -33707,6 +33939,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknade belopp för tobaksskatt för år 2026",
+      "section": "skatt",
+      "anchor": "2022:155"
+    },
+    {
+      "sfs": "2026:1863",
+      "name": "Förordningen om fastställande av omräknade belopp för tobaksskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för tobaksskatt för år 2027",
       "section": "skatt",
       "anchor": "2022:155"
     },
@@ -33990,6 +34232,16 @@
       "anchor": "1997:1137"
     },
     {
+      "sfs": "2026:1806",
+      "name": "Förordningen om fastställande av omräknade belopp för vägavgift för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknade belopp för vägavgift för år 2027",
+      "section": "skatt",
+      "anchor": "1997:1137"
+    },
+    {
       "sfs": "2018:1636",
       "name": "Förordningen om fastställande av omräknat belopp för avfallsskatt för år 2019",
       "type": "förordning",
@@ -34046,6 +34298,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknat belopp för avfallsskatt för år 2026",
+      "section": "skatt",
+      "anchor": "1999:673"
+    },
+    {
+      "sfs": "2026:1858",
+      "name": "Förordningen om fastställande av omräknat belopp för avfallsskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för avfallsskatt för år 2027",
       "section": "skatt",
       "anchor": "1999:673"
     },
@@ -34110,6 +34372,16 @@
       "anchor": "1994:1776"
     },
     {
+      "sfs": "2026:1859",
+      "name": "Förordningen om fastställande av omräknat belopp för energiskatt på elektrisk kraft för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för energiskatt på elektrisk kraft för år 2027",
+      "section": "skatt",
+      "anchor": "1994:1776"
+    },
+    {
       "sfs": "2018:1635",
       "name": "Förordningen om fastställande av omräknat belopp för naturgrusskatt för år 2019",
       "type": "förordning",
@@ -34166,6 +34438,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om fastställande av omräknat belopp för naturgrusskatt för år 2026",
+      "section": "skatt",
+      "anchor": "1995:1667"
+    },
+    {
+      "sfs": "2026:1861",
+      "name": "Förordningen om fastställande av omräknat belopp för naturgrusskatt för år 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om fastställande av omräknat belopp för naturgrusskatt för år 2027",
       "section": "skatt",
       "anchor": "1995:1667"
     },
@@ -34349,6 +34631,16 @@
       "anchor": "2021:1256"
     },
     {
+      "sfs": "2026:1916",
+      "name": "Förordningen om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027",
+      "section": "skatt",
+      "anchor": "2021:1256"
+    },
+    {
       "sfs": "2006:1201",
       "name": "Förordningen om handläggning av vissa ärenden enligt dubbelbeskattningsavtalet mellan Sverige och Indien",
       "type": "förordning",
@@ -34442,7 +34734,7 @@
       "name": "Förordningen om inhämtande av vissa uppgifter på skatteområdet om kryptotillgångar",
       "type": "förordning",
       "aliases": [],
-      "chaptered": true,
+      "chaptered": false,
       "check": "förordning om inhämtande av vissa uppgifter på skatteområdet om kryptotillgångar",
       "section": "skatt",
       "anchor": "2025:1377"
@@ -34855,6 +35147,16 @@
       "anchor": "1997:484"
     },
     {
+      "sfs": "2026:2132",
+      "name": "Förordningen om ränta för år 2027 enligt 4 a § lagen om dröjsmålsavgift",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta för år 2027 enligt 4 a lagen om dröjsmålsavgift",
+      "section": "skatt",
+      "anchor": "1997:484"
+    },
+    {
       "sfs": "1950:25",
       "name": "Förordningen om rätt att vid taxering för inkomst njuta avdrag för avgifter till Stiftelsen Trävaruindustriens konjunkturutjämningsfond, m.m.",
       "type": "förordning",
@@ -35043,6 +35345,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om skiktgräns för statlig inkomstskatt för beskattningsåret 2026",
+      "section": "skatt",
+      "anchor": "1999:1229"
+    },
+    {
+      "sfs": "2026:1919",
+      "name": "Förordningen om skiktgräns för statlig inkomstskatt för beskattningsåret 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om skiktgräns för statlig inkomstskatt för beskattningsåret 2027",
       "section": "skatt",
       "anchor": "1999:1229"
     },
@@ -35440,25 +35752,16 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om tillämpning av ett i ees-avtalet intaget protokoll om ömsesidigt bistånd i tullfrågor",
-      "section": "skatt"
-    },
-    {
-      "sfs": "2011:1553",
-      "name": "Förordningen om tillämpning av EU-förordning och avtal om administrativt samarbete och bedrägeribekämpning på mervärdesskatteområdet",
-      "type": "förordning",
-      "aliases": [],
-      "chaptered": false,
-      "check": "förordning om tillämpning av eu-förordning och avtal om administrativt samarbete och bedrägeribekämpning på mervärdesskatteområdet",
       "section": "skatt",
-      "anchor": "2011:1537"
+      "articleChapter": "K"
     },
     {
-      "sfs": "2012:331",
-      "name": "Förordningen om tillämpning av rådets förordning (EU) nr 3892004",
+      "sfs": "2026:1847",
+      "name": "Förordningen om tillämpning av EU-förordningar och avtal om administrativt samarbete och bedrägeribekämpning på området för indirekt skatt",
       "type": "förordning",
       "aliases": [],
       "chaptered": false,
-      "check": "om tillämpning av rådets förordning",
+      "check": "förordning om tillämpning av eu-förordningar och avtal om administrativt samarbete och bedrägeribekämpning på området för indirekt skatt",
       "section": "skatt"
     },
     {
@@ -36107,7 +36410,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "kungörelse angående tillämpning av avtal den 29 januari 1968 mellan sverige och finland om viss tull- och skattefrihet vid byggande av gränsbroar m m",
-      "section": "skatt"
+      "section": "skatt",
+      "articleChapter": "K"
     },
     {
       "sfs": "1967:68",
@@ -36592,7 +36896,8 @@
       "aliases": [],
       "chaptered": false,
       "check": "lag med anledning av miljöskyddskonventionen den 19 februari 1974 mellan danmark finland norge och sverige",
-      "section": "miljo"
+      "section": "miljo",
+      "articleChapter": "K"
     },
     {
       "sfs": "1994:791",
@@ -37359,6 +37664,15 @@
       "section": "miljo"
     },
     {
+      "sfs": "2026:2121",
+      "name": "Lagen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "section": "miljo"
+    },
+    {
       "sfs": "2011:345",
       "name": "Avgasreningsförordningen",
       "type": "förordning",
@@ -37561,6 +37875,16 @@
       "check": "förordning om beslutanderätt i vissa frågor enligt kungörelsen om tilläggslån till kulturhistoriskt värdefull bebyggelse",
       "section": "miljo",
       "anchor": "1996:1179"
+    },
+    {
+      "sfs": "2026:2123",
+      "name": "Förordningen om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion",
+      "section": "miljo",
+      "anchor": "2026:2121"
     },
     {
       "sfs": "2023:402",
@@ -37776,6 +38100,16 @@
       "chaptered": false,
       "check": "förordning om elstöd till konsumenter för oktober 2021-september 2022",
       "section": "miljo"
+    },
+    {
+      "sfs": "2026:2236",
+      "name": "Förordningen om elstöd till konsumenter för oktober-december 2026",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om elstöd till konsumenter för oktober-december 2026",
+      "section": "miljo",
+      "anchor": "2026:1281"
     },
     {
       "sfs": "2025:835",
@@ -39862,8 +40196,7 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning om ikraftträdande av vissa lagar och förordningar med anledning av ändringar i avtalet om europeiska ekonomiska samarbetsområdet ees-avtalet m m",
-      "section": "jordbruk",
-      "anchor": "1976:298"
+      "section": "jordbruk"
     },
     {
       "sfs": "1997:969",
@@ -43011,6 +43344,15 @@
       "section": "trafik"
     },
     {
+      "sfs": "2026:2108",
+      "name": "Förordningen om ränta på körkortslån för 2027",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om ränta på körkortslån för 2027",
+      "section": "trafik"
+    },
+    {
       "sfs": "1977:774",
       "name": "Förordningen om rätt att bruka finländsk terrängskoter i Sverige",
       "type": "förordning",
@@ -44959,6 +45301,24 @@
       "section": "forsvar"
     },
     {
+      "sfs": "2026:1987",
+      "name": "Lagen om kommuners och regioners grundläggande beredskap",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om kommuners och regioners grundläggande beredskap",
+      "section": "forsvar"
+    },
+    {
+      "sfs": "2026:2139",
+      "name": "Lagen om motståndskraft hos kritiska verksamhetsutövare",
+      "type": "lag",
+      "aliases": [],
+      "chaptered": true,
+      "check": "lag om motståndskraft hos kritiska verksamhetsutövare",
+      "section": "forsvar"
+    },
+    {
       "sfs": "1973:720",
       "name": "CECA-kungörelse",
       "type": "förordning",
@@ -45109,6 +45469,16 @@
       "check": "förordning om behandling av personuppgifter vid försvarsmakten",
       "section": "forsvar",
       "anchor": "2021:1171"
+    },
+    {
+      "sfs": "2026:1999",
+      "name": "Förordningen om behandling av personuppgifter vid Sveriges utrikes underrättelsetjänst",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": true,
+      "check": "förordning om behandling av personuppgifter vid sveriges utrikes underrättelsetjänst",
+      "section": "forsvar",
+      "anchor": "2026:1575"
     },
     {
       "sfs": "1982:517",
@@ -45735,6 +46105,16 @@
       "anchor": "1998:1705"
     },
     {
+      "sfs": "2026:1992",
+      "name": "Förordningen om kommuners och regioners grundläggande beredskap",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om kommuners och regioners grundläggande beredskap",
+      "section": "forsvar",
+      "anchor": "2026:1987"
+    },
+    {
       "sfs": "2006:637",
       "name": "Förordningen om kommuners och regioners åtgärder inför och vid extraordinära händelser i fredstid och höjd beredskap",
       "type": "förordning",
@@ -45800,6 +46180,16 @@
       "check": "förordning om militär grundutbildning",
       "section": "forsvar",
       "anchor": "1994:1809"
+    },
+    {
+      "sfs": "2026:2144",
+      "name": "Förordningen om motståndskraft hos kritiska verksamhetsutövare",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning om motståndskraft hos kritiska verksamhetsutövare",
+      "section": "forsvar",
+      "anchor": "2026:2139"
     },
     {
       "sfs": "1990:923",
@@ -46674,6 +47064,16 @@
       "anchor": "2021:516"
     },
     {
+      "sfs": "2007:1074",
+      "name": "Förordningen med instruktion för Fideikommissnämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för fideikommissnämnden",
+      "section": "instruktioner",
+      "anchor": "1963:583"
+    },
+    {
       "sfs": "2023:910",
       "name": "Förordningen med instruktion för Finansinspektionen",
       "type": "förordning",
@@ -46812,6 +47212,16 @@
       "chaptered": false,
       "check": "förordning med instruktion för försäkringskassan",
       "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1075",
+      "name": "Förordningen med instruktion för Gentekniknämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för gentekniknämnden",
+      "section": "instruktioner",
+      "anchor": "1998:808"
     },
     {
       "sfs": "2007:855",
@@ -47235,6 +47645,16 @@
       "anchor": "2005:837"
     },
     {
+      "sfs": "2026:2215",
+      "name": "Förordningen med instruktion för Myndigheten för redovisning och revision",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för myndigheten för redovisning och revision",
+      "section": "instruktioner",
+      "anchor": "1999:1078"
+    },
+    {
       "sfs": "2025:1484",
       "name": "Förordningen med instruktion för Myndigheten för säkerhet och integritetsskydd",
       "type": "förordning",
@@ -47344,6 +47764,15 @@
       "aliases": [],
       "chaptered": false,
       "check": "förordning med instruktion för nordiska afrikainstitutet",
+      "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1076",
+      "name": "Förordningen med instruktion för Notarienämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för notarienämnden",
       "section": "instruktioner"
     },
     {
@@ -47491,6 +47920,26 @@
       "chaptered": false,
       "check": "förordning med instruktion för rymdstyrelsen",
       "section": "instruktioner"
+    },
+    {
+      "sfs": "2007:1078",
+      "name": "Förordningen med instruktion för Rättshjälpsmyndigheten",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för rättshjälpsmyndigheten",
+      "section": "instruktioner",
+      "anchor": "1996:1619"
+    },
+    {
+      "sfs": "2007:1079",
+      "name": "Förordningen med instruktion för Rättshjälpsnämnden",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för rättshjälpsnämnden",
+      "section": "instruktioner",
+      "anchor": "1996:1619"
     },
     {
       "sfs": "2007:907",
@@ -48163,6 +48612,16 @@
       "section": "instruktioner"
     },
     {
+      "sfs": "2007:1081",
+      "name": "Förordningen med instruktion för Överklagandenämnden för nämndemannauppdrag",
+      "type": "förordning",
+      "aliases": [],
+      "chaptered": false,
+      "check": "förordning med instruktion för överklagandenämnden för nämndemannauppdrag",
+      "section": "instruktioner",
+      "anchor": "1971:289"
+    },
+    {
       "sfs": "2007:1348",
       "name": "Förordningen med instruktion för Överklagandenämnden för studiestöd",
       "type": "förordning",
@@ -48430,9 +48889,9 @@
     }
   ],
   "coverage": {
-    "all": 5514,
-    "laws": 1768,
-    "regs": 3423,
-    "date": "2026-10-26"
+    "all": 5557,
+    "laws": 1772,
+    "regs": 3455,
+    "date": "2026-12-26"
   }
 }

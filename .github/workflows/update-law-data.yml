@@ -31,12 +31,17 @@ jobs:
         # Nya gällande lagar läggs in i den avdelning titeln visar; placeringen granskas i förslaget.
         if: github.event_name != 'push'
         continue-on-error: true
-        run: python scripts/discover_all.py add --forordningar && python scripts/discover_all.py anchor
+        run: python scripts/discover_all.py add --forordningar
       - name: Fetch statutes
         env:
           CHANGE_REPORT: data/import-report.md
           WORKERS: '6'
         run: python scripts/import_laws.py
+      - name: Connect ordinances to their laws
+        # Efter hämtningen, eftersom kopplingen utgår från förordningarnas text.
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python scripts/discover_all.py anchor
       - name: Update international conventions from law appendices
         run: python scripts/conventions.py
       - name: Add new laws to report
@@ -97,6 +102,8 @@ jobs:
             data/changes.json
             data/forarbeten.json
             data/audit-report.md
+            data/completeness.json
+            data/excluded.json
       - name: Fail if some statutes could not be imported
         run: |
           cat "${{ runner.temp }}/import-report.md" >> "$GITHUB_STEP_SUMMARY"
