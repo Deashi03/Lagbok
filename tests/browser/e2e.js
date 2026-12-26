@@ -162,6 +162,19 @@ const B=process.env.LAGBOK_URL||'http://localhost:8765/';
  await page.waitForURL(/#\/law\/2025%3A1062$/);
  await page.goto(B+'#/catalog');await page.fill('#query','allmän sökning');
  assert.equal(await page.getAttribute('#query','inputmode'),null,'inga dolda förändringar efter snabbhopp');
+ // 1.7.5: toppfältet uppfyller iOS villkor för att inte få systemets oskärpa över sig
+ // (sticky/fixed, överst mitt på skärmen, hel bredd, täckande bakgrund, ingen backdrop-filter).
+ for(const theme of ['light','dark']){
+  const bar=await page.evaluate(t=>{
+   document.documentElement.dataset.theme=t;
+   const el=document.elementFromPoint(innerWidth/2,4).closest('.topbar');if(!el)return null;
+   const s=getComputedStyle(el),r=el.getBoundingClientRect();
+   return {position:s.position,top:r.top,full:r.width>=innerWidth,background:s.backgroundColor,filter:s.backdropFilter};
+  },theme);
+  assert.ok(bar,'toppfältet ligger överst');
+  assert.equal(bar.position,'sticky');assert.equal(bar.top,0);assert.ok(bar.full,'hel bredd');
+  assert.match(bar.background,/^rgb\(/,'täckande bakgrund');assert.equal(bar.filter,'none');
+ }
  assert.deepEqual(errors,[]);
  console.log('Webbläsartest: katalog, kopplingar, meny, sök, penna, ångra, snabbhopp, Sparat, introduktion, favoriter, anslutande förordningar, Om Lagboken, intervall, snabbkoder, konventioner, sökpilar, lydelse vid datum och Nytt i lagen godkända');
  await browser.close();
