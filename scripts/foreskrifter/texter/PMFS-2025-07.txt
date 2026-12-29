@@ -32,4 +32,4 @@ Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns
 @transitions 
 PMFS 2025:7 På Polismyndighetens vägnar
 
-@signature PETRA LUNDH / Andreas Nordström / (Serviceavdelningen) / Elanders Sverige AB, 2025
+@signature PETRA LUNDH / Andreas Nordström / (Serviceavdelningen)

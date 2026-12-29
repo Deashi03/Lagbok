@@ -1,5 +1,5 @@
 import sys,json,re,os
-sys.path.insert(0,'/tmp/work')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import complete
 J=json.load(open('/tmp/work/jobs.json'))
 for key,f in J.items():

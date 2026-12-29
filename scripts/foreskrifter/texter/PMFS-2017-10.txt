@@ -3,21 +3,6 @@
 @preamble
 Polismyndigheten föreskriver följande med stöd av 28 § förordningen (1989:149) om bevakningsföretag och meddelar följande allmänna råd.
 
-# Innehållsförteckning   <<B9.6>>
-
-= 6 kap. Återkallelse av auktorisation och godkännande samt begränsning av godkännande..........................................................................................16
-
-= 12 kap. Auktorisation för tillfällig bevakningsverksamhet och erkännande av yrkeskvalifikationer.........................................................30
-
-= 16 kap. Återkallelse av auktorisation och godkännande samt begränsning av godkännande för tillfällig bevakning............................32
-
-= 17 kap. Erkännande av utländsk utbildning och andra yrkeskvalifikationer samt utrustning......................................................33
-
-= 18 kap. Uniformering och övrig utrustning vid tillfällig bevakning.....36
-
-§ -
-Bilaga 6 – Utbildning i bevakning av enskild person för dennes skydd.....68 Bilaga 12 – Väktares rätt att bära skjutvapen och bevakningsföretagets Bilaga 15 – Kontrollpunkter vid rutinmässiga inspektioner enligt 10 §
-
 = 1 kap. Definitioner m.m.
 
 # Bevakning   <<B9.6>>
@@ -180,7 +165,7 @@ Bevakningsföretaget ska föra en förteckning över nycklar och andra liknande 
 
 Under tid då bevakningsföretagets lokaler är obemannade ska handlingarna eller föremålen förvaras i ett låst säkerhetsskåp, som lägst uppfyller kraven i Svenska Stöldskyddsföreningens SSF 3492¹ eller motsvarande krav och som är certifierat av ett ackrediterat certifieringsorgan som ackrediterats för uppgiften enligt lagen (2011:791) om ackreditering och teknisk kontroll² eller annat utrymme med motsvarande egenskaper. Säkerhetsskåpet eller utrymmet ska vara larmat. Larmet ska överföras till en larmcentral som lägst uppfyller SSF 136³ eller motsvarande krav och som är certifierad av ett ackrediterat certifieringsorgan som ackrediterats för uppgiften enligt lagen (2011:791) om ackreditering och teknisk kontroll⁴.
 
-¹ Svenska Stöldskyddsföreningens SSF utges och tillhandahålls av Svenska Stöldskyddsföreningen
+¹ Svenska Stöldskyddsföreningens SSF utges och tillhandahålls av Svenska Stöldskyddsföreningen.
 
 ² Certifiering kan utföras även av ett certifieringsorgan inom Europeiska unionen, Turkiet eller Europeiska ekonomiska samarbetsområdet om organet 1. är ackrediterat för uppgiften mot standarden SS EN 45 011 av ett ackrediteringsorgan som uppfyller och tillämpar kraven i standarden SS EN 45 010, eller 2. på annat sätt erbjuder likvärdiga garantier vad gäller teknisk och yrkesmässig kompetens samt garantier för oberoende. För att verifiera kraven enligt 9 § ska provning utföras av ett provningsorgan som är ackrediterat för uppgiften av SWEDAC enligt lagen (2011:791) om ackreditering och teknisk kontroll och ska omfatta de metoder som anges i SS EN 1143-1 respektive SS 3492. Provning kan även utföras av ett organ som 1. är ackrediterat för uppgiften mot standarden ISO/IEC 17 025 och omfattar de metoder som anges i SS EN 1143-1 respektive SS 3492 av ett ackrediteringsorgan som uppfyller och tillämpar kraven i SS EN 45 003, eller 2. på annat sätt erbjuder likvärdiga garantier vad gäller teknisk och yrkesmässig kompetens samt garantier för oberoende.
 
@@ -586,7 +571,7 @@ Se utbildningsplan för
 
 – utbildning i handhavande av skjutvapen, bilaga 11, och
 
-– utbildning i handhavande av OC-spray, bilaga 13
+– utbildning i handhavande av OC-spray, bilaga 13.
 
 § 8
 Utöver vad som sägs i 7 kap. 7 § för att en väktare ska få utföra värdetransport eller butikskontroll fordras att han eller hon
@@ -637,7 +622,7 @@ Det antal lektionstimmar som föreskrivs hindrar inte att olika ämnen integrera
 § 16
 Det är föreståndarens ansvar att personligen eller genom en ändamålsenlig organisation se till att företagets personal har den utbildning som föreskrivs för det slags bevakning som han eller hon har till uppgift att utföra.
 
-Det är vidare föreståndarens ansvar att personligen eller genom en ändamålsenlig organisation se till att företagets utbildningsledare och lärare har sådan lämplig utbildning, erfarenhet och behörighet som föreskrivs i denna författning
+Det är vidare föreståndarens ansvar att personligen eller genom en ändamålsenlig organisation se till att företagets utbildningsledare och lärare har sådan lämplig utbildning, erfarenhet och behörighet som föreskrivs i denna författning.
 
 # Utbildningsledarens ansvar   <<B9.6>>
 
@@ -657,7 +642,7 @@ En väktare som utför bevakning ska bära den uniform som auktorisationsmyndigh
 
 Första stycket gäller inte väktare som utför butikskontroll, bevakning i larmcentral eller bevakning av enskild person för dennes skydd.
 
-Uniform för ordningsvakt eller annan som utför bevakning som avses i 1 kap. 1 § andra stycket bestäms, i förekommande fall, i annan för den for- men av bevakning särskilt beslutad författning.
+Uniform för ordningsvakt eller annan som utför bevakning som avses i 1 kap. 1 § andra stycket bestäms, i förekommande fall, i annan för den formen av bevakning särskilt beslutad författning.
 
 Allmänna råd
 
@@ -673,7 +658,7 @@ På en väktares uniform ska också finnas företagets firma eller logotyp. Om b
 Dock får på uniformen endast finnas ärmemblem, mössmärken, uniformsknappar och liknande som på ett otvetydigt sätt skiljer sig från Polisens, försvarsmaktens eller annan myndighets vapen eller tecken.
 
 § 3
-En ordningsvakt eller annan som utför bevakning som avses i 1 kap. 1 § andra stycket ska bära sådana tjänstetecken som föreskrivs i för den for- men av bevakning särskilt beslutad författning. En ordningsvakt eller annan som utför sådan bevakning får inte bära funktionsbeteckning för väktare.
+En ordningsvakt eller annan som utför bevakning som avses i 1 kap. 1 § andra stycket ska bära sådana tjänstetecken som föreskrivs i för den formen av bevakning särskilt beslutad författning. En ordningsvakt eller annan som utför sådan bevakning får inte bära funktionsbeteckning för väktare.
 
 # Motorfordon och uniform   <<B9.6>>
 
@@ -1180,9 +1165,7 @@ När tillfällig bevakning i form av värdetransport utförs ska vad som föresk
 § 1
 Polismyndigheten får om särskilda skäl finns efter ansökan medge undantag från bestämmelserna i denna författning. Kopia av sådant beslut ska skickas till tillsynsmyndigheten.
 
-I ikraftträdande och övergångsbestämmelser
-
-@transitions 
+@transitions PMFS 2017:10
 1. Denna författning träder ikraft den 1 november 2017, då Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2012:18) till lagen (1974:191) och förordningen (1989:149) om bevakningsföretag, FAP 579-2 ska upphöra att gälla.
 
 2. Med avvikelse från kraven på säkerhetsskåp i 2 kap. 9 § ska säkerhetsskåp som certifierats enligt tidigare regelverk SS-3492 även fortsättningsvis anses uppfylla föreskrivna krav på säkerhetsskåp.
@@ -1207,127 +1190,122 @@ I ikraftträdande och övergångsbestämmelser
 
 12. Med avvikelse från antagningskrav för grundutbildning för väktare, del 2, bilaga 1 och antagningskrav bilaga 4 samt antagningskrav bilaga 5, får den som före denna författnings ikraftträdande genomfört väktargrundutbildning enligt del 1 RPSFS (2012:18) antas till utbildning enligt bilaga 1, bilaga 4 och bilaga 5.
 
-@transitions PMFS 2017:10
-Bilaga 1 – Väktargrundutbildning
+@signature På Polismyndighetens vägnar / DAN ELIASSON / Lars Sjöberg / (Rättsavdelningen)
 
+@appendix Bilaga 1 – Väktargrundutbildning
 Del 1 (88) och del 2 (40) 128 lektionstimmar Del 1 = 88 lektionstimmar
 
-@transitions 
-Regler som styr bevakningsföretagens
+Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet.
 
-@transitions 
-bevakningsverksamhet.
+Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningsföretag, FAP 573-1.
 
-Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningsföretag, FAP 573-1.
+Mål: Deltagarna ska efter utbildningsmomentet ha en god kunskap om bl.a. vilka krav som ställs på auktoriserade bevaknings- och utbildningsföretag och vad sådana företag får åta sig för arbetsuppgifter. Deltagaren ska också kunna redogöra för de krav som ställs på en väktare, vilka olika former av bevakning som fordrar särskild föreskriven utbildning och vilken utrustning som ska och får bäras.
 
-Deltagarna ska efter utbildningsmomentet ha en god kunskap om bl.a. vilka krav som ställs på auktoriserade bevaknings- och utbildningsföretag och vad sådana företag får åta sig för arbetsuppgifter. Deltagaren ska också kunna redogöra för de krav som ställs på en väktare, vilka olika former av bevakning som fordrar särskild föreskriven utbildning och vilken utrustning som ska och får bäras.
-
-Målet ska uppnås genom teoretisk undervisning i grupp. Syftet med bestämmelserna i de uppräknade författningarna ska gås igenom.
+Genomförande: Målet ska uppnås genom teoretisk undervisning i grupp. Syftet med bestämmelserna i de uppräknade författningarna ska gås igenom.
 
 Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Bevakningsjuridik
+Ämne: Bevakningsjuridik
 
-2 kap. regeringsformen, FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1. Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för en väktares arbete.
+Innehåll: 2 kap. regeringsformen, FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för en väktares arbete.
 
 Deltagaren ska också skriftligen kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt 24 kap. 7 § andra stycket rättegångsbalken eller 35 § lag med särskilda bestämmelser om unga lagöverträdare och, i förekommande fall, varför den gripne frigetts utan att polismyndigheten kontaktats.
 
-Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen). Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande och, i förekommande fall, varför polismyndigheten inte kontaktats.
+Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen). Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande och, i förekommande fall, varför polismyndigheten inte kontaktats.
 
 Deltagaren ska också kunna redogöra för vad som särskilt ska beaktas vid ingripanden mot barn och unga lagöverträdare.
 
 Ämnet ska ledas av en person med minst 15 poäng i juridik eller med minst motsvarande kunskapsnivå.
 
-16 timmar.
+Beräknad tid: 16 timmar.
 
-@transitions 
-Arbetsmiljö
+Ämne: Arbetsmiljö
 
-Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö
+Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö
 
-Deltagaren ska efter utbildningsmomentet ha övergripande kunskaper om sitt eget ansvar i arbetsmiljöarbetet. Exempelvis hur incidenter och tillbud i arbetet ska rapporteras.
+Mål: Deltagaren ska efter utbildningsmomentet ha övergripande kunskaper om sitt eget ansvar i arbetsmiljöarbetet. Exempelvis hur incidenter och tillbud i arbetet ska rapporteras.
 
-Målet ska uppnås genom teoretisk undervisning och diskussion i grupp med utgångspunkt i vanligt förekommande arbetsmiljöproblem som kan uppstå i bevakningsarbete.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussion i grupp med utgångspunkt i vanligt förekommande arbetsmiljöproblem som kan uppstå i bevakningsarbete.
 
-2 timmar
+Beräknad tid: 2 timmar
 
-@transitions 
-Bevakningstjänst PMFS 2017:10
+Ämne: Bevakningstjänst
 
-Stationär och ronderande bevakning såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning. Deltagaren ska efter utbildningsmomentet kunna redogöra för vilka olika former av bevakning som väktare normalt utför och vad en väktare särskilt har att beakta vid utförandet av dessa. Målet ska uppnås dels genom teoretisk undervisning, dels genom praktiska övningar t.ex. att deltagarna får skriva en väktarrapport om ett fingerat utfört uppdrag.
+Innehåll: Stationär och ronderande bevakning såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
 
-10 timmar.
+Mål: Deltagaren ska efter utbildningsmomentet kunna redogöra för vilka olika former av bevakning som väktare normalt utför och vad en väktare särskilt har att beakta vid utförandet av dessa.
 
-@transitions 
-Tekniska hjälpmedel vid bevakningen
+Genomförande: Målet ska uppnås dels genom teoretisk undervisning, dels genom praktiska övningar t.ex. att deltagarna får skriva en väktarrapport om ett fingerat utfört uppdrag.
 
-Tekniska hjälpmedel vid bevakningen såsom fordon, värdeväskor, övervakningskameror, larmcentral, larmbågar och andra förekommande larmanordningar.
+Beräknad tid: 10 timmar.
 
-Deltagaren ska efter utbildningsmomentet känna till och kunna hantera de tekniska hjälpmedel som väktare normalt använder i bevakningen.
+Ämne: Tekniska hjälpmedel vid bevakningen
 
-Målet ska uppnås genom teoretisk undervisning och genom praktiska övningar i att hantera de tekniska hjälpmedlen.
+Innehåll: Tekniska hjälpmedel vid bevakningen såsom fordon, värdeväskor, övervakningskameror, larmcentral, larmbågar och andra förekommande larmanordningar.
 
-8 timmar.
+Mål: Deltagaren ska efter utbildningsmomentet känna till och kunna hantera de tekniska hjälpmedel som väktare normalt använder i bevakningen.
 
-@transitions 
-Brand
+Genomförande: Målet ska uppnås genom teoretisk undervisning och genom praktiska övningar i att hantera de tekniska hjälpmedlen.
 
-Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
+Beräknad tid: 8 timmar.
 
-Deltagarna ska efter utbildningen ha kunskap om hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder. Målet ska uppnås genom teoretisk undervisning och genom att deltagarna praktiskt får öva att släcka en brand samt leda en utrymning av en eldhärjad lokal.
+Ämne: Brand
+
+Innehåll: Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
+
+Mål: Deltagarna ska efter utbildningen ha kunskap om hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder.
+
+Genomförande: Målet ska uppnås genom teoretisk undervisning och genom att deltagarna praktiskt får öva att släcka en brand samt leda en utrymning av en eldhärjad lokal.
 
 Ämnet ska ledas av en person som med godkänt resultat lägst genomgått utbildning för räddningsinsats i regi av Myndigheten för samhällsskydd och beredskap (MSB) eller motsvarande utbildning i äldre system.
 
-10 timmar.
+Beräknad tid: 10 timmar.
 
-@transitions 
-Yrkesetik och moral
+Ämne: Yrkesetik och moral
 
-Värderingar, människosyn, mental förberedelse för frestelser i bevakningsarbetet.
+Innehåll: Värderingar, människosyn, mental förberedelse för frestelser i bevakningsarbetet.
 
-Deltagarna ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt väktararbete. Deltagarna ska även i viss mån kunna förutse och identifiera de moraliska dilemman och frestelser som en väktare kan utsättas för i samband med sitt arbete.
+Mål: Deltagarna ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt väktararbete. Deltagarna ska även i viss mån kunna förutse och identifiera de moraliska dilemman och frestelser som en väktare kan utsättas för i samband med sitt arbete.
 
-Målet ska uppnås genom att man i diskussioner och rollspel analyserar situationer som bygger på verkliga eller fingerade situationer.
+Genomförande: Målet ska uppnås genom att man i diskussioner och rollspel analyserar situationer som bygger på verkliga eller fingerade situationer.
 
 Ämnet ska ledas av en person med intresse och god fallenhet för yrkesetiska frågeställningar.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Olaga diskriminering och mänskliga beteenden
+Ämne: Olaga diskriminering och mänskliga beteenden
 
-16 kap. 10 § brottsbalken och diskrimineringslagen (2008:567).
+Innehåll: 16 kap. 10 § brottsbalken och diskrimineringslagen (2008:567).
 
-Deltagarna ska efter utbildningen ha kunskap om vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. Deltagarna ska också ha fått en övergripande kunskap om tankesätt och beteenden, som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden. Målet ska uppnås genom problembaserad inlärning, PMFS 2017:10 undervisning och diskussioner i grupp. Särskilt ska brottet olaga diskriminering analyseras med utgångspunkt från rättsfall på området.
+Mål: Deltagarna ska efter utbildningen ha kunskap om vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. Deltagarna ska också ha fått en övergripande kunskap om tankesätt och beteenden, som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden.
+
+Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning och diskussioner i grupp. Särskilt ska brottet olaga diskriminering analyseras med utgångspunkt från rättsfall på området.
 
 Även övrig lagstiftning mot diskriminering ska gås igenom på ett övergripande sätt. Dessutom ska de skillnader i tankesätt och beteende belysas som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-@transitions 
-Konflikthantering och självskydd
+Ämne: Konflikthantering och självskydd
 
-Konflikthantering och annan yrkespsykologi.
+Innehåll: Konflikthantering och annan yrkespsykologi.
 
 Säkerhetstänkande, greppteknik, tekniker för användande av gummibatong, information om de medicinska risker som följer med användandet av olika former av våld.
 
-Att ge deltagarna sådana kunskaper i konflikthantering att de kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong eller annat våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagaren ska också ha fått kunskap om de medicinska risker som följer med användandet av batong och andra former av våld.
+Mål: Att ge deltagarna sådana kunskaper i konflikthantering att de kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong eller annat våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagaren ska också ha fått kunskap om de medicinska risker som följer med användandet av batong och andra former av våld.
 
-Målet ska uppnås genom att med utgångspunkt från Polismyndighetens handbok i självskydd lämpliga metoder lärs ut i teori och praktik om hur man avvärjer angrepp mot kroppen genom att använda grepp och gummibatong. Den praktiska delen ska bl.a. bestå av ett rollspel där deltagarna får i uppgift att lösa en fingerad konfliktsituation.
+Genomförande: Målet ska uppnås genom att med utgångspunkt från Polismyndighetens handbok i självskydd lämpliga metoder lärs ut i teori och praktik om hur man avvärjer angrepp mot kroppen genom att använda grepp och gummibatong. Den praktiska delen ska bl.a. bestå av ett rollspel där deltagarna får i uppgift att lösa en fingerad konfliktsituation.
 
 Samtliga delar i självskyddsdelen ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Handfängsel
+Ämne: Handfängsel
 
-– 10 § polislagen (1984:387), 4 § Häkteslagen
-
-(2010:611) och 9 kap. 12 § denna författning,
+Innehåll: – 10 § polislagen (1984:387), 4 § Häkteslagen (2010:611) och 9 kap. 12 § denna författning,
 
 – materialkunskap,
 
@@ -1337,7 +1315,7 @@ Handfängsel
 
 – handfängselteknik.
 
-Deltagaren ska efter att ha genomgått ämnet ha
+Mål: Deltagaren ska efter att ha genomgått ämnet ha
 
 – teknisk färdighet,
 
@@ -1345,246 +1323,212 @@ Deltagaren ska efter att ha genomgått ämnet ha
 
 – förmåga till korrekt bedömning och fatta rätt beslut,
 
-– förståelse för de medicinska risker som finns,
-
-samt
+– förståelse för de medicinska risker som finns, samt
 
 – kunskap om lagstödet i samband med handfängselanvändning.
 
-Ämnet ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
+Genomförande: Ämnet ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
 Eleven ska innan ämnet påbörjas ha genomgått ämnet Konflikthantering och självskydd.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-@transitions 
-Akutsjukvård
+Ämne: Akutsjukvård
 
-ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
+Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
-Efter att ha genomgått utbildningsmomentet ska deltagarna kunna ge första hjälpen.
+Mål: Efter att ha genomgått utbildningsmomentet ska deltagarna kunna ge första hjälpen.
 
-Målet ska uppnås genom teori och praktiska övningar och följa rekommendationer och riktlinjerutfärdade av Svenska rådet för Hjärt/Lungräddning. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå.
+Genomförande: Målet ska uppnås genom teori och praktiska övningar och följa rekommendationer och riktlinjerutfärdade av Svenska rådet för Hjärt/Lungräddning. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov PMFS 2017:10
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
 
 Det praktiska provet ska utföras i form av ett rollspel där deltagarna på ett godtagbart sätt ska lösa en konstruerad konfliktsituation med hjälp av den kunskap de fått i utbildningen.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-@transitions 
 Väktargrundutbildning del 2
 
-@transitions 
 40 lektionstimmar
 
 Behörig att få tillträde till del 2 är den som har genomgått del 1 enligt denna föreskrift (eller enligt RPSFS 2012:18) med godkänt resultat och som genomgått praktisk yrkesträning enligt 7 kap. 1–2 §§ eller arbetsplatsförlagt lärande enligt 7 kap. 3 §.
 
-@transitions 
-Ämne Bevakningsjuridik
+Ämne: Bevakningsjuridik
 
-@transitions 
-Innehåll 2 kap. regeringsformen, 24 kap. 7 § andra stycket
+Innehåll: 2 kap. regeringsformen, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation över frihetsberövande enligt 10 kap. 1–3 §§ FAP 573-1.
 
-rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation över frihetsberövande enligt 10 kap. 1–3 §§ FAP 573-1.
+Mål: Deltagaren ska efter utbildningsmomentet ha fördjupade juridiska kunskaper om de regler som styr en väktares arbete.
 
-@transitions 
-Mål Deltagaren ska efter utbildningsmomentet ha fördjupade juridiska kunskaper om de regler som styr en väktares arbete.
-
-@transitions 
-Genomförande Målet ska nås genom att de nödvändiga juridiska
-
-kunskaperna lärs ut genom undervisning, och seminariediskussioner med utgångspunkt från situationer som uppstått eller kan tänkas uppstå i väktarens vardagsarbete eller andra verklighetsbaserade fall.
+Genomförande: Målet ska nås genom att de nödvändiga juridiska kunskaperna lärs ut genom undervisning, och seminariediskussioner med utgångspunkt från situationer som uppstått eller kan tänkas uppstå i väktarens vardagsarbete eller andra verklighetsbaserade fall.
 
 Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med motsvarande utbildning.
 
-@transitions 
-Beräknad tid 8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Ämne Bevakningstjänst
+Ämne: Bevakningstjänst
 
-@transitions 
-Innehåll Personligt uppträdande vid stationär och ronderande bevakning, såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
+Innehåll: Personligt uppträdande vid stationär och ronderande bevakning, såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
 
-Deltagaren ska efter utbildningsmomentet ha fått PMFS 2017:10 en fördjupad kunskap om de olika former av bevakning som väktare normalt utför och vad en väktare har att särskilt beakta vid utförandet av dessa.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en fördjupad kunskap om de olika former av bevakning som väktare normalt utför och vad en väktare har att särskilt beakta vid utförandet av dessa.
 
-Målet ska uppnås genom teoretisk undervisning och seminariediskussioner med utgångspunkt från de praktiska erfarenheter väktaren har fått under sitt handledda bevakningsarbete.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariediskussioner med utgångspunkt från de praktiska erfarenheter väktaren har fått under sitt handledda bevakningsarbete.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Konflikthantering och självskydd
+Ämne: Konflikthantering och självskydd
 
-Konflikthantering och annan yrkespsykologi.
+Innehåll: Konflikthantering och annan yrkespsykologi.
 
 Säkerhetstänkande, greppteknik, användande av utrustning såsom föreskriven gummibatong, handfängsel och rollspel.
 
-Att ge deltagarna en fördjupad kunskap i konflikthantering så att de ges bättre förutsättningar att lösa konfliktsituationer utan att behöva använda våld. I de fall våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används.
+Mål: Att ge deltagarna en fördjupad kunskap i konflikthantering så att de ges bättre förutsättningar att lösa konfliktsituationer utan att behöva använda våld. I de fall våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används.
 
-Målet ska uppnås genom att med utgångspunkt från Polismyndighetens handbok i självskydd lämpliga metoder lärs ut i teori och praktik om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och gummibatong. Den praktiska delen ska bl.a. bestå av ett rollspel. Om möjligt ska undervisningen utgå från någon verklighetsbaserad konfliktsituation som väktaren varit med om.
+Genomförande: Målet ska uppnås genom att med utgångspunkt från Polismyndighetens handbok i självskydd lämpliga metoder lärs ut i teori och praktik om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och gummibatong. Den praktiska delen ska bl.a. bestå av ett rollspel. Om möjligt ska undervisningen utgå från någon verklighetsbaserad konfliktsituation som väktaren varit med om.
 
 Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Arbetsmiljö
+Ämne: Arbetsmiljö
 
-Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö.
+Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö.
 
-Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om bevakningsföretagets arbetsmiljöansvar bl.a. i förhållande till kundens ansvar och hur väktaren genom egna åtgärder kan förebygga och undvika risker i sin arbetsmiljö.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om bevakningsföretagets arbetsmiljöansvar bl.a. i förhållande till kundens ansvar och hur väktaren genom egna åtgärder kan förebygga och undvika risker i sin arbetsmiljö.
 
-Målet ska uppnås genom undervisning och genom att diskutera deltagarnas erfarenheter.
+Genomförande: Målet ska uppnås genom undervisning och genom att diskutera deltagarnas erfarenheter.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Samhällets rättsvårdande myndigheter
+Ämne: Samhällets rättsvårdande myndigheter
 
-Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation och roll i rättskedjan.
+Innehåll: Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation och roll i rättskedjan.
 
-Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om bevakningsföretagens och de rättsvårdande myndigheternas organisation och deras roller i samhällets brottsbekämpande verksamhet.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om bevakningsföretagens och de rättsvårdande myndigheternas organisation och deras roller i samhällets brottsbekämpande verksamhet.
 
-Målet ska uppnås genom teoretisk undervisning och diskussioner med utgångspunkt i deltagarnas egna kontakter med de berörda enheterna.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussioner med utgångspunkt i deltagarnas egna kontakter med de berörda enheterna.
 
-2 timmar.
+Beräknad tid: 2 timmar.
 
-@transitions 
-Droger
+Ämne: Droger
 
-Svensk narkotikapolitik, preparatkännedom och symptom.
+Innehåll: Svensk narkotikapolitik, preparatkännedom och symptom.
 
-Deltagarna ska efter utbildningsmomentet ha fått övergripande kunskap om svensk narkotikapolitik, hur de vanligast förekommande drogerna ser ut och symptom på påverkan av dessa.
+Mål: Deltagarna ska efter utbildningsmomentet ha fått övergripande kunskap om svensk narkotikapolitik, hur de vanligast förekommande drogerna ser ut och symptom på påverkan av dessa.
 
-Målet ska uppnås genom undervisning. De vanli- PMFS 2017:10 gaste preparaten ska om möjligt förevisas genom Polisens försorg. Om så inte sker ska bilder på preparaten visas för deltagarna.
+Genomförande: Målet ska uppnås genom undervisning. De vanligaste preparaten ska om möjligt förevisas genom Polisens försorg. Om så inte sker ska bilder på preparaten visas för deltagarna.
 
-2 timmar.
+Beräknad tid: 2 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
 
 Det praktiska provet ska utföras i form av ett rollspel där deltagarna på ett godtagbart sätt ska lösa en konstruerad konfliktsituation med hjälp av den kunskap de fått i utbildningen.
 
-4 timmar. Bilaga 2 – Fortbildning för väktare (exempel)
+Beräknad tid: 4 timmar.
 
-@transitions 
+@appendix Bilaga 2 – Fortbildning för väktare (exempel)
 30 lektionstimmar
 
 Ämnesval och omfattning får anpassas efter det verksamhetsslag som väktaren utför.
 
 Behörig att få tillträde till kursen är den som är tidigare genomgått föreskriven grund- eller fortbildning för väktare.
 
-@transitions 
-Ämne Regler som styr bevakningsföretagens bevak-
+Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
 
-@transitions 
-ningsverksamhet
+Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
-@transitions 
-Innehåll Lagen (1974:191) och förordningen (1989:149) om
+Mål: Deltagarna ska efter utbildningsmomentet ha fått en övergripande information om vilka krav som ställs på auktoriserade bevaknings- och utbildningsföretag, vad sådana företag får åta sig för arbetsuppgifter, samt vilka former av bevakning som fordrar särskild föreskriven utbildning.
 
-bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
+Genomförande: Målet uppnås genom undervisning i grupp. Syftet med bestämmelserna i de uppräknade författningarna ska gås igenom.
 
-@transitions 
-Mål Deltagarna ska efter utbildningsmomentet ha fått en
+Beräknad tid: 2 timmar.
 
-övergripande information om vilka krav som ställs på auktoriserade bevaknings- och utbildningsföretag, vad sådana företag får åta sig för arbetsuppgifter, samt vilka former av bevakning som fordrar särskild föreskriven utbildning.
+Ämne: Bevakningsjuridik
 
-@transitions 
-Genomförande Målet uppnås genom undervisning i grupp. Syftet
+Innehåll: 2 kap. regeringsformen, FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1.
 
-med bestämmelserna i de uppräknade författningarna ska gås igenom.
-
-@transitions 
-Beräknad tid 2 timmar.
-
-@transitions 
-Ämne Bevakningsjuridik
-
-@transitions 
-Innehåll 2 kap. regeringsformen, FN:s konvention om barnets
-
-rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1. Deltagaren ska efter utbildningsmomentet ha blivit PMFS 2017:10 uppdaterad på lagändringar och ändrad rättspraxis inom bevakningsjuridiken. Han eller hon ska vidare ha fått en övergripande information om övriga relevanta bestämmelser som styr väktares bevakningsarbete.
+Mål: Deltagaren ska efter utbildningsmomentet ha blivit uppdaterad på lagändringar och ändrad rättspraxis inom bevakningsjuridiken. Han eller hon ska vidare ha fått en övergripande information om övriga relevanta bestämmelser som styr väktares bevakningsarbete.
 
 Deltagaren ska också ha ökat sin färdighet att skriftligen redogöra för de juridiska överväganden som har föregått ett gripande enligt 24 kap. 7 § rättegångsbalken eller 35 § lag med särskilda bestämmelser om unga lagöverträdare eller annat ingripande med anledning av brott.
 
 Deltagaren ska också kunna redogöra för vad som särskilt ska beaktas vid ingripanden mot barn och unga lagöverträdare
 
-Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut genom problembaserad inlärning och undervisning samt seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen).
+Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut genom problembaserad inlärning och undervisning samt seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen).
 
 Deltagaren ska vidare, med hänsyn till föreskriven rapporterings- och dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande eller annat ingripande med anledning av brott.
 
 Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Arbetsmiljö Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö Deltagaren ska efter utbildningsmomentet ha övergripande kunskaper om både sitt eget och bevakningsföretagets ansvar i arbetsmiljöarbetet Målet ska uppnås genom dels teoretisk undervisning och diskussion i grupp med utgångspunkt i vanligt förekommande arbetsmiljöproblem som kan uppstå i bevakningsarbetet. 2 timmar.
+Ämne: Arbetsmiljö
 
-@transitions 
-Tekniska hjälpmedel vid bevakningen
+Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö
 
-Information om utvecklingen av tekniska hjälpmedel vid bevakning såsom fordon, värdeväskor, övervakningskameror, larmcentraler, larmbågar och andra förekommande larmanordningar.
+Mål: Deltagaren ska efter utbildningsmomentet ha övergripande kunskaper om både sitt eget och bevakningsföretagets ansvar i arbetsmiljöarbetet
 
-Deltagaren ska efter utbildningsmomentet ha fått en övergripande kännedom om utvecklingen av de tekniska hjälpmedel som väktare normalt använder i bevakningen.
+Genomförande: Målet ska uppnås genom dels teoretisk undervisning och diskussion i grupp med utgångspunkt i vanligt förekommande arbetsmiljöproblem som kan uppstå i bevakningsarbetet.
 
-Målet ska uppnås genom teoretisk undervisning och, vid behov, genom praktisk förevisning av nya tekniska hjälpmedel.
+Beräknad tid: 2 timmar.
 
-2 timmar.
+Ämne: Tekniska hjälpmedel vid bevakningen
 
-@transitions 
-Brand
+Innehåll: Information om utvecklingen av tekniska hjälpmedel vid bevakning såsom fordon, värdeväskor, övervakningskameror, larmcentraler, larmbågar och andra förekommande larmanordningar.
 
-Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en övergripande kännedom om utvecklingen av de tekniska hjälpmedel som väktare normalt använder i bevakningen.
 
-Deltagarna ska efter utbildningen ha fått information om utvecklingen och nya rön på brandskyddsområdet och en repetition av hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och, vid behov, genom praktisk förevisning av nya tekniska hjälpmedel.
 
-Målet ska uppnås genom undervisning och genom att deltagarna praktiskt får öva att släcka en brand samt leda en utrymning av en eldhärjad lokal.
+Beräknad tid: 2 timmar.
+
+Ämne: Brand
+
+Innehåll: Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
+
+Mål: Deltagarna ska efter utbildningen ha fått information om utvecklingen och nya rön på brandskyddsområdet och en repetition av hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder .
+
+Genomförande: Målet ska uppnås genom undervisning och genom att deltagarna praktiskt får öva att släcka en brand samt leda en utrymning av en eldhärjad lokal.
 
 Ämnet ska ledas av en person som med godkänt resultat lägst genomgått utbildning för räddningsinsats i regi av myndigheten för samhällsskydd och beredskap (MSB) eller motsvarande utbildning i äldre system
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Yrkesetik och moral
+Ämne: Yrkesetik och moral
 
-Värderingar, människosyn samt mental förberedelse för frestelser i bevakningsarbetet. Deltagarna ska efter utbildningen ha fått en god PMFS 2017:10 yrkesetisk grund att utgå ifrån i sitt bevakningsarbete. Deltagarna ska även i större utsträckning kunna förutse och identifiera de moraliska dilemman och frestelser som en väktare kan utsättas för i samband med sitt arbete.
+Innehåll: Värderingar, människosyn samt mental förberedelse för frestelser i bevakningsarbetet.
 
-Målet ska uppnås genom att i diskussioner och rollspel analysera situationer som bygger på verkliga eller fingerade händelser.
+Mål: Deltagarna ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt bevakningsarbete. Deltagarna ska även i större utsträckning kunna förutse och identifiera de moraliska dilemman och frestelser som en väktare kan utsättas för i samband med sitt arbete.
+
+Genomförande: Målet ska uppnås genom att i diskussioner och rollspel analysera situationer som bygger på verkliga eller fingerade händelser.
 
 Ämnet ska ledas av en person med intresse och god fallenhet för yrkesetiska frågeställningar.
 
-2 timmar.
+Beräknad tid: 2 timmar.
 
-@transitions 
-Olaga diskriminering och mänskliga beteenden
+Ämne: Olaga diskriminering och mänskliga beteenden
 
-16 kap. 9 § brottsbalken och diskrimineringslagen (2008:567).
+Innehåll: 16 kap. 9 § brottsbalken och diskrimineringslagen (2008:567).
 
-Deltagarna ska efter utbildningen ha fått en repetition över vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. De ska också ha fått en övergripande information om tankesätt och beteenden, som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden.
+Mål: Deltagarna ska efter utbildningen ha fått en repetition över vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. De ska också ha fått en övergripande information om tankesätt och beteenden, som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden.
 
-Målet ska uppnås genom problembaserad inlärning, undervisning och diskussioner utifrån situationer som deltagarna kommit i kontakt med genom bevakningsarbetet.
+Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning och diskussioner utifrån situationer som deltagarna kommit i kontakt med genom bevakningsarbetet.
 
 Även övrig lagstiftning mot diskriminering ska gås igenom på ett övergripande sätt.
 
-1 timme.
+Beräknad tid: 1 timme.
 
-@transitions 
-Konflikthantering och självskydd
+Ämne: Konflikthantering och självskydd
 
-– Konflikthantering och annan yrkespsykologi,
+Innehåll: – Konflikthantering och annan yrkespsykologi,
 
 – säkerhetstänkande,
 
@@ -1596,435 +1540,403 @@ Konflikthantering och självskydd
 
 – rollspel med utgångspunkt i en fingerad konfliktsituation.
 
-Deltagarna ska efter utbildningsmomentet ha repeterat och förbättrat sina kunskaper i konflikthantering så att de i större utsträckning kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong, handfängsel eller annat våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagaren ska också ha fått kunskap om de medicinska risker som följer med användandet av batong, handfängsel och andra former av våld.
+Mål: Deltagarna ska efter utbildningsmomentet ha repeterat och förbättrat sina kunskaper i konflikthantering så att de i större utsträckning kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong, handfängsel eller annat våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagaren ska också ha fått kunskap om de medicinska risker som följer med användandet av batong, handfängsel och andra former av våld.
 
-Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder repeteras och läras ut om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och batong i såväl teori som praktik.
+Genomförande: Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder repeteras och läras ut om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och batong i såväl teori som praktik.
 
 Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-@transitions 
-Akutsjukvård
+Ämne: Akutsjukvård
 
-ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
+Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
-Deltagaren ska efter utbildningsmomentet ha fått en repetition i ABCDE och kunna ge första hjälpen. Målet ska uppnås genom teori och praktiska öv- PMFS 2017:10 ningar.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en repetition i ABCDE och kunna ge första hjälpen.
+
+Genomförande: Målet ska uppnås genom teori och praktiska övningar.
 
 Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå i ämnet.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
 
 Det praktiska provet ska utföras i form av ett rollspel där deltagarna på ett godtagbart sätt ska lösa en konstruerad bevakningsuppgift med hjälp av den kunskap de fått i utbildningen.
 
-2 timmar. Bilaga 3 – Utbildning för föreståndare
+Beräknad tid: 2 timmar.
 
-@transitions 
-Regler som styr bevakningsföretagens
+@appendix Bilaga 3 – Utbildning för föreståndare
+44 lektionstimmar
 
-@transitions 
-bevakningsverksamhet
+Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
 
-Lag (1974:191) och förordning (1989:149) om bevakningsföretag samt Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal.
+Innehåll: Lag (1974:191) och förordning (1989:149) om bevakningsföretag samt Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal.
 
-Deltagarna ska efter utbildningsmomentet ha fått en ingående kunskap om de krav som lagstiftaren ställer på auktoriserade utbildnings- och bevakningsföretag samt vad sådana företag får åta sig för arbetsuppgifter. Deltagaren ska också känna till de krav som ställs på en väktare, vilka olika former av bevakning som fordrar särskild föreskriven utbildning och vilken utrustning som ska och får bäras.
+Mål: Deltagarna ska efter utbildningsmomentet ha fått en ingående kunskap om de krav som lagstiftaren ställer på auktoriserade utbildnings- och bevakningsföretag samt vad sådana företag får åta sig för arbetsuppgifter. Deltagaren ska också känna till de krav som ställs på en väktare, vilka olika former av bevakning som fordrar särskild föreskriven utbildning och vilken utrustning som ska och får bäras.
 
-Målet ska uppnås genom undervisning i grupp. Syftet med bestämmelser i de uppräknade författningarna ska gås igenom noggrant.
+Genomförande: Målet ska uppnås genom undervisning i grupp. Syftet med bestämmelser i de uppräknade författningarna ska gås igenom noggrant.
 
 Utbildningsmomentet ska ledas av en person med 15 högskolepoäng i juridik eller med motsvarande kunskapsnivå.
 
-16 timmar.
+Beräknad tid: 16 timmar.
 
-@transitions 
-Föreståndarens roll och ansvar
+Ämne: Föreståndarens roll och ansvar
 
-Föreståndarens ansvar för att företagets verksamhet utförs på ett sakkunnigt och omdömesgillt sätt samt i överensstämmelse med god sed. Föreståndarens skyldighet att se till att företagets personal är laglydig och lämplig, har föreskriven utbildning, uniform och utrustning i övrigt. Föreståndarens kontakter med och ansvar mot länsstyrelsen och kunder.
+Innehåll: Föreståndarens ansvar för att företagets verksamhet utförs på ett sakkunnigt och omdömesgillt sätt samt i överensstämmelse med god sed. Föreståndarens skyldighet att se till att företagets personal är laglydig och lämplig, har föreskriven utbildning, uniform och utrustning i övrigt. Föreståndarens kontakter med och ansvar mot länsstyrelsen och kunder.
 
-Vidare föreståndarens ansvar för att verksamheten bedrivs i enlighet med gällande regler, t.ex. yrkestrafiklagen (1998:490), vapenlagen (1996:67) m.fl. Deltagaren ska efter utbildningsmomentet ha fått en PMFS 2017:10 ingående kunskap om de uppgifter och ansvar som åvilar en föreståndare och vilken organisatorisk ställning han eller hon ska ha i företaget för att kunna fullgöra sitt arbete på ett fullgott sätt.
+Vidare föreståndarens ansvar för att verksamheten bedrivs i enlighet med gällande regler, t.ex. yrkestrafiklagen (1998:490), vapenlagen (1996:67) m.fl.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en ingående kunskap om de uppgifter och ansvar som åvilar en föreståndare och vilken organisatorisk ställning han eller hon ska ha i företaget för att kunna fullgöra sitt arbete på ett fullgott sätt.
 
 Deltagaren ska vidare ha fått konkret kunskap om vilka åtgärder som bör vidtas, i företaget och gentemot länsstyrelsen och kund, för att komma till rätta med felaktigheter i verksamheten.
 
-Målet ska uppnås genom teoretisk undervisning och genom rollspel där deltagaren i fingerade konfliktsituationer får öva sig att fullgöra de uppgifter som åvilar föreståndaren.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och genom rollspel där deltagaren i fingerade konfliktsituationer får öva sig att fullgöra de uppgifter som åvilar föreståndaren.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Arbetsrätt
+Ämne: Arbetsrätt
 
-Lagen (1982:80) om anställningsskydd, lagen (1976:580) om medbestämmande i arbetslivet, arbetsmiljölagen (1977:1160), arbetstidslagen (1982:673), arbetstidsavtal och för bevakningsarbetet relevanta föreskrifter i Arbetsmiljöverkets författningssamling.
+Innehåll: Lagen (1982:80) om anställningsskydd, lagen (1976:580) om medbestämmande i arbetslivet, arbetsmiljölagen (1977:1160), arbetstidslagen (1982:673), arbetstidsavtal och för bevakningsarbetet relevanta föreskrifter i Arbetsmiljöverkets författningssamling.
 
-Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap i de arbetsrättsliga bestämmelser som är relevanta när bevakningsarbete utförs.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap i de arbetsrättsliga bestämmelser som är relevanta när bevakningsarbete utförs.
 
-Målet ska uppnås genom att deltagarna undervisas i grupp.
+Genomförande: Målet ska uppnås genom att deltagarna undervisas i grupp.
 
 Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Samhällets rättsvårdande myndigheter
+Ämne: Samhällets rättsvårdande myndigheter
 
-Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation, roller och uppgifter i rättskedjan. Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om de rättsvårdande myndigheter som bevakningsföretag ofta har kontakter med och dessa myndigheters organisation och roll i samhällets brottsbekämpande verksamhet.
+Innehåll: Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation, roller och uppgifter i rättskedjan.
 
-Målet ska uppnås genom teoretisk undervisning och diskussioner. Särskild uppmärksamhet ska ägnas åt bevakningsföretagens kontakter med polismyndigheterna.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått övergripande kunskap om de rättsvårdande myndigheter som bevakningsföretag ofta har kontakter med och dessa myndigheters organisation och roll i samhällets brottsbekämpande verksamhet.
 
-4 timmar.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussioner. Särskild uppmärksamhet ska ägnas åt bevakningsföretagens kontakter med polismyndigheterna.
 
-@transitions 
-Redovisning och skatterätt
+Beräknad tid: 4 timmar.
 
-Bokföringslagen (1999:1078), inkomstskattelagen (1999:1229) och lagen (1968:430) om mervärdesskatt m.fl.
+Ämne: Redovisning och skatterätt
 
-Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om företags skyldighet att bokföra transaktioner, upprätta årsredovisning samt att betala skatt.
+Innehåll: Bokföringslagen (1999:1078), inkomstskattelagen (1999:1229) och lagen (1968:430) om mervärdesskatt m.fl.
 
-Målet ska uppnås genom undervisning i grupp.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om företags skyldighet att bokföra transaktioner, upprätta årsredovisning samt att betala skatt.
+
+Genomförande: Målet ska uppnås genom undervisning i grupp.
 
 Utbildningsmomentet ska ledas av en person med 10 poäng i ekonomi eller skatterätt eller med minst motsvarande kunskapsnivå.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov i form av ett rollspel.
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov i form av ett rollspel.
 
 Det praktiska provet ska utföras i form av ett rollspel där deltagarna på ett godtagbart sätt ska lösa en konstruerad konfliktsituation med hjälp av den kunskap de fått i utbildningen.
 
-4 timmar. Bilaga 4 – Utbildning i värdetransport
+Beräknad tid: 4 timmar.
 
-@transitions 
+@appendix Bilaga 4 – Utbildning i värdetransport
 50 lektionstimmar
 
 Endast den som är behörig att utföra arbete som väktare eller genomgår utbildning i särskild ordning enligt 7 kap. 2 § 3 st. får antas till utbildningen.
 
-@transitions 
-Ämne Allmänt om värdetransporter
+Ämne: Allmänt om värdetransporter
 
-@transitions 
-Innehåll Lagen (1974:191) och förordningen (1989:149) om
+Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag, arbetsmiljölagen (1977:1160) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
-bevakningsföretag, arbetsmiljölagen (1977:1160) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
+Mål: Deltagarna ska efter utbildningsmomentet ha en god kunskap om vilka bestämmelser som gäller för auktoriserade bevakningsföretag i allmänhet och för företag som utför värdetransporter i synnerhet.
 
-@transitions 
-Mål Deltagarna ska efter utbildningsmomentet ha en god
+Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå. Målet ska uppnås genom teoretisk undervisning.
 
-kunskap om vilka bestämmelser som gäller för auktoriserade bevakningsföretag i allmänhet och för företag som utför värdetransporter i synnerhet.
+Beräknad tid: 4 timmar.
 
-@transitions 
-Genomförande Utbildningsmomentet ska ledas av en person med 15
+Ämne: Tekniska hjälpmedel vid bevakningen
 
-poäng i juridik eller med minst motsvarande kunskapsnivå. Målet ska uppnås genom teoretisk undervisning.
+Innehåll: 9 kap. FAP 573-1 med inriktning på värdeväskor, larmcentraler, infärgning m.m.
 
-@transitions 
-Beräknad tid 4 timmar.
+Mål: Deltagaren ska efter utbildningsmomentet känna till och kunna hantera de tekniska hjälpmedel som föreskrivs för värdetransporter.
 
-@transitions 
-Ämne Tekniska hjälpmedel vid bevakningen
+Genomförande: Målet ska uppnås genom både teoretisk och praktiskt undervisning. Grundläggande teoretisk undervisning ska ges om funktionen hos olika tekniska hjälpmedlen samt vad som måste beaktas när olika hjälpmedel kombineras. Deltagarna ska praktiskt öva sig i att hantera de hjälpmedel som normalt används vid värdetransporter och få vetskap om hur ATM-maskiner fylls på.
 
-@transitions 
-Innehåll 9 kap. FAP 573-1 med inriktning på värdeväskor,
+Beräknad tid: 8 timmar.
 
-larmcentraler, infärgning m.m.
+Ämne: Arbetsetik och moral
 
-@transitions 
-Mål Deltagaren ska efter utbildningsmomentet känna till
+Innehåll: Värderingar samt mental förberedelse för de frestelser som kan uppstå i samband med värdetransportarbete. Kunskap om relationen bevakningsföretag, väktare och kund. Hantering av känslig information.
 
-och kunna hantera de tekniska hjälpmedel som föreskrivs för värdetransporter.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en god yrkesetisk grund att utgå ifrån i sitt värdetransportarbete. Deltagaren ska vidare vara mentalt förberedd på dels de frestelser som kan uppstå när stora summor pengar hanteras, dels att kriminella personer försöker närma sig i syfte att söka information om värdetransporter i brottsligt syfte. Deltagaren ska även göras medveten om riskerna med spridande av information både internt och externt samt vikten av särskild uppmärksamhet och noggrannhet i arbetet.
 
-@transitions 
-Genomförande Målet ska uppnås genom både teoretisk och praktiskt
+Genomförande: Målet ska uppnås genom diskussioner i grupp och rollspel.
 
-undervisning. Grundläggande teoretisk undervisning ska ges om funktionen hos olika tekniska hjälpmedlen samt vad som måste beaktas när olika hjälpmedel kombineras. Deltagarna ska praktiskt öva sig i att hantera de hjälpmedel som normalt används vid värdetransporter och få vetskap om hur ATM-maskiner fylls på.
+Beräknad tid: 6 timmar.
 
-@transitions 
-Beräknad tid 8 timmar.
+Ämne: Brottsliga angrepp
 
-@transitions 
-Arbetsetik och moral
+Innehåll: 8 kap. 1, 4, 5, 6, 8 och 12 §§ brottsbalken, rättegångsbalken, Polismyndighetens föreskrifter och allmänna råd om fingeravtryck och annan signalementsupptagning, FAP 473-1 och Polisens och larmcentralers rutiner.
 
-Värderingar samt mental förberedelse för de frestelser som kan uppstå i samband med värdetransportarbete. Kunskap om relationen bevakningsföretag, väktare och kund. Hantering av känslig information.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått kunskap om rekvisiten för de brott som anges ovan och vidare kännedom om förberedelse eller försök till dessa brott. Deltagaren ska känna till hur polis eller larmcentral larmas, kunna lämna uppgifter om signalement, samt ha kännedom om hur brott mot värdetransporter utreds och vilka uppgifter som är särskilt viktiga.
 
-Deltagaren ska efter utbildningsmomentet ha fått en god yrkesetisk grund att utgå ifrån i sitt värdetransportarbete. Deltagaren ska vidare vara mentalt förberedd på dels de frestelser som kan uppstå när stora summor pengar hanteras, dels att kriminella personer försöker närma sig i syfte att söka information om värdetransporter i brottsligt syfte. Deltagaren ska även göras medveten om riskerna med spridande av information både internt och externt samt vikten av särskild uppmärksamhet och noggrannhet i arbetet.
+Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå. Målet ska uppnås genom teoretisk undervisning.
 
-Målet ska uppnås genom diskussioner i grupp och rollspel.
+Beräknad tid: 6 timmar.
 
-6 timmar.
+Ämne: Riskanalys
 
-@transitions 
-Brottsliga angrepp
+Innehåll: Analys av risker vid värdetransporter, mental förberedelse, trafikförordningen (1998:1276).
 
-8 kap. 1, 4, 5, 6, 8 och 12 §§ brottsbalken, rättegångsbalken, Polismyndighetens föreskrifter och allmänna råd om fingeravtryck och annan signalementsupptagning, FAP 473-1 och Polisens och larmcentralers rutiner.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en ökad kunskap om riskerna för brott vid värdetransportarbete och hur dessa kan förebyggas genom mental förberedelse och fortlöpande riskanalys. Deltagaren ska även ha fått en god kunskap om taktisk körning, variation av rutter, relevanta trafikbestämmelser och fordons placering vid i- och urlastning.
 
-Deltagaren ska efter utbildningsmomentet ha fått kunskap om rekvisiten för de brott som anges ovan och vidare kännedom om förberedelse eller försök till dessa brott. Deltagaren ska känna till hur polis eller larmcentral larmas, kunna lämna uppgifter om signalement, samt ha kännedom om hur brott mot värdetransporter utreds och vilka uppgifter som är särskilt viktiga.
-
-Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå. Målet ska uppnås genom teoretisk undervisning.
-
-6 timmar.
-
-@transitions 
-Riskanalys PMFS 2017:10
-
-Analys av risker vid värdetransporter, mental förberedelse, trafikförordningen (1998:1276). Deltagaren ska efter utbildningsmomentet ha fått en ökad kunskap om riskerna för brott vid värdetransportarbete och hur dessa kan förebyggas genom mental förberedelse och fortlöpande riskanalys. Deltagaren ska även ha fått en god kunskap om taktisk körning, variation av rutter, relevanta trafikbestämmelser och fordons placering vid i- och urlastning.
-
-Målet ska uppnås genom både teoretisk och praktisk undervisning. I den teoretiska undervisningen ska läras ut kunskap om riskanalys, mental förberedelse och vilka situationer som kan vara särskilt riskfyllda.
+Genomförande: Målet ska uppnås genom både teoretisk och praktisk undervisning. I den teoretiska undervisningen ska läras ut kunskap om riskanalys, mental förberedelse och vilka situationer som kan vara särskilt riskfyllda.
 
 I den praktiska delen ska deltagaren agera i ett rollspel där deltagaren får tillämpa den kunskap han eller hon fått i mental förberedelse, fortlöpande riskanalys, taktisk körning och placering av fordon vid i- och urlastning under en värdetransport.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av värdetransport.
 
-12 timmar.
+Beräknad tid: 12 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Skriftligt och praktiskt prov
+Innehåll: Skriftligt och praktiskt prov
 
-Deltagaren ska göra såväl ett teoretiskt som praktiskt prov för att visa att han eller hon tillgodogjort sig den kunskap som lärts ut under utbildningen.
+Genomförande: Deltagaren ska göra såväl ett teoretiskt som praktiskt prov för att visa att han eller hon tillgodogjort sig den kunskap som lärts ut under utbildningen.
 
 Vid det praktiska provet ska deltagaren göra en fortlöpande riskanalys av en fingerad värdetransport. Värdetransporten ska ha flera stopp på vägen och en fingerad påfyllning av en ATM-maskin ska ingå. Hotbilder ska finnas med, men något fullbordat rån ska inte ske. Deltagaren ska därvid visa att han eller hon är väl förtrogen med de tekniska hjälpmedlens funktion och att han på ett fullgott sätt tillgodogjort sig kunskap om taktisk placering av värdefordon, signalement och larmrutiner hos både larmcentral och polismyndighetens länskommunikationscentral.
 
 Vid det skriftliga provet ska deltagaren visa att han eller hon är väl förtrogen med de bestämmelser som gäller för auktoriserade bevakningsföretag i allmänhet och värdetransportföretag i synnerhet.
 
-14 timmar. Bilaga 5 – Utbildning för butikskontrollanter
+Beräknad tid: 14 timmar.
 
-@transitions 
+@appendix Bilaga 5 – Utbildning för butikskontrollanter
 40 lektionstimmar
 
 Endast den som är behörig att utföra arbete som väktare eller genomgår utbildning i särskild ordning enligt 7 kap. 2 § 3 st. får antas till utbildningen.
 
-@transitions 
-Ämne Butikskontroll
+Ämne: Butikskontroll
 
-@transitions 
-Innehåll Begreppen svinn och butikskontroll. Butikskontrollantens uppgifter och roll i arbetet med att minska svinnet i varuhus och butiker.
+Innehåll: Begreppen svinn och butikskontroll. Butikskontrollantens uppgifter och roll i arbetet med att minska svinnet i varuhus och butiker.
 
-@transitions 
-Mål Deltagaren ska efter utbildningsmomentet ha kännedom om hur varuhus och butiker arbetar för att minska svinnet, butikskontrollantens roll i detta arbete och vilka bevakningsuppgifter som innefattas i begreppet butikskontroll.
+Mål: Deltagaren ska efter utbildningsmomentet ha kännedom om hur varuhus och butiker arbetar för att minska svinnet, butikskontrollantens roll i detta arbete och vilka bevakningsuppgifter som innefattas i begreppet butikskontroll.
 
 Deltagaren ska vidare ha fått en allmän kunskap om hur omfattningen av svinnet utvecklats genom åren och hur stor del av detta som bedöms orsakas av stölder och liknande.
 
-@transitions 
-Genomförande Målet bör uppnås genom teoretisk undervisning i
+Genomförande: Målet bör uppnås genom teoretisk undervisning i grupp.
 
-grupp.
+Beräknad tid: 2 timmar.
 
-@transitions 
-Beräknad tid 2 timmar.
+Ämne: Bevakningsjuridik
 
-@transitions 
-Ämne Bevakningsjuridik
+Innehåll: FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 8, 12, 23 och 24 kap. brottsbalken, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387).
 
-@transitions 
-Innehåll FN:s konvention om barnets rättigheter, 24 kap. 7 §
-
-andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 8, 12, 23 och 24 kap. brottsbalken, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387). Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för en butikskontrollants arbete.
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för en butikskontrollants arbete.
 
 Deltagaren ska ha särskilt god kunskap om när våld och handfängsel får användas. Deltagaren ska vidare känna till gränsen för när ett gripande föreligger, kraven på uppsåt, när stöldbrott i butik ska anses vara fullbordat och de juridiska överväganden som ska göras inför ett gripande med stöd av 24 kap. 7 § andra stycket rättegångsbalken eller 35 § lagen med särskilda bestämmelser om unga lagöverträdare.
 
 Deltagaren ska också kunna redogöra för vad som särskilt ska beaktas vid ingripanden mot barn och unga lagöverträdare
 
-Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut genom problembaserad inlärning och undervisning i grupp samt seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen).
+Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut genom problembaserad inlärning och undervisning i grupp samt seminariediskussioner med utgångspunkt från verklighetsbaserade händelser (t.ex. rättsfall från Högsta domstolen).
 
 Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-10 timmar.
+Beräknad tid: 10 timmar.
 
-@transitions 
-Dokumentationsskyldighet
+Ämne: Dokumentationsskyldighet
 
-10 kap. Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
+Innehåll: 10 kap. Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
-Deltagaren ska skriftligen bl.a. kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt 24 kap. 7 § andra stycket rättegångsbalken eller 35 § lagen med särskilda bestämmelser om unga lagöverträdare och, i förekommande fall, varför våld använts. Deltagaren ska även i övrigt ha fått kunskap för att kunna fullgöra dokumentationsskyldigheten som föreskrivs i 10 kap. FAP 573-1. Deltagaren ska, med beaktande av föreskriven rappor- PMFS 2017:10 teringsskyldighet, utifrån verkliga eller konstruerade övningsexempel träna sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som ska föregå ett gripande och varför våld använts. Deltagaren ska även i övrigt öva sig i att fullgöra dokumentationsskyldigheten som föreskrivs i 10 kap. FAP 573-1.
+Mål: Deltagaren ska skriftligen bl.a. kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt 24 kap. 7 § andra stycket rättegångsbalken eller 35 § lagen med särskilda bestämmelser om unga lagöverträdare och, i förekommande fall, varför våld använts. Deltagaren ska även i övrigt ha fått kunskap för att kunna fullgöra dokumentationsskyldigheten som föreskrivs i 10 kap. FAP 573-1.
 
-4 timmar.
+Genomförande: Deltagaren ska, med beaktande av föreskriven rapporteringsskyldighet, utifrån verkliga eller konstruerade övningsexempel träna sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som ska föregå ett gripande och varför våld använts. Deltagaren ska även i övrigt öva sig i att fullgöra dokumentationsskyldigheten som föreskrivs i 10 kap. FAP 573-1.
 
-@transitions 
-Förenklad handläggningsrutin vid snatteri
+Beräknad tid: 4 timmar.
 
-Polismyndighetens föreskrifter och allmänna råd om en förenklad handläggningsrutin avseende snatteribrott, FAP 400-3.
+Ämne: Förenklad handläggningsrutin vid snatteri
 
-Deltagaren ska efter utbildningsmomentet kunna tillämpa förfarandet som beskrivs i FAP 400-3 på ett fullgott sätt.
+Innehåll: Polismyndighetens föreskrifter och allmänna råd om en förenklad handläggningsrutin avseende snatteribrott, FAP 400-3.
 
-Målet ska uppnås genom dels teoretisk undervisning genom att deltagaren får agera praktiskt i ett rollspel.
+Mål: Deltagaren ska efter utbildningsmomentet kunna tillämpa förfarandet som beskrivs i FAP 400-3 på ett fullgott sätt.
 
-4 timmar.
+Genomförande: Målet ska uppnås genom dels teoretisk undervisning genom att deltagaren får agera praktiskt i ett rollspel.
 
-@transitions 
-Konflikthantering och självskydd i butiksmiljö
+Beräknad tid: 4 timmar.
 
-Konflikthantering, taktiskt uppträdande och agerande i samband med ingripande i butiksmiljö. Säkerhetstänkande och placering av gripen i väntan på polis. Självskydd och användande av handfängsel.
+Ämne: Konflikthantering och självskydd i butiksmiljö
 
-Deltagaren ska efter utbildningsmomentet ha sådana kunskaper i konflikthantering att han eller hon kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong, handfängsel eller annat våld måste användas ska de ha tränats för gripanden i butiksmiljö så att bara det våld som behövs för att lösa uppgiften används. Målet ska nås genom undervisning och rollspel i uppbyggd butiksmiljö. Särskild uppmärksamhet ska ägnas åt problematiken som ofta uppstår när man ingriper i civila kläder.
+Innehåll: Konflikthantering, taktiskt uppträdande och agerande i samband med ingripande i butiksmiljö. Säkerhetstänkande och placering av gripen i väntan på polis. Självskydd och användande av handfängsel.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana kunskaper i konflikthantering att han eller hon kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong, handfängsel eller annat våld måste användas ska de ha tränats för gripanden i butiksmiljö så att bara det våld som behövs för att lösa uppgiften används.
+
+Genomförande: Målet ska nås genom undervisning och rollspel i uppbyggd butiksmiljö. Särskild uppmärksamhet ska ägnas åt problematiken som ofta uppstår när man ingriper i civila kläder.
 
 Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och batong i såväl teori som praktik.
 
 Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Butikskontrollens utförande och tillvägagångs-
+Ämne: Butikskontrollens utförande och tillvägagångssätt vid snatteri
 
-@transitions 
-sätt vid snatteri
+Innehåll: Information om de vanligaste tillvägagångssätten vid snatteri i butik, vilka som snattar och varför. Butikskontrollens utförande. Uppdragsgivarens önskemål om butikskontrollens utförande och de gränser lagstiftningen anger.
 
-Information om de vanligaste tillvägagångssätten vid snatteri i butik, vilka som snattar och varför. Butikskontrollens utförande. Uppdragsgivarens önskemål om butikskontrollens utförande och de gränser lagstiftningen anger.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om de vanligaste tillvägagångssätten vid snatteri, vilka typer av personer som bör övervakas extra noggrant (t.ex. personer som kan antas missbruka narkotika) och varför de snattar. Han eller hon ska vidare ha fått ingående kunskap om hur butikskontroll ska utföras för att ske på ett effektivt och rättssäkert sätt.
 
-Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om de vanligaste tillvägagångssätten vid snatteri, vilka typer av personer som bör övervakas extra noggrant (t.ex. personer som kan antas missbruka narkotika) och varför de snattar. Han eller hon ska vidare ha fått ingående kunskap om hur butikskontroll ska utföras för att ske på ett effektivt och rättssäkert sätt.
-
-Målet ska uppnås genom teoretisk undervisning om de vanligaste tillvägagångssätten vid snatteri i butik, vilka som snattar och varför.
+Genomförande: Målet ska uppnås genom teoretisk undervisning om de vanligaste tillvägagångssätten vid snatteri i butik, vilka som snattar och varför.
 
 Genom praktiska övningar ska vidare läras ut hur butikskontroll utförs på ett effektivt och rättssäkert sätt.
 
 Utbildningsmomentet ska läras ut av en person med god erfarenhet av arbete som butikskontrollant.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-@transitions 
-Skriftligt och praktiskt prov PMFS 2017:10
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som praktiskt prov.
 
 Det praktiska provet ska utföras i form av ett rollspel där deltagarna på ett godtagbart sätt ska lösa en konstruerad konfliktsituation med hjälp av den kunskap de fått under utbildningen.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
 @appendix Bilaga 6 – Utbildning i bevakning av enskild person för dennes skydd
+92 lektionstimmar
+
 Endast den som är behörig att utföra arbete som väktare och har utfört bevakning i minst två år får antas till utbildningen.
 
-Regler som styr bevakning av enskild person för dennes skydd
+Ämne: Regler som styr bevakning av enskild person för dennes skydd
 
-24 kap. 1, 4, 5 och 6 §§ brottsbalken, 24 kap. 7 § andra stycket rättegångsbalken, 10 § första stycket 2 och 29 § polislagen (1984:387) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
+Innehåll: 24 kap. 1, 4, 5 och 6 §§ brottsbalken, 24 kap. 7 § andra stycket rättegångsbalken, 10 § första stycket 2 och 29 § polislagen (1984:387) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
-Deltagarna ska efter utbildningsmomentet ha fått en god kunskap om vilka krav som ställs på bevakningsföretag som bedriver bevakning av enskild person för dennes skydd och vad denna form av bevakning innefattar för bevakningsåtgärder.
+Mål: Deltagarna ska efter utbildningsmomentet ha fått en god kunskap om vilka krav som ställs på bevakningsföretag som bedriver bevakning av enskild person för dennes skydd och vad denna form av bevakning innefattar för bevakningsåtgärder.
 
 Deltagaren ska vidare ha fått djupgående kunskaper om gränserna för när och hur mycket våld som får användas i personskyddssituationer med stöd av 24 kap. 1 § brottsbalken och när gripande får ske med stöd av 24 kap. 7 § andra stycket rättegångsbalken.
 
-Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå Målet ska uppnås genom teoretisk undervisning i grupp där de ovan nämnda bestämmelserna gås igenom noggrant.
+Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med minst motsvarande kunskapsnivå Målet ska uppnås genom teoretisk undervisning i grupp där de ovan nämnda bestämmelserna gås igenom noggrant.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Arbetsetik och moral
+Ämne: Arbetsetik och moral
 
-Förtroendet, förhållandet och integritet mellan kunden och personskyddsväktaren. Information om s.k. insiderbrott och sekretess. Deltagaren ska efter utbildningsmomentet ha fått en PMFS 2017:10 god yrkesetisk grund att utgå ifrån i arbetet som personskyddsväktare. Deltagaren ska känna till på vilket sätt han eller hon kan omfattas av tystnadsplikt beroende på om uppdragsgivaren är en myndighet eller ett privat subjekt. Deltagaren ska därvid också ha fått sådan kunskap om förhållandet mellan kunden och personskyddsväktaren att han eller hon får förståelse för att tystnadsplikten bör vara reglerad i ett anställningsavtal.
+Innehåll: Förtroendet, förhållandet och integritet mellan kunden och personskyddsväktaren. Information om s.k. insiderbrott och sekretess.
 
-Målet ska nås genom seminariediskussioner och rollspel.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en god yrkesetisk grund att utgå ifrån i arbetet som personskyddsväktare. Deltagaren ska känna till på vilket sätt han eller hon kan omfattas av tystnadsplikt beroende på om uppdragsgivaren är en myndighet eller ett privat subjekt. Deltagaren ska därvid också ha fått sådan kunskap om förhållandet mellan kunden och personskyddsväktaren att han eller hon får förståelse för att tystnadsplikten bör vara reglerad i ett anställningsavtal .
 
-8 timmar.
+Genomförande: Målet ska nås genom seminariediskussioner och rollspel.
 
-Risk- och hotbildsanalys
+Beräknad tid: 8 timmar.
 
-Analys av hotbilder och risker.
+Ämne: Risk- och hotbildsanalys
 
-Deltagaren ska efter utbildningsmomentet ha fått kunskap om hur en risk- och hotbildsanalys ska utföras. Deltagaren ska också ha fått kunskap om när en hotbild blir så allvarlig att polis ska kontaktas.
+Innehåll: Analys av hotbilder och risker.
 
-Målet ska uppnås genom teoretisk undervisning och seminariediskussioner i grupp.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått kunskap om hur en risk- och hotbildsanalys ska utföras. Deltagaren ska också ha fått kunskap om när en hotbild blir så allvarlig att polis ska kontaktas.
+
+Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariediskussioner i grupp.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av bevakning av enskild för dennes skydd.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-Förarutbildning
+Ämne: Förarutbildning
 
-Trafiklagstiftning, 24 kap. 1, 4, 5 och 6 §§ brottsbalken och bilförarutbildning. Deltagaren ska efter utbildningsmomentet kunna köra bil på varierande underlag så att riskerna för brottsliga angrepp på skyddspersonen minimeras. Om risken för brottsligt angrepp blir överhängande ska deltagaren med hjälp av de utlärda kunskaperna genom taktisk bilkörning kunna undvika ett brottsligt angrepp eller, när det inte är möjligt, begränsa skadan.
+Innehåll: Trafiklagstiftning, 24 kap. 1, 4, 5 och 6 §§ brottsbalken och bilförarutbildning.
+
+Mål: Deltagaren ska efter utbildningsmomentet kunna köra bil på varierande underlag så att riskerna för brottsliga angrepp på skyddspersonen minimeras. Om risken för brottsligt angrepp blir överhängande ska deltagaren med hjälp av de utlärda kunskaperna genom taktisk bilkörning kunna undvika ett brottsligt angrepp eller, när det inte är möjligt, begränsa skadan.
 
 Deltagaren ska även kunna redogöra för relevanta trafikbestämmelser och i vilka fall han eller hon får bryta mot dessa bestämmelser.
 
-Målet ska uppnås genom teoretisk undervisning och praktisk övning i bilkörning.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och praktisk övning i bilkörning.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av bevakning av enskild person för dennes skydd.
 
-16 timmar.
+Beräknad tid: 16 timmar.
 
-Konflikthantering och självskydd
+Ämne: Konflikthantering och självskydd
 
-Övning i konflikthantering och självskydd. Mental förberedelse och stresshantering.
+Innehåll: Övning i konflikthantering och självskydd. Mental förberedelse och stresshantering.
 
-Deltagaren ska efter utbildningsmomentet ha fått kunskap i konflikthantering och självskydd så att han eller hon vid angrepp kan förebygga, förhindra eller minimera skada på sig själv och skyddspersonen. Deltagaren ska ha fått en övergripande kunskap om mental förberedelse och stresshantering.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått kunskap i konflikthantering och självskydd så att han eller hon vid angrepp kan förebygga, förhindra eller minimera skada på sig själv och skyddspersonen. Deltagaren ska ha fått en övergripande kunskap om mental förberedelse och stresshantering.
 
-Målet ska nås genom undervisning och rollspel i fingerade personskyddssituationer. Särskild uppmärksamhet ska ägnas åt problematiken som ofta uppstår när man ingriper i civila kläder.
+Genomförande: Målet ska nås genom undervisning och rollspel i fingerade personskyddssituationer. Särskild uppmärksamhet ska ägnas åt problematiken som ofta uppstår när man ingriper i civila kläder.
 
 Med utgångspunkt i Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut om hur man avvärjer ett angrepp mot kroppen genom att använda olika tekniker, grepp samt handfängsel i såväl teori som praktik. Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-6 timmar.
+Beräknad tid: 6 timmar.
 
-Akutsjukvård | PMFS 2017:10
+Ämne: Akutsjukvård
 
-ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
+Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
-Efter att ha genomgått utbildningsmomentet ska deltagarna kunna ge första hjälpen.
+Mål: Efter att ha genomgått utbildningsmomentet ska deltagarna kunna ge första hjälpen.
 
-Målet ska uppnås genom teori och praktiska övningar. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå. Avsnittet med inriktning på D-HLR ska ledas av en person med instruktörsutbildning i D-HLR.
+Genomförande: Målet ska uppnås genom teori och praktiska övningar. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå. Avsnittet med inriktning på D-HLR ska ledas av en person med instruktörsutbildning i D-HLR.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Taktiskt uppträdande
+Ämne: Taktiskt uppträdande
 
-Taktiskt utförande av bevakning av enskild person för dennes skydd.
+Innehåll: Taktiskt utförande av bevakning av enskild person för dennes skydd.
 
-Deltagarna ska efter utbildningsmomentet ha kunskap om taktiskt uppträdande vid bevakning av enskild person för dennes skydd.
+Mål: Deltagarna ska efter utbildningsmomentet ha kunskap om taktiskt uppträdande vid bevakning av enskild person för dennes skydd.
 
-Målet ska nås genom teoretisk undervisning och seminariediskussioner.
+Genomförande: Målet ska nås genom teoretisk undervisning och seminariediskussioner.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av bevakning av enskild person för dennes skydd.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Avrapportering och dokumentation
+Ämne: Avrapportering och dokumentation
 
-Avrapportering och dokumentation.
+Innehåll: Avrapportering och dokumentation.
 
-Deltagaren ska efter att ha genomgått ämnet på ett fullgott sätt kunna avrapportera ett utfört uppdrag.
+Mål: Deltagaren ska efter att ha genomgått ämnet på ett fullgott sätt kunna avrapportera ett utfört uppdrag.
 
-Teoretisk undervisning och praktisk övning.
+Genomförande: Teoretisk undervisning och praktisk övning.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Samverkan med polis
+Ämne: Samverkan med polis
 
-Samverkan med polis vid bevakning av enskild person för dennes skydd.
+Innehåll: Samverkan med polis vid bevakning av enskild person för dennes skydd.
 
-Deltagaren ska efter att ha genomgått ämnet ha fått kunskap om vikten av samverkan och informationsutbyte med polismyndigheterna och i förekommande fall med Polismyndigheten vid bevakning av enskild person för dennes skydd.
+Mål: Deltagaren ska efter att ha genomgått ämnet ha fått kunskap om vikten av samverkan och informationsutbyte med polismyndigheterna och i förekommande fall med Polismyndigheten vid bevakning av enskild person för dennes skydd.
 
-Teoretisk undervisning.
+Genomförande: Teoretisk undervisning.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av bevakning av enskild för dennes skydd.
 
-2 timmar.
+Beräknad tid: 2 timmar.
 
-Praktisk övning
+Ämne: Praktisk övning
 
-En sammanfattning av samtliga ämnen.
+Innehåll: En sammanfattning av samtliga ämnen.
 
-Deltagaren ska vara väl förtrogen med hur man i praktiken utför ett personskyddsuppdrag på ett betryggande sätt med beaktande av den kunskap som lärts ut under utbildningen.
+Mål: Deltagaren ska vara väl förtrogen med hur man i praktiken utför ett personskyddsuppdrag på ett betryggande sätt med beaktande av den kunskap som lärts ut under utbildningen.
 
-Deltagaren ska genomföra ett fingerat personskyddsuppdrag. Uppdraget ska planeras utifrån risk- och hotbildsanalys, innehålla mental förberedelse och genomföras med beaktande av taktiskt uppträdande både som objektsbevakning med fordon men även till fots. I momentet ska självskydd och akutsjukvård ingå. Varje uppdrag ska utvärderas så att deltagarna får en återkoppling.
+Genomförande: Deltagaren ska genomföra ett fingerat personskyddsuppdrag. Uppdraget ska planeras utifrån risk- och hotbildsanalys, innehålla mental förberedelse och genomföras med beaktande av taktiskt uppträdande både som objektsbevakning med fordon men även till fots. I momentet ska självskydd och akutsjukvård ingå. Varje uppdrag ska utvärderas så att deltagarna får en återkoppling.
 
 Ämnet ska ledas av en person med gedigen erfarenhet av bevakning av enskild person för dennes skydd.
 
-14 timmar.
+Beräknad tid: 14 timmar.
 
-Skriftligt och praktiskt prov | PMFS 2017:10
+Ämne: Skriftligt och praktiskt prov
 
-Skriftligt och praktiskt prov.
+Innehåll: Skriftligt och praktiskt prov.
 
-Deltagaren ska vara väl förtrogen med att i praktiken kunna utföra ett personskyddsuppdrag på ett betryggande sätt med beaktande av samtliga ämnen i kursen. Deltagaren ska även skriftligen kunna redogöra för de bestämmelser som styr en personskyddsväktares bevakningsarbete.
+Mål: Deltagaren ska vara väl förtrogen med att i praktiken kunna utföra ett personskyddsuppdrag på ett betryggande sätt med beaktande av samtliga ämnen i kursen. Deltagaren ska även skriftligen kunna redogöra för de bestämmelser som styr en personskyddsväktares bevakningsarbete.
 
-Deltagaren ska genomföra ett skriftligt prov. Därefter ska deltagaren, enskilt eller i grupp, genomföra ett fingerat personskyddsuppdrag. Uppdraget ska planeras utifrån risk- och hotbildsanalys, innehålla mental förberedelse och genomföras med beaktande av taktiskt uppträdande. Uppdraget ska därefter genomföras som objektsbevakning med fordon men även till fots. I momentet ska självskydd och akutsjukvård ingå. Deltagaren ska för att bli godkänd klara både det skriftliga och det praktiska provet.
+Genomförande: Deltagaren ska genomföra ett skriftligt prov. Därefter ska deltagaren, enskilt eller i grupp, genomföra ett fingerat personskyddsuppdrag. Uppdraget ska planeras utifrån risk- och hotbildsanalys, innehålla mental förberedelse och genomföras med beaktande av taktiskt uppträdande. Uppdraget ska därefter genomföras som objektsbevakning med fordon men även till fots. I momentet ska självskydd och akutsjukvård ingå. Deltagaren ska för att bli godkänd klara både det skriftliga och det praktiska provet.
 
-16 timmar Bilaga 7 – Batonger som får bäras av väktare
+Beräknad tid: 16 timmar
 
+@appendix Bilaga 7 – Batonger som får bäras av väktare
 Batonger som uppfyller kraven i avsnitt 1 och 2 får bäras av väktare som genomgått föreskriven utbildning för detta.
 
 1. Teknisk beskrivning av gummibatong för väktare
@@ -2063,11 +1975,14 @@ Väktare får när han eller hon utför bevakning endast bära och använda expa
 
 – vara konstruerad på sådant sätt att den håller sig kvar i infällt respektive utfällt läge när så krävs och
 
-– kunna motstå skador som kan uppstå om batongen tappas från cirka 1 meters höjd vid upprepade tillfällen i hårt underlag. Bilaga 8 – Utbildning i expanderbar batong
+– kunna motstå skador som kan uppstå om batongen tappas från cirka 1 meters höjd vid upprepade tillfällen i hårt underlag.
 
-Expanderbar batong och konflikthantering
+@appendix Bilaga 8 – Utbildning i expanderbar batong
+10 lektionstimmar
 
-24 kap. brottsbalken och 10 § 2 polislagen (1984:387), jfr 29 § samma lag, samt batongtekniker och moment i form av
+Ämne: Expanderbar batong och konflikthantering
+
+Innehåll: 24 kap. brottsbalken och 10 § 2 polislagen (1984:387), jfr 29 § samma lag, samt batongtekniker och moment i form av
 
 – grundställning,
 
@@ -2091,7 +2006,7 @@ Expanderbar batong och konflikthantering
 
 – kompetensprov.
 
-Deltagaren ska efter utbildningen ha god
+Mål: Deltagaren ska efter utbildningen ha god
 
 – färdighet i att använda expanderbar batong,
 
@@ -2099,72 +2014,76 @@ Deltagaren ska efter utbildningen ha god
 
 – kunskap om de medicinska risker som följer med slag från en expanderbar batong.
 
-Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning.
+Genomförande: Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning.
 
 Utbildningsmomentet ska i den praktiska delen ledas av en person som med godkänt resultat har genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
-10 timmar.
+Beräknad tid: 10 timmar.
 
-Bilaga 9 – Utbildning för hundförare | PMFS 2017:10
+@appendix Bilaga 9 – Utbildning för hundförare
+39 timmar
 
 Endast den som är behörig att utföra arbete som väktare, ordningsvakt eller skyddsvakt får antas till utbildningen.
 
-Allmän hundkunskap
+Ämne: Allmän hundkunskap
 
-Hundens sinnen, fattningsförmåga och beteenden.
+Innehåll: Hundens sinnen, fattningsförmåga och beteenden.
 
-Deltagaren ska efter utbildningsmomentet ha fått en grundläggande kunskap om hundens sinnen, fattningsförmåga och hur man kan förutse hundens uppträdande mot bakgrund av dessa egenskaper.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en grundläggande kunskap om hundens sinnen, fattningsförmåga och hur man kan förutse hundens uppträdande mot bakgrund av dessa egenskaper.
 
-Målet ska uppnås genom teoretisk och praktisk undervisning.
-
-Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
-
-6 timmar.
-
-Hunden och lagen
-
-24 kap. 1 § brottsbalken, lagen (2007:1150) om tillsyn över hundar och katter, jaktlagen (1987:259) och andra författningar som innehåller bestämmelser om hundar.
-
-Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om vilka regler som gäller för hundar i allmänhet och hur hunden får användas med stöd av 24 kap. 1 § brottsbalken i synnerhet. Deltagaren ska också ha fått kunskap om bevakningsföretagets skadeståndsansvar för skador som orsakats av hund i bevakningsarbete.
-
-Målet ska uppnås genom teoretisk undervisning och seminariediskussioner utifrån verkliga eller fingerade situationer.
-
-Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå. 4 timmar.
-
-Lydnadsdressyr
-
-Genomgång av momenten platsliggning, skottoberördhet, linförighet, framförgående, inkallning, hopp över hinder m.m.
-
-Deltagaren ska efter utbildningsmomentet ha fått kunskap om vilken betydelse som lydnadsdressyr spelar när man medför hund i bevakningsarbete.
-
-Målet ska uppnås genom praktisk träning i platsliggning, skottoberördhet, linförighet, framförgående, inkallning och hopp över hinder.
+Genomförande: Målet ska uppnås genom teoretisk och praktisk undervisning.
 
 Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
 
-8 timmar.
+Beräknad tid: 6 timmar.
 
-Skyddstjänst
+Ämne: Hunden och lagen
 
-Avvärjande av överfall, visitation, transport av frihetsberövad.
+Innehåll: 24 kap. 1 § brottsbalken, lagen (2007:1150) om tillsyn över hundar och katter, jaktlagen (1987:259) och andra författningar som innehåller bestämmelser om hundar.
 
-Deltagaren ska efter utbildningsmomentet ha fått kunskap om hur man ska hantera en hund så att den i en överfallssituation, vid visitation och transport av en frihetsberövad endast följer hundförarens instruktioner och inte agerar självständigt.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått en övergripande kunskap om vilka regler som gäller för hundar i allmänhet och hur hunden får användas med stöd av 24 kap. 1 § brottsbalken i synnerhet. Deltagaren ska också ha fått kunskap om bevakningsföretagets skadeståndsansvar för skador som orsakats av hund i bevakningsarbete.
 
-Målet ska uppnås genom praktisk träning i avvärjande av överfall och visitation och transport av frihetsberövad. Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariediskussioner utifrån verkliga eller fingerade situationer.
 
-13 timmar.
+Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-Tillämpade övningar | PMFS 2017:10
+Beräknad tid: 4 timmar.
 
-Lydnadsdressyr och skyddstjänst.
+Ämne: Lydnadsdressyr
 
-Deltagaren ska efter utbildningsmomentet på ett fullgott sätt kunna föra en hund i bevakningsarbete och med hjälp av hunden på ett proportionerligt sätt skydda sig mot överfall, utföra visitation av och transportera en frihetsberövad.
+Innehåll: Genomgång av momenten platsliggning, skottoberördhet, linförighet, framförgående, inkallning, hopp över hinder m.m.
 
-Målet ska uppnås genom att deltagarna tränas i verklighetstrogna, fingerade situationer som kräver att de tillämpar den teoretiska kunskap de tillgodogjort sig under tidigare utbildningsmoment.
+Mål: Deltagaren ska efter utbildningsmomentet ha fått kunskap om vilken betydelse som lydnadsdressyr spelar när man medför hund i bevakningsarbete.
+
+Genomförande: Målet ska uppnås genom praktisk träning i platsliggning, skottoberördhet, linförighet, framförgående, inkallning och hopp över hinder.
+
+Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
+
+Beräknad tid: 8 timmar.
+
+Ämne: Skyddstjänst
+
+Innehåll: Avvärjande av överfall, visitation, transport av frihetsberövad.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha fått kunskap om hur man ska hantera en hund så att den i en överfallssituation, vid visitation och transport av en frihetsberövad endast följer hundförarens instruktioner och inte agerar självständigt.
+
+Genomförande: Målet ska uppnås genom praktisk träning i avvärjande av överfall och visitation och transport av frihetsberövad. Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
+
+Beräknad tid: 13 timmar.
+
+Ämne: Tillämpade övningar
+
+Innehåll: Lydnadsdressyr och skyddstjänst.
+
+Mål: Deltagaren ska efter utbildningsmomentet på ett fullgott sätt kunna föra en hund i bevakningsarbete och med hjälp av hunden på ett proportionerligt sätt skydda sig mot överfall, utföra visitation av och transportera en frihetsberövad.
+
+Genomförande: Målet ska uppnås genom att deltagarna tränas i verklighetstrogna, fingerade situationer som kräver att de tillämpar den teoretiska kunskap de tillgodogjort sig under tidigare utbildningsmoment.
 
 Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning med hund, som med godkänt resultat genomgått av Rikspolisstyrelsens eller Polismyndighetens utbildning för utbildare av väktarhundförare.
 
-8 timmar. Bilaga 10 – Prövning och godkännande av hund och hundekipage
+Beräknad tid: 8 timmar.
 
+@appendix Bilaga 10 – Prövning och godkännande av hund och hundekipage
 1. Allmänt om prövning och godkännande av hund som ska användas i bevakning
 
 En hund ska för att få användas i bevakning med godkänt resultat ha genomgått mental- och tjänstbarhetsprov i Polismyndighetens regi. Polismyndigheten ska tillsända godkännandemyndigheten och berört auktoriserat bevakningsföretag ett protokoll över genomfört prov.
@@ -2193,7 +2112,7 @@ Tjänstbarhetsprov ska ledas av en provledare och får endast genomföras på hu
 
 Vid bedömningen av om hunden klarat delproven ska betygen godkänd eller ej godkänd användas. Om tvivel uppstår om hunden klarat ett delprov eller inte ska hänsyn tas till om hunden genomfört hela momentet.
 
-När delproven är genomförda ska provledaren avge en sammantagen tjänstbarhetsbedömning med betygen godkänd eller ej godkänd. Avlagt tjänstbarhetsprov ska redovisas i protokollform på Polismyndighetens blankett, Prövning av väktarhund i bevakningstjänst, tjänstbarhetsprov. Hund som inte blivit godkänd i ett delprov får göra om detta inom två månader.
+När delproven är genomförda ska provledaren avge en sammantagen tjänstbarhetsbedömning med betygen godkänd eller ej godkänd. Avlagt tjänstbarhetsprov ska redovisas i protokollform på Polismyndighetens blankett, Prövning av väktarhund i bevakningstjänst, tjänstbarhetsprov . Hund som inte blivit godkänd i ett delprov får göra om detta inom två månader.
 
 Tjänstbarhetsprov ska avläggas varje år. Det får dock inte dröja längre tid än 14 månader mellan prövningstillfällena. Om hunden inte har avlagt godkänt tjänstbarhetsprov inom föreskriven tid får den inte användas i bevakningsarbete.
 
@@ -2213,7 +2132,9 @@ Lydnadsprovet ska bestå av nedan uppräknade moment.
 
 Momentet ska genomföras med fler än en hund. Förarna ska lägga hundarna bredvid varandra med ca 5 meters mellanrum och avlägsna sig gående till ca 30 meters avstånd och stanna vända mot och synliga för hundarna. Hundarna ska ligga kvar i 5 minuter utan att förflytta sig.
 
-Föraren får under momentet inte påverka hunden. När föraren lämnar hunden får han endast använda kommandot ”stanna kvar”. Uppläggning
+Föraren får under momentet inte påverka hunden. När föraren lämnar hunden får han endast använda kommandot ”stanna kvar”.
+
+Uppläggning
 
 Momentet börjar med förare och hund i utgångsställning på anvisad plats. Momentet är slut när momentet skottoberördhet påbörjas. Tiden ska räknas från det att förarna intagit av provledaren anvisad plats.
 
@@ -2305,7 +2226,9 @@ Momentet börjar på provledarens kommando och är slut när föraren har hunden
 
 Bedömning
 
-Vikt ska läggas vid hundens snabbhet och vilja att försvara, släppandet samt förarens förmåga att få kontroll över hunden och situationen efter avvärjandet/släppandet. 3.2.2 Visitation
+Vikt ska läggas vid hundens snabbhet och vilja att försvara, släppandet samt förarens förmåga att få kontroll över hunden och situationen efter avvärjandet/släppandet.
+
+3.2.2 Visitation
 
 Föraren ska placera hunden att bevaka figuranten varefter denne skyddsvisiteras.
 
@@ -2345,91 +2268,100 @@ Om fler sökanden ansöker om utbildning än det finns plats för, ska en lämpl
 
 Utbildningen ska inte omfatta fler moment än som är nödvändiga för att ge den blivande instruktören de kunskaper som krävs för att själv genomföra utbildning enligt bilaga 9.
 
-Bilaga 11 – Utbildning i handhavande av skjutvapen | PMFS 2017:10
+@appendix Bilaga 11 – Utbildning i handhavande av skjutvapen
+43 timmar
 
-Endast den som får antas till utbildningen som är behörig att utföra arbete
+Endast den som får antas till utbildningen som är behörig att utföra arbete som
+
+– väktare,
 
 – ordningsvakt, eller
 
-Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
+– skyddsvakt.
 
-2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67), 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70) samt 6 kap. Polismyndighetens föreskrifter och allmänna råd om vapenlagstiftningen, FAP 551-3 m.fl. 4 kap. 2–5 §§, 10 §, 7 kap. 1 § 1-5 Polismyndighetens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition, FAP 943-1) och bilaga 12 i denna författning.
+Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
-Deltagaren ska efter utbildningsmomentet kunna redogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt väktares möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+Innehåll: 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67), 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70) samt 6 kap. Polismyndighetens föreskrifter och allmänna råd om vapenlagstiftningen, FAP 551-3 m.fl. 4 kap. 2–5 §§, 10 §, 7 kap. 1 § 1-5 Polismyndighetens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition, FAP 943-1) och bilaga 12 i denna författning.
 
-Målet ska uppnås genom teoretisk undervisning med utgångspunkt från relevanta författningsbestämmelser.
+Mål: Deltagaren ska efter utbildningsmomentet kunna redogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt väktares möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
-Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
-
-5 timmar.
-
-Väktares bärande och användande av skjutvapen
-
-24 kap. 1 och 5 §§ brottsbalken, 9 kap. 8 § och bilaga 12 till denna författning.
-
-Deltagaren ska efter att ha genomgått ämnet kunna redogöra för de regler som styr när en väktare får bära och använda skjutvapen. Målet ska uppnås genom teoretisk undervisning utifrån fingerade eller verkliga fallbeskrivningar.
+Genomförande: Målet ska uppnås genom teoretisk undervisning med utgångspunkt från relevanta författningsbestämmelser.
 
 Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-8 timmar.
+Beräknad tid: 5 timmar.
 
-Vapenkunskap
+Ämne: Väktares bärande och användande av skjutvapen
 
-Tjänstevapnets konstruktion och funktion. Vapenvård, ammunitionsverkan och säkerhetsregler vid vapenhantering.
+Innehåll: 24 kap. 1 och 5 §§ brottsbalken, 9 kap. 8 § och bilaga 12 till denna författning.
 
-Deltagaren ska efter utbildningsmomentet ha kunskap om generella säkerhetsregler vid vapenhantering, konstruktion och funktion av tjänstevapnet samt vapenvård. Kännedom om verkan av olika slags ammunition.
+Mål: Deltagaren ska efter att ha genomgått ämnet kunna redogöra för de regler som styr när en väktare får bära och använda skjutvapen.
 
-Målet ska uppnås genom information om ammunitions verkan samt att deltagarna under ledning av instruktör utbildas i vapnets konstruktion, funktion samt vapenvård. Egenstudier av kursmaterial ”Ammunitions verkan II”
+Genomförande: Målet ska uppnås genom teoretisk undervisning utifrån fingerade eller verkliga fallbeskrivningar.
+
+Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+
+Beräknad tid: 8 timmar.
+
+Ämne: Vapenkunskap
+
+Innehåll: Tjänstevapnets konstruktion och funktion. Vapenvård, ammunitionsverkan och säkerhetsregler vid vapenhantering.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha kunskap om generella säkerhetsregler vid vapenhantering, konstruktion och funktion av tjänstevapnet samt vapenvård. Kännedom om verkan av olika slags ammunition.
+
+Genomförande: Målet ska uppnås genom information om ammunitions verkan samt att deltagarna under ledning av instruktör utbildas i vapnets konstruktion, funktion samt vapenvård. Egenstudier av kursmaterial ”Ammunitions verkan II”
 
 Utbildningsmomentet ska ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-Vapenhantering – Allmänna grunder
+Ämne: Vapenhantering – Allmänna grunder
 
-Ladda och patron ur. Riktmedel, siktbild, grepp om vapnet, skjutställning, avfyringsteknik, precisionsskjutning, nödvärnsdrag (utan tidskrav), uppföljning av skottet och andning. Åtgärder vid eldavbrott och magasinsbyte. Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
+Innehåll: Ladda och patron ur. Riktmedel, siktbild, grepp om vapnet, skjutställning, avfyringsteknik, precisionsskjutning, nödvärnsdrag (utan tidskrav), uppföljning av skottet och andning. Åtgärder vid eldavbrott och magasinsbyte. Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
-Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt. Målet ska uppnås genom att deltagarna får praktisk PMFS 2017:10 övning i allmänna grunder i vapenhantering.
+Mål: Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt.
+
+Genomförande: Målet ska uppnås genom att deltagarna får praktisk övning i allmänna grunder i vapenhantering.
 
 Utbildningsmomentet ska ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Vapenhantering – Färdighetsträning
+Ämne: Vapenhantering – Färdighetsträning
 
-Se ”Allmänna grunder i vapenhantering”. Tillkommer nödvärnsdrag (med tidskrav) eldgivning från låg färdigställning (med tidskrav), alternativa skjutställningar, enhandsskjutning, ficklampstekniker (skjutning under sämre ljusförhållanden), skydd och skyl. Genom drillen som metod bygga upp ett automatiserat beteende vid färdighetsträningen och på så sätt uppnå stresstålighet i vapenhanteringen hos deltagaren.
+Innehåll: Se ”Allmänna grunder i vapenhantering”. Tillkommer nödvärnsdrag (med tidskrav) eldgivning från låg färdigställning (med tidskrav), alternativa skjutställningar, enhandsskjutning, ficklampstekniker (skjutning under sämre ljusförhållanden), skydd och skyl. Genom drillen som metod bygga upp ett automatiserat beteende vid färdighetsträningen och på så sätt uppnå stresstålighet i vapenhanteringen hos deltagaren.
 
-Deltagaren ska ha god kunskap och färdighet i att bära och hantera tjänstevapnet säkert och tjänstemässigt.
+Mål: Deltagaren ska ha god kunskap och färdighet i att bära och hantera tjänstevapnet säkert och tjänstemässigt.
 
-Utbildningsmomentet ska i denna del ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi
+Genomförande: Utbildningsmomentet ska i denna del ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi
 
-12 timmar.
+Beräknad tid: 12 timmar.
 
-Vapenhantering – Beslutsträning
+Ämne: Vapenhantering – Beslutsträning
 
-Vapenanvändning med stöd av 24 kap 1 och 5 §§ brottsbalken. Teoretisk kunskap om adekvata nödvärnssituationer förstärks genom att deltagaren får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt. Deltagaren får i realistiska övningar träna på att tolka situationen, fatta adekvata beslut och därefter verkställa dem i syfte att lösa situationen. Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning. Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken.
+Innehåll: Vapenanvändning med stöd av 24 kap 1 och 5 §§ brottsbalken. Teoretisk kunskap om adekvata nödvärnssituationer förstärks genom att deltagaren får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt. Deltagaren får i realistiska övningar träna på att tolka situationen, fatta adekvata beslut och därefter verkställa dem i syfte att lösa situationen. Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
-En nödvärnssituation är en komplex händelse där en tjänsteman har ett stort antal faktorer som påverkar hans/hennes förmåga att lyckas i situationen.
+Mål: Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken.
+
+Genomförande: En nödvärnssituation är en komplex händelse där en tjänsteman har ett stort antal faktorer som påverkar hans/hennes förmåga att lyckas i situationen.
 
 Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomenten ska ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Kompetensprov
+Ämne: Kompetensprov
 
-Skriftligt prov på deltagarnas kunskap om den del av nödvärnsrätten som ger stöd för väktare att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och väktares möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+Innehåll: Skriftligt prov på deltagarnas kunskap om den del av nödvärnsrätten som ger stöd för väktare att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och väktares möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
 Praktiskt prov på deltagarens färdighet att bära och hantera skjutvapnet.
 
-Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt.
+Mål: Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt.
 
-Skriftligt prov. Det skriftliga provet ska ledas av en person med minst 15 högskolepoäng i juridik eller med motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi.
+Genomförande: Skriftligt prov. Det skriftliga provet ska ledas av en person med minst 15 högskolepoäng i juridik eller med motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas av en person som med godkänt resultat har genomgått instruktörsutbildning i tjänstevapen för väktare i Polismyndighetens eller Rikspolisstyrelsens regi.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-@appendix Bilaga 12 – Väktares rätt att bära skjutvapen och bevakningsföretagets
-förvaring av skjutvapen m.m.
-
+@appendix Bilaga 12 – Väktares rätt att bära skjutvapen och bevakningsföretagets förvaring av skjutvapen m.m.
 1. Författningar m.m.
 
 Bestämmelser om förutsättningarna för auktoriserade bevakningsföretag och väktare att få tillstånd att inneha skjutvapen finns bl.a. i 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67), 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70) samt i 6 kap. Rikspolisstyrelsens föreskrifter och allmänna råd om vapenlagstiftningen FAP 551-3.
@@ -2440,13 +2372,9 @@ I denna bilaga 12 föreskrivs vid vilket slags bevakning väktare får bära skj
 
 Villkor för bärande av skjutvapen i bevakning
 
-En väktare får under förutsättning att kraven i vapenlagstiftningen samt 9 kap. 8 § är uppfyllda bära skjutvapen när det är nödvändigt för att fullgöra bevakning
+En väktare får under förutsättning att kraven i vapenlagstiftningen samt 9 kap. 8 § är uppfyllda bära skjutvapen när det är nödvändigt för att fullgöra bevakning 1) av fastighet samt de personer som vistas inom fastigheten om uppdraget avser främmande stats- eller internationell organisations officiella representation i Sverige eller annan till denna knuten organisation, t.ex. handels-, kultur- eller informationscentrum, se lagen (1976:661) om immunitet och privilegier i vissa fall, 2) som sker på uppdrag av Polismyndigheten eller Säkerhetspolisen eller 3) om synnerliga skäl finns och Polismyndigheten, efter ansökan från bevakningsföretaget, beslutat att så får ske.
 
-1) av fastighet samt de personer som vistas inom fastigheten om uppdraget avser främmande stats- eller internationell organisations officiella representation i Sverige eller annan till denna knuten organisation, t.ex. handels-, kultur- eller informationscentrum, se lagen (1976:661) om immunitet och privilegier i vissa fall,
-
-2) som sker på uppdrag av Polismyndigheten eller Säkerhetspolisen eller
-
-3) om synnerliga skäl finns och Polismyndigheten, efter ansökan från bevakningsföretaget, beslutat att så får ske. När ett bevakningsföretags väktare bär skjutvapen med stöd av punkten a ska företaget underrätta Polismyndigheten om uppdraget och ange vid vilka tider det sker. Företaget ska i samband med underrättelsen ge in en kopia av avtalet med uppdragsgivaren.
+När ett bevakningsföretags väktare bär skjutvapen med stöd av punkten a ska företaget underrätta Polismyndigheten om uppdraget och ange vid vilka tider det sker. Företaget ska i samband med underrättelsen ge in en kopia av avtalet med uppdragsgivaren.
 
 Med synnerliga skäl avses ett konkret hot om brottsligt angrepp mot bevakningsobjektet. Beslut om att skjutvapen får bäras ska vara tidsbegränsade.
 
@@ -2478,7 +2406,9 @@ En väktare som utför bevakning får endast använda sitt skjutvapen med stöd 
 
 Innan en väktare avlossar ett skott i en sådan situation ska han eller hon, om det inte framstår som olämpligt eller verkningslöst, tydligt ge till känna att han eller hon är väktare och har för avsikt att skjuta. Därefter ska väktaren, när omständigheterna ej tvingar till annat, först avlossa ett varningsskott. Varningsskottet ska om möjligt riktas så att skada inte uppstår. Varningsskott får dock endast avlossas om förutsättningarna för verkningseld enligt 24 kap. 1 § 1 är uppfyllda.
 
-Det bör beaktas att risken för att utomstående kan skadas vid skottlossning är särskilt stor när skjutavståndet är långt eller när det råder dåliga siktförhållanden, såsom mörker, dimma, motljus eller regn. Även risken för rikoschetter bör uppmärksammas. 3.2.1 Rapportering över avlossat skott
+Det bör beaktas att risken för att utomstående kan skadas vid skottlossning är särskilt stor när skjutavståndet är långt eller när det råder dåliga siktförhållanden, såsom mörker, dimma, motljus eller regn. Även risken för rikoschetter bör uppmärksammas.
+
+3.2.1 Rapportering över avlossat skott
 
 Om en väktare eller annan i bevakningsföretaget anställd bevakningspersonal har avlossat varningsskott eller verkningseld mot person ska han eller hon omedelbart rapportera detta till Polismyndigheten i den polisregion där skottet avlossades.
 
@@ -2506,7 +2436,7 @@ Bevakningsföretaget får låna ut skjutvapen till en väktare endast om han ell
 
 5.2 Fortbildning och kompetensprov
 
-Bevakningsföretaget ska se till att väktare och annan bevakningspersonal som företaget lånat ut skjutvapen till varje år får fortbildning i handhavande av skjutvapen. Fortbildningen ska för väktare omfatta minst 8 lektionstimmar och innehålla ett koncentrat av den utbildningsplan för Handhavande av skjutvapen som föreskrivs i bilaga 11. Fortbildningen ska avslutas med kompetensprov för skjutvapnet enligt bilaga 11. För annan bevakningspersonal gäller vad som särskilt föreskrivs för den funktionen.
+Bevakningsföretaget ska se till att väktare och annan bevakningspersonal som företaget lånat ut skjutvapen till varje år får fortbildning i handhavande av skjutvapen. Fortbildningen ska för väktare omfatta minst 8 lektionstimmar och innehålla ett koncentrat av den utbildningsplan för Handhavande av skjutvapen som föreskrivs i bilaga 11. Fortbildningen ska avslutas med kompetensprov för skjutvapnet enligt bilaga 11 . För annan bevakningspersonal gäller vad som särskilt föreskrivs för den funktionen.
 
 Den som tilldelats skjutvapen ska ges regelbundna tillfällen till träning i vapenhantering. Fortbildning och kompetensskjutning ska genomföras årligen och får genomföras i ett bevakningsföretags regi eller motsvarande om den leds av en person med behörighet att vara instruktör i utbildningsföretag avseende handhavande av skjutvapen.
 
@@ -2527,25 +2457,23 @@ Den som ska genomgå kursen ska först ha läst in Polishögskolans utbildningsm
 
 Examination ska ske praktiskt och teoretiskt i olika moment under kursen. För att bli godkänd krävs närvaro vid samtliga moment och att deltagaren examinerats med godkänt resultat.
 
-Ämne | Juridik
+Ämne: Juridik
 
-Innehåll | – Polislagen 8,10 §§.
+Innehåll: – Polislagen 8,10 §§.
 
 – Brottsbalken 24 kap.
 
 – Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
-Mål | Deltagaren ska efter utbildningsmomentet känna till
+Mål: Deltagaren ska efter utbildningsmomentet känna till de regler som styr väktares användande av OC-spray och hur avrapportering ska ske.
 
-de regler som styr väktares användande av OC-spray och hur avrapportering ska ske.
+Genomförande: Målet ska nås genom teoretisk undervisning. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-Genomförande Målet ska nås genom teoretisk undervisning. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Beräknad tid: 2 timmar.
 
-Beräknad tid | 2 timmar.
+Ämne: Teknik och taktik
 
-Ämne | Teknik och taktik
-
-Innehåll | Information om
+Innehåll: Information om
 
 – OC-spray och dess effekter,
 
@@ -2553,7 +2481,7 @@ Innehåll | Information om
 
 – mental förberedelse och stresshantering.
 
-Mål | Deltagaren ska känna till
+Mål: Deltagaren ska känna till
 
 – vilken effekt som OC-spray kan orsaka,
 
@@ -2561,24 +2489,25 @@ Mål | Deltagaren ska känna till
 
 – etiska och andra konsekvenser av användningen av OC-spray.
 
-Genomförande Målet ska nås genom teoretisk undervisning. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag. PMFS 2017:10 Beräknad tid 2 timmar.
+Genomförande: Målet ska nås genom teoretisk undervisning. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
 
-Ämne | Praktisk övning
+Beräknad tid: 2 timmar.
 
-Innehåll | Målet ska nås genom praktisk övning med OC-spray.
+Ämne: Praktisk övning
 
-Mål | Förmåga att använda OC-spray,
+Innehåll: Målet ska nås genom praktisk övning med OC-spray.
+
+Mål: Förmåga att använda OC-spray,
 
 – kunskap om OC-spray och dess effekter, och
 
 – effekter av exponering.
 
-Genomförande Övningen ska omfatta handgrepp och taktik samt att deltagaren utsätts för OC-spray och påföljande sanering. Momentet sanering ska övas ingående. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
+Genomförande: Övningen ska omfatta handgrepp och taktik samt att deltagaren utsätts för OC-spray och påföljande sanering. Momentet sanering ska övas ingående. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
 
-Beräknad tid | 4 timmar.
+Beräknad tid: 4 timmar.
 
-Bilaga 14 – OC-spray för väktare
-
+@appendix Bilaga 14 – OC-spray för väktare
 1. Krav
 
 1.1. Komponent
@@ -2609,9 +2538,7 @@ Behållaren får inte innehålla mer än 50 gram Sprayen får antingen vara i fo
 
 Behållaren ska vara kapabel att producera åtminstone tre repetitioner av sprayning som var och en varar minst en sekund där den sista sprayningen ska kunna levereras med acceptabelt resultat avseende nivå av Capsaisin och räckvidd.
 
-@appendix Bilaga 15 – Kontrollpunkter vid rutinmässiga inspektioner enligt 10 §
-lagen (1974:191) om bevakningsföretag
-
+@appendix Bilaga 15 – Kontrollpunkter vid rutinmässiga inspektioner enligt 10 § lagen (1974:191) om bevakningsföretag
 1. Allmänt
 
 Enligt 8 § lagen (1974:191) om bevakningsföretag m.m. och 1 § förordningen (1989:149) om bevakningsföretag m.m. är länsstyrelsen i det län där företaget har sitt säte tillsynsmyndighet. Vid tillsynen ska tillsynsmyndigheten kontrollera att företaget alltjämt uppfyller kraven för det slag av verksamhet som företaget är auktoriserat för. Enligt 10 § lagen om bevakningsföretag ska ett bevaknings- och utbildningsföretag inspekteras minst en gång vartannat år.
@@ -2684,7 +2611,7 @@ Höga krav i detta avseende ska ställas på personal både vad avser laglydnad 
 
 3.1 Kontrollpunkter
 
-– Vid en rutinmässig inspektion bör laglydnaden och lämpligheten i övrigt kontrolleras hos företagets personal.
+– Vid en rutinmässig inspektion bör laglydnaden och lämpligheten i övrigt kontrolleras hos företagets personal .
 
 – Vilka anställningsformer tillämpas av företaget? Hur många är heltidsanställda, deltidsanställda och hur många vikarier finns. För samtliga anställda ska datum för anställning och godkännande finnas tillgängligt.
 
@@ -2700,7 +2627,9 @@ Det bör dock inte anses vara en olämplig inriktning om ett bevakningsföretag 
 
 4.1 Kontrollpunkter
 
-Kontrollera om företaget bedriver annan verksamhet än bevakning eller utbildning, s.k. sidouppgifter. Sidouppgifter som är mindre lämpliga är som nämnts ovan uppdrag som innebär att företaget tar fram ytterligare bevisning mot en person som redan är misstänkt för ett brott. Detsamma bör gälla uppdrag som innebär att bevakningsföretaget kartlägger personer som misstänks bedriva brottslig verksamhet, efterforskning av läckor, brottsprovokation för att uppdaga eller bevisa brottslig verksamhet m.m. Kontrollera verksamhet som omfattar bevakning av enskild person för dennes skydd.
+Kontrollera om företaget bedriver annan verksamhet än bevakning eller utbildning, s.k. sidouppgifter. Sidouppgifter som är mindre lämpliga är som nämnts ovan uppdrag som innebär att företaget tar fram ytterligare bevisning mot en person som redan är misstänkt för ett brott. Detsamma bör gälla uppdrag som innebär att bevakningsföretaget kartlägger personer som misstänks bedriva brottslig verksamhet, efterforskning av läckor, brottsprovokation för att uppdaga eller bevisa brottslig verksamhet m.m.
+
+Kontrollera verksamhet som omfattar bevakning av enskild person för dennes skydd.
 
 Kontrollera om företaget har skyddsvakter. Vilka platser arbetar dessa i så fall på och vilka är uppdragsgivare?
 
@@ -2712,13 +2641,13 @@ För att få utföra vissa bevakningsuppdrag krävs dels genomgången väktargru
 
 Följande punkter bör kontrolleras;
 
-– Hur genomförs praktiken mellan väktargrundutbildning del 1 och 2?
-
-Vem eller vilka är handledare och vilka kvalifikationer och erfarenhet har dessa? Hur utförs handledningen?
+– Hur genomförs praktiken mellan väktargrundutbildning del 1 och 2? Vem eller vilka är handledare och vilka kvalifikationer och erfarenhet har dessa? Hur utförs handledningen?
 
 – Iakttages föreskriven frist för hur länge en väktare får utföra bevakning utan att genomgått väktargrundutbildning del 2?
 
-– Saknar föreståndare eller övrig personal föreskriven utbildning i förhållande till den bevakning som de utför eller ansvarar för? En lista med nedanstående uppgifter bör upprättas över de personer som saknar föreskriven utbildning;
+– Saknar föreståndare eller övrig personal föreskriven utbildning i förhållande till den bevakning som de utför eller ansvarar för?
+
+En lista med nedanstående uppgifter bör upprättas över de personer som saknar föreskriven utbildning;
 
 – personnummer,
 
@@ -2740,7 +2669,9 @@ Vidare bör kontrolleras om;
 
 – övriga väktare genomgått fortbildning inom föreskriven tid,
 
-– de väktare som utför värdetransport, butikskontroll, bevakning med hund, bevakning av enskild person för dennes skydd har särskild föreskriven utbildning för denna form av bevakning och om de uppnått minimiåldern för detta. Kontrollera också om företaget enligt 7 kap. 13 § denna författning sparar kopior av utbildningsbevis över de utbildningar som företagets personal genomgått.
+– de väktare som utför värdetransport, butikskontroll, bevakning med hund, bevakning av enskild person för dennes skydd har särskild föreskriven utbildning för denna form av bevakning och om de uppnått minimiåldern för detta.
+
+Kontrollera också om företaget enligt 7 kap. 13 § denna författning sparar kopior av utbildningsbevis över de utbildningar som företagets personal genomgått.
 
 6. Utrustning
 
@@ -2802,8 +2733,9 @@ Anteckna i förekommande fall beträffande bevakning med hund;
 
 – personnummer,
 
-– hund, registreringsnummer, prövad och godkänd, datum. Bilaga 16 – Funktionsbeteckning för väktare
+– hund, registreringsnummer, prövad och godkänd, datum.
 
+@appendix Bilaga 16 – Funktionsbeteckning för väktare
 Funktionsbeteckning
 
 1. Funktionsbeteckningens bottenplatta ska vara 90 millimeter lång och 30 millimeter hög.
@@ -2811,7 +2743,3 @@ Funktionsbeteckning
 2. Bottenplattan ska vara utförd i svart färg och texten (versalerna) i gul färg. Texten ska vara 20 millimeter hög och koncentrerad.
 
 3. Funktionsbeteckning ska vara broderad, vävd eller tillverkad på annat lämpligt sätt.
-
-Elanders Sverige AB, 2017
-
-@signature På Polismyndighetens vägnar / DAN ELIASSON / Lars Sjöberg / (Rättsavdelningen)

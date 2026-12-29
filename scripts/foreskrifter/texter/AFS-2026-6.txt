@@ -231,7 +231,7 @@ Med markeringen ÅP menas att brottstypen i vissa fall kräver särskild åtalsp
 
 I de fall en paragraf i brottsbalken innehåller såväl brott av normalgraden som grovt brott har det särskilt angivits om båda rubriceringarna omfattas av bilagan genom att det anges inklusive grovt brott eller ej grovt brott. I de fall det grova brottet återfinns i en egen paragraf anges det grova brottet på en egen rad.
 
-3 kap. Om brott mot liv och hälsa | Anm
+3 kap. Om brott mot liv och hälsa
 
 – misshandel
 
@@ -241,17 +241,17 @@ I de fall en paragraf i brottsbalken innehåller såväl brott av normalgraden s
 
 – olaga hot (ej grovt brott)
 
-– hemfridsbrott (inkl. grovt brott) | ÅP
+– hemfridsbrott (inkl. grovt brott) (ÅP)
 
 – olaga intrång (inkl. grovt brott)
 
-– kränkande fotografering | ÅP
+– kränkande fotografering (ÅP)
 
-– olovlig identitetsanvändning | ÅP
+– olovlig identitetsanvändning (ÅP)
 
-– olaga integritetsintrång | ÅP
+– olaga integritetsintrång (ÅP)
 
-– ofredande | ÅP
+– ofredande (ÅP)
 
 Även dataintrång genom olovliga slagningar och olovliga inloggningar är i normalfallet att anse som brott av enkel beskaffenhet.
 
@@ -263,63 +263,61 @@ I de fall en paragraf i brottsbalken innehåller såväl brott av normalgraden s
 
 8 kap. Om stöld, rån och andra tillgreppsbrott
 
-– stöld | ÅP
+– stöld (ÅP)
 
-– ringa stöld | ÅP
+– ringa stöld (ÅP)
 
 – grov stöld
 
 – inbrottsstöld
 
-– tillgrepp av fortskaffningsmedel (ej grovt brott) | ÅP
+– tillgrepp av fortskaffningsmedel (ej grovt brott) (ÅP)
 
-– egenmäktigt förfarande (inkl. grovt brott) | ÅP
+– egenmäktigt förfarande (inkl. grovt brott) (ÅP)
 
-– självtäkt | ÅP
+– självtäkt (ÅP)
 
-– olovlig energiavledning (ej grovt brott) | ÅP
+– olovlig energiavledning (ej grovt brott) (ÅP)
 
 9 kap. Om bedrägeri och annan oredlighet
 
-– bedrägeri | ÅP
+– bedrägeri (ÅP)
 
-– ringa bedrägeri | ÅP
+– ringa bedrägeri (ÅP)
 
-– olovlig befattning med betalningsverktyg (ej grovt brott) | ÅP
+– olovlig befattning med betalningsverktyg (ej grovt brott) (ÅP)
 
-– häleri avseende något som är frånhänt annan genom brott
+– häleri avseende något som är frånhänt annan genom brott (ej grovt brott) (ÅP)
 
-(ej grovt brott) | ÅP
+– utförselhäleri (ej grovt brott) (ÅP)
 
-– utförselhäleri (ej grovt brott) | ÅP
+– häleriförseelse (ÅP)
 
-– häleriförseelse | ÅP
-
-– oredligt förfarande | ÅP
+– oredligt förfarande (ÅP)
 
 Om endast värdet ligger till grund för att brottet rubriceras som grovt och övriga omständigheter, såsom exempelvis förverkandeyrkanden där mer omfattande finansiella utredningsåtgärder krävs, inte talar däremot kan även grova brott som utgångspunkt anses vara av enkel beskaffenhet. Detta gäller företrädesvis bedrägerier men kan även vara aktuellt vid andra förmögenhetsbrott.
 
 10 kap. Om förskingring, annan trolöshet och mutbrott
 
-– ringa förskingring | ÅP
+– ringa förskingring (ÅP)
 
-– olovligt förfogande (ej grovt brott) | ÅP
+– olovligt förfogande (ej grovt brott) (ÅP)
 
-– olovligt brukande (ej grovt brott) | ÅP
+– olovligt brukande (ej grovt brott) (ÅP)
 
-– fyndförseelse | ÅP
+– fyndförseelse (ÅP)
 
 12 kap. Om skadegörelsebrott
 
 – skadegörelse, ej genom brand
 
-– ringa skadegörelse | ÅP
+– ringa skadegörelse (ÅP)
 
-– åverkan | ÅP
+– åverkan (ÅP)
 
 – grov skadegörelse, ej genom brand
 
-– tagande av olovlig väg | ÅP
+– tagande av olovlig väg (ÅP)
 
 13 kap. Om allmänfarliga brott
 
@@ -425,7 +423,7 @@ I de fall hänvisning görs till en författning avser tillämpningen samtliga b
 
 – Brott mot lagen (1999:42) om förbud mot vissa hälsofarliga varor (överlåtelse och innehav) enligt 4 § jämförd med 3 § 2 och 7
 
-– Utlänningslagen (2005:716), ej enligt 20 kap. 7–9 §§ | ÅP
+– Utlänningslagen (2005:716), ej enligt 20 kap. 7–9 §§ (ÅP)
 
 – Lagen (2006:263) om transport av farligt gods
 

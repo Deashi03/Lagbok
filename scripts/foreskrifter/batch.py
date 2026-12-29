@@ -1,5 +1,5 @@
 import sys,json,os,re,traceback,io
-sys.path.insert(0,'/tmp/work')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import build,markup
 os.makedirs('/tmp/work/out',exist_ok=True)
 L=json.load(open('/tmp/work/pol_list.json'))

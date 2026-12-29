@@ -279,129 +279,87 @@ Grundutbildning för sjöfarts- och/eller hamnskyddskontrollanter
 
 I denna författning avses med en lektionstimme 45 minuter. Det antal lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra. Vid behov får innehållet i utbildningen kompletteras med andra relevanta författningar vilka här ej har angivits.
 
-Ämne | Introduktion till ämnet sjöfartsskydd och hamnskydd
+Ämne: Introduktion till ämnet sjöfartsskydd och hamnskydd och funktionen som sjöfarts- och/eller hamnskyddskontrollant
 
-och funktionen som sjöfarts- och/eller hamnskyddskontrollant
+Innehåll: Bl.a. Europaparlamentets och rådets förordning (EG) nr 725/2004 av den 31 mars 2004 om förbättrat sjöfartsskydd på fartyg och i hamnanläggningar, lagen (2004:487) om sjöfartsskydd, förordningen (2004:283) om sjöfartsskydd, lagen (2006:1209) om hamnskydd och förordningen (2006:1213) om hamnskydd, 13 kap. brottsbalken och lagen (2003:148) om straff för terroristbrott.
 
-Innehåll | Bl.a. Europaparlamentets och rådets förordning (EG) nr
+Mål: Deltagarna ska efter utbildningsmomentet ha en god allmän kunskap om sjöfartsskydd och hamnskydd, en förståelse för vad skyddet syftar till, kontrollanternas funktion, skyddsnivåer, rutiner för skyddsrelaterade meddelanden och förfaranden i nödsituationer och katastrofplanering.
 
-725/2004 av den 31 mars 2004 om förbättrat sjöfartsskydd på fartyg och i hamnanläggningar, lagen (2004:487) om sjöfartsskydd, förordningen (2004:283) om sjöfartsskydd, lagen (2006:1209) om hamnskydd och förordningen (2006:1213) om hamnskydd, 13 kap. brottsbalken och lagen (2003:148) om straff för terroristbrott.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-Mål | Deltagarna ska efter utbildningsmomentet ha en god allmän
+Beräknad tid: 2 lektionstimmar.
 
-kunskap om sjöfartsskydd och hamnskydd, en förståelse för vad skyddet syftar till, kontrollanternas funktion, skyddsnivåer, rutiner för skyddsrelaterade meddelanden och förfaranden i nödsituationer och katastrofplanering.
+Ämne: Specifika regler som styr sjöfarts- och hamnskyddskontrollanternas arbeten
 
-Genomförande Målet ska nås genom teoretisk undervisning.
+Innehåll: Bl.a. EG-förordningen nr 725/2004 inklusive SOLAS och ISPS-koden, lagen om sjöfartsskydd, förordningen om sjöfartsskydd, lagen om hamnskydd, förordningen om hamnskydd, förarbeten inom sjöfarts- och hamnskyddet samt Rikspolisstyrelsens föreskrifter och allmänna råd om förordnande av sjöfarts- och hamnskyddskontrollanter, tystnadsplikt enl. 30 § lagen om sjöfartsskydd och 8 kap. 3 § lagen om hamnskydd samt skyddsplaner.
 
-Beräknad tid 2 lektionstimmar.
+Mål: Deltagarna ska efter utbildningsmomentet ha en god kunskap om kontrollanternas arbetsuppgifter och befogenheter, ansvarsfördelningen mellan sjöfarts- och hamnskyddskontrollanter, polismans ledning, andra myndigheters uppgifter samt sekretess.
 
-Ämne | Specifika regler som styr sjöfarts- och
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-hamnskyddskontrollanternas arbeten
+Beräknad tid: 16 lektionstimmar.
 
-Innehåll | Bl.a. EG-förordningen nr 725/2004 inklusive SOLAS och
+Ämne: Allmänna regler för sjöfarts- och hamnskyddskontrollanternas arbete
 
-ISPS-koden, lagen om sjöfartsskydd, förordningen om sjöfartsskydd, lagen om hamnskydd, förordningen om hamnskydd, förarbeten inom sjöfarts- och hamnskyddet samt Rikspolisstyrelsens föreskrifter och allmänna råd om förordnande av sjöfarts- och hamnskyddskontrollanter, tystnadsplikt enl. 30 § lagen om sjöfartsskydd och 8 kap. 3 § lagen om hamnskydd samt skyddsplaner.
+Innehåll: Bl.a. Europakonventionen, 2 kap. regeringsformen, 24 kap. 7 § andra stycket rättegångsbalken (RB) (envarsgripande), 27 kap. 4 § RB (beslag), 19 § lagen om sjöfartsskydd och 4 kap. 6 § lagen om hamnskydd (dokumentation), 17 kap. 1 § brottsbalken (BrB) (våld och hot mot tjänsteman), 23 och 24 kap. BrB (bl.a. nödvärn och nöd), 13 kap. BrB, lagen (2003:148) om straff för terroristbrott m.m. samt rekvisiten för andra för kontrollverksamheten relevanta brott, 10 § första stycket 4 och andra stycket, 19 § första stycket 1 och 29 § polislagen (1984:387) (rätten att bruka våld och skyddsvisitation).
 
-Mål | Deltagarna ska efter utbildningsmomentet ha en god
+Mål: Deltagarna ska efter utbildningsmomentet ha sådana kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevanta för deras arbete.
 
-kunskap om kontrollanternas arbetsuppgifter och befogenheter, ansvarsfördelningen mellan sjöfarts- och hamnskyddskontrollanter, polismans ledning, andra myndigheters uppgifter samt sekretess.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-Genomförande Målet ska nås genom teoretisk undervisning.
+Beräknad tid: 19 lektionstimmar.
 
-Beräknad tid 16 lektionstimmar.
+Ämne: Säkerhetshot, hotbilder, profilering m.m.
 
-Ämne | Allmänna regler för sjöfarts- och
+Innehåll: Aktuella säkerhetshot och hotbilder, igenkännande av egenskaper och beteendemönster hos personer som sannolikt hotar säkerheten, inspektions-, kontroll- och övervakningsteknik, metoder för hantering av och kontroll av folkmassor.
 
-hamnskyddskontrollanternas arbete
+Mål: Deltagarna ska efter utbildningsmomentet ha kunskap om aktuella säkerhetshot, hotbilder, profilering samt hur inspektions-, kontroll- och övervakningsteknik kan användas.
 
-Innehåll | Bl.a. Europakonventionen, 2 kap. regeringsformen,
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-24 kap. 7 § andra stycket rättegångsbalken (RB) (envarsgripande), 27 kap. 4 § RB (beslag), 19 § lagen om sjöfartsskydd och 4 kap. 6 § lagen om hamnskydd (dokumentation), 17 kap. 1 § brottsbalken (BrB) (våld och hot mot tjänsteman), 23 och 24 kap. BrB (bl.a. nödvärn och nöd), 13 kap. BrB, lagen (2003:148) om straff för terroristbrott m.m. samt rekvisiten för andra för kontrollverksamheten relevanta brott, 10 § första stycket 4 och andra stycket, 19 § första stycket 1 och 29 § polislagen (1984:387) (rätten att bruka våld och skyddsvisitation).
+Beräknad tid: 4 lektionstimmar.
 
-Mål | Deltagarna ska efter utbildningsmomentet ha sådana
+Ämne: Dokumentkontroll
 
-kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevanta för deras arbete.
+Innehåll: Dokument som kan förekomma i kontrollverksamheten, t.ex. rese-, gods- och identitetshandlingar.
 
-Genomförande Målet ska nås genom teoretisk undervisning.
+Mål: Deltagarna ska ha kunskap om dokumentkontroll.
 
-Beräknad tid 19 lektionstimmar.
+Genomförande: Genomgång och förevisning av dokument som kan förekomma i kontrollverksamheten, t.ex. rese-, gods- och identitetshandlingar.
 
-Ämne | Säkerhetshot, hotbilder, profilering m.m.
+Beräknad tid: 2 lektionstimmar.
 
-Innehåll | Aktuella säkerhetshot och hotbilder, igenkännande av
+Ämne: Förbjudna/farliga föremål och ämnen, metoder och tekniska hjälpmedel i kontrollarbetet m.m.
 
-egenskaper och beteendemönster hos personer som sannolikt hotar säkerheten, inspektions-, kontroll- och övervakningsteknik, metoder för hantering av och kontroll av folkmassor.
+Innehåll: Igenkännande och upptäckt av vapen samt andra farliga och förbjudna föremål, farliga ämnen och anordningar, CBRNE, metoder för visitation av personer, personliga tillhörigheter, bagage, last och fartygsförråd, användning av utrustning och system, d.v.s. tekniska hjälpmedel, som används i kontrollarbetet, teknik och tillvägagångssätt för att kringgå skyddsåtgärder, provning, kalibrering och underhåll av utrustning och system, inspektions-, kontroll och övervakningsteknik.
 
-Mål | Deltagarna ska efter utbildningsmomentet ha kunskap om
+Mål: Deltagarna ska efter utbildningsmomentet ha god kunskap om farliga/förbjudna ämnen och föremål. Deltagarna ska vidare ha god kunskap om de metoder som används i kontrollarbetet och känna till och kunna hantera tekniska hjälpmedel som kontrollanten normalt använder i sitt arbete.
 
-aktuella säkerhetshot, hotbilder, profilering samt hur inspektions-, kontroll- och övervakningsteknik kan användas.
+Genomförande: Målet ska nås genom teoretisk undervisning och praktiska övningar, om möjligt i samverkan med hamnar och rederier genom studiebesök.
 
-Genomförande Målet ska nås genom teoretisk undervisning.
+Beräknad tid: 16 lektionstimmar.
 
-Beräknad tid 4 lektionstimmar.
+Ämne: Yrkesetik
 
-Ämne | Dokumentkontroll
+Innehåll: Värderingar, människosyn, begreppsdefinitioner t.ex. etik och moral.
 
-Innehåll | Dokument som kan förekomma i kontrollverksamheten,
+Mål: Deltagarna ska efter utbildningsmomentet ha fått en god yrkesetisk grund att utgå från i sitt arbete som kontrollant. Genomförande Målet ska nås genom teoretisk undervisning samt genom att i diskussioner och ev. rollspel analysera situationer som kan uppstå.
 
-t.ex. rese-, gods- och identitetshandlingar.
+Beräknad tid: 2 lektionstimmar.
 
-Mål | Deltagarna ska ha kunskap om dokumentkontroll.
+Ämne: Olaga diskriminering och mänskliga beteenden
 
-Genomförande Genomgång och förevisning av dokument som kan
+Innehåll: 16 kap. 9 § BrB och diskrimineringslagen (2008:567).
 
-förekomma i kontrollverksamheten, t.ex. rese-, gods- och identitetshandlingar.
+Mål: Deltagarna ska efter utbildningsmomentet ha kunskap om vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. De ska också ha fått en övergripande kunskap om tankesätt och beteenden som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden.
 
-Beräknad tid 2 lektionstimmar.
+Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning och diskussioner i grupp. Särkilt ska brottet olaga diskriminering analyseras utifrån rättsfall på området. Även övrig lagstiftning mot diskriminering ska gås igenom på ett övergripande sätt. Dessutom ska de skillnader i tankesätt och beteenden belysas som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung.
 
-Ämne | Förbjudna/farliga föremål och ämnen, metoder och
+Beräknad tid: 2 lektionstimmar.
 
-tekniska hjälpmedel i kontrollarbetet m.m.
+Ämne: Konflikthantering, självskydd, handfängsel och expanderbar batong
 
-Innehåll | Igenkännande och upptäckt av vapen samt andra farliga och
-
-förbjudna föremål, farliga ämnen och anordningar, CBRNE, metoder för visitation av personer, personliga tillhörigheter, bagage, last och fartygsförråd, användning av utrustning och system, d.v.s. tekniska hjälpmedel, som används i kontrollarbetet, teknik och tillvägagångssätt för att kringgå skyddsåtgärder, provning, kalibrering och underhåll av utrustning och system, inspektions-, kontroll och övervakningsteknik.
-
-Mål | Deltagarna ska efter utbildningsmomentet ha god kunskap
-
-om farliga/förbjudna ämnen och föremål. Deltagarna ska vidare ha god kunskap om de metoder som används i kontrollarbetet och känna till och kunna hantera tekniska hjälpmedel som kontrollanten normalt använder i sitt arbete.
-
-Genomförande Målet ska nås genom teoretisk undervisning och praktiska övningar, om möjligt i samverkan med hamnar och rederier genom studiebesök.
-
-Beräknad tid 16 lektionstimmar.
-
-Ämne | Yrkesetik
-
-Innehåll | Värderingar, människosyn, begreppsdefinitioner t.ex. etik
-
-och moral.
-
-Mål | Deltagarna ska efter utbildningsmomentet ha fått en god
-
-yrkesetisk grund att utgå från i sitt arbete som kontrollant. Genomförande Målet ska nås genom teoretisk undervisning samt genom att i diskussioner och ev. rollspel analysera situationer som kan uppstå.
-
-Beräknad tid 2 lektionstimmar.
-
-Ämne | Olaga diskriminering och mänskliga beteenden
-
-Innehåll | 16 kap. 9 § BrB och diskrimineringslagen (2008:567).
-
-Mål | Deltagarna ska efter utbildningsmomentet ha kunskap om
-
-vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. De ska också ha fått en övergripande kunskap om tankesätt och beteenden som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung, och deras eventuella betydelse vid ingripanden.
-
-Genomförande Målet ska uppnås genom problembaserad inlärning,
-
-undervisning och diskussioner i grupp. Särkilt ska brottet olaga diskriminering analyseras utifrån rättsfall på området. Även övrig lagstiftning mot diskriminering ska gås igenom på ett övergripande sätt. Dessutom ska de skillnader i tankesätt och beteenden belysas som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung.
-
-Beräknad tid 2 lektionstimmar.
-
-Ämne | Konflikthantering, självskydd, handfängsel och
-
-expanderbar batong
-
-Innehåll | - konflikthantering och annan yrkespsykologi,
+Innehåll: - konflikthantering och annan yrkespsykologi,
 
 - 10 § polislagen (1984:387), 15 § lagen (1976:371) om behandlingen av häktade och anhållna m.fl.,
 
@@ -427,111 +385,67 @@ Innehåll | - konflikthantering och annan yrkespsykologi,
 
 - materialkunskap.
 
-Mål | Att ge deltagarna sådana kunskaper i konflikthantering att
+Mål: Att ge deltagarna sådana kunskaper i konflikthantering att de kan lösa konfliktsituationer utan våld eller behöva anbringa handfängsel. Deltagarna ska ha förmåga att kommunicera taktiskt med kollega samt med motparten. Förmåga att göra korrekta bedömningar och fatta rätt beslut. I de fall batong, annat våld, eller handfängsel måste användas ska deltagarna ha kunskap om lagstöd samt ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagarna ska ha god färdighet i att använda expanderbar batong och handfängsel men också ha fått kunskap och förståelse för de medicinska risker som följer med användandet av batong och andra former av våld.
 
-de kan lösa konfliktsituationer utan våld eller behöva anbringa handfängsel. Deltagarna ska ha förmåga att kommunicera taktiskt med kollega samt med motparten. Förmåga att göra korrekta bedömningar och fatta rätt beslut. I de fall batong, annat våld, eller handfängsel måste användas ska deltagarna ha kunskap om lagstöd samt ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagarna ska ha god färdighet i att använda expanderbar batong och handfängsel men också ha fått kunskap och förståelse för de medicinska risker som följer med användandet av batong och andra former av våld.
-
-Genomförande Med utgångspunkt från Rikspolisstyrelsens handbok i
-
-självskydd ska lämpliga metoder läras ut om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och batong i såväl teori som praktik. Den praktiska delen ska bl.a. bestå av ett rollspel där deltagarna får i uppgift att lösa en fingerad konfliktsituation.
+Genomförande: Med utgångspunkt från Rikspolisstyrelsens handbok i självskydd ska lämpliga metoder läras ut om hur man avvärjer angrepp mot kroppen genom att använda grepp, handfängsel och batong i såväl teori som praktik. Den praktiska delen ska bl.a. bestå av ett rollspel där deltagarna får i uppgift att lösa en fingerad konfliktsituation.
 
 Förflyttningsövningar och händelsestyrda övningar ska ingå som metod.
 
 Ämnet ska avslutas med kunskapskontroll i form av tillämpad övning.
 
-Beräknad tid 14 lektionstimmar.
+Beräknad tid: 14 lektionstimmar.
 
-Ämne | Akutsjukvård
+Ämne: Akutsjukvård
 
-Innehåll | - LABC (livshotande läge, andning, blödning och chock),
+Innehåll: - LABC (livshotande läge, andning, blödning och chock),
 
 - hjärt- och lungräddning.
 
-Mål | Efter genomgången utbildning ska deltagarna ha kännedom
+Mål: Efter genomgången utbildning ska deltagarna ha kännedom om akuta åtgärder vid olycksfall.
 
-om akuta åtgärder vid olycksfall.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och om möjligt praktiska övningar.
 
-Genomförande Målet ska uppnås genom teoretisk undervisning och om möjligt praktiska övningar.
+Beräknad tid: 1 lektionstimme.
 
-Beräknad tid 1 lektionstimme.
+Ämne: Skriftligt och praktiskt prov
 
-Ämne | Skriftligt och praktiskt prov
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Innehåll | Ett skriftligt prov med frågor som tar sikte på de ämnen
+Genomförande: Deltagarna ska för att bli godkända klara såväl ett skriftligt som ett praktiskt prov.
 
-som behandlats under utbildningen och ett praktiskt prov.
-
-Genomförande Deltagarna ska för att bli godkända klara såväl ett skriftligt som ett praktiskt prov.
-
-Beräknad tid 2 lektionstimmar.
+Beräknad tid: 2 lektionstimmar.
 
 Totalt 80 lektionstimmar
 
 @appendix Bilaga 2
 Tjänstetecken för sjöfartsskyddskontrollanter
 
-Typ | Placering
-
 Funktionsbeteckningar
 
-Funktionsbeteckningar i metall eller Funktionsbeteckningen ska bäras
+Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
 
-tyg. Funktionsbeteckningen ska | fastsatt på bröstets vänstra sida
+Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
 
-vara utförd på svart botten med gul ovanför bröstfickan eller på
+Emblem
 
-text och bård samt försedd med | motsvarande plats.
+Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
 
-fästanordning.
-
-”Bild nr 1”.
-
-Emblem | Emblemet ska bäras fastsatt på
-
-Emblem i metall eller tyg. | bröstets vänstra sida nedanför
-
-Emblemet ska vara utfört på svart | funktionsbeteckningen.
-
-botten med gult emblem och bård samt försett med fästanordning.
-
-”Bild nr 2”.
-
-Bild nr 1
-
-Bild nr 2
+Placering: Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen.
 
 @appendix Bilaga 3
 Tjänstetecken för hamnskyddskontrollanter
 
-Typ | Placering
-
 Funktionsbeteckningar
 
-Funktionsbeteckningar i metall eller Funktionsbeteckningen ska bäras
+Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
 
-tyg. Funktionsbeteckningen ska | fastsatt på bröstets vänstra sida
+Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
 
-vara utförd på svart botten med gul ovanför bröstfickan eller på
+Emblem
 
-text och bård samt försedd med | motsvarande plats.
+Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
 
-fästanordning.
-
-”Bild nr 1”.
-
-Emblem | Emblemet ska bäras fastsatt på
-
-Emblem i metall eller tyg. | bröstets vänstra sida nedanför
-
-Emblemet ska vara utfört på svart | funktionsbeteckningen.
-
-botten med gult emblem och bård samt försett med fästanordning.
-
-”Bild nr 2”.
-
-Bild nr 1
-
-Bild nr 2
+Placering: Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen.
 
 @appendix Bilaga 4
 1. Teknisk beskrivning av expanderbar batong
@@ -610,11 +524,7 @@ Yttersektion, se definition i figur A1. Övergång mellan yttersektion och centr
 
 Dimensionerna i provuppställningen ska vara enligt nedan:
 
-Diameter stödrulle | = 20 ± 1 mm
-
-Diameter belastningsrulle | = 10 ± 0,5 mm
-
-Stödavstånd, centrumavstånd - stödrullar = 100 ± 1 mm
+Diameter stödrulle = 20 ± 1 mm ¦ Diameter belastningsrulle = 10 ± 0,5 mm ¦ Stödavstånd, centrumavstånd - stödrullar = 100 ± 1 mm
 
 Belastningsrullen ska placeras på halva stödavståndet.
 
@@ -638,48 +548,12 @@ Kriterier för godkännande av expanderbar batong enligt tabell 1.
 
 Tabell 1
 
-Provningsmetod | Storhet | Godkännande
+Böjprovning: Fbp, tvärsnitt 1 > 11,0 kN ¦ Fbm, tvärsnitt 1 > 1,5 kN ¦ Fbp, tvärsnitt 2 > 12,5 kN ¦ Fbm, tvärsnitt 2 > 15,0 kN
 
-kriterium
+Dragprovning: Fdm > 25,0 kN
 
-Böjprovning | Fbp, tvärsnitt 1 | > 11,0 kN
-
-Fbm, tvärsnitt 1 | > 1,5 kN
-
-Fbp, tvärsnitt 2 | > 12,5 kN
-
-Fbm, tvärsnitt 2 | > 15,0 kN
-
-Dragprovning | Fdm | > 25,0 kN
-
-Hårdhetsprovning | HV30 | > 350
+Hårdhetsprovning: HV30 > 350
 
 Kravspecifikation mekaniska prov, expanderbar batong
-
-Figur A1.
-
-Batongspets
-
-Handtag | Centrumsektion Yttersektion
-
-Kraft, Deformation
-
-Belastningsrulle
-
-Provföremål
-
-Stödrulle
-
-Parallell förskjutning av linjärelastiska lutningen, X
-
-Förskjutning
-
-Figur A4.
-
-F ix era t m o th å ll
-
-R ö rlig t m o th åll
-
-R ö relserik tn in g, K ra ft
 
 @signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Lars Sjöberg / (Rättsavdelningen)

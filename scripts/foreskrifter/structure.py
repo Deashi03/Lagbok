@@ -1,6 +1,6 @@
 """Rader -> strukturerad föreskrift (kapitel, rubriker, paragrafer, allmänna råd, bilagor)."""
 import re,collections,sys,json
-sys.path.insert(0,'/tmp/work')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from pdfparse import extract
 PARA=re.compile(r'^(\d{1,3})\s?([a-z])?\s?§(?!§)\s*')
 KAP=re.compile(r'^(\d{1,2})\s?([a-z])?\s?kap\.\s*(.*)$')
@@ -23,6 +23,8 @@ def column(lines,S):
     return L,R
 def clean_pages(doc,keep_margin=False):
     S=doc['S'];out=[];margin=[];cols=[]
+    # tryckeriets märkning ("… .fm Page 2 Thursday, June 7, 2012") hör inte till texten
+    for p in doc['pages']:p['lines']=[l for l in p['lines'] if not re.search(r'\.fm\s+Page\s*\S+\s+\w+day,',l.text)]
     for p in doc['pages']:
         col=column(p['lines'],S);cols.append(col)
     # sidor utan egen spalt (bilder, tabeller) ärver närmaste spalt med samma paritet

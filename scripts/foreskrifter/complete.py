@@ -1,6 +1,6 @@
 """Fullständighet: varje ord i PDF:ens textspalt ska finnas i den tolkade texten, i samma ordning."""
 import sys,re,json,difflib
-sys.path.insert(0,'/tmp/work')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from pdfparse import extract
 from structure import clean_pages
 SH='\u00ad'

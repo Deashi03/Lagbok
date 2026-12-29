@@ -395,24 +395,26 @@ Polismyndigheten får om särskilda skäl finns efter ansökan medge undantag fr
 
 7. Skyddsvakt ska anses fortsatt behörig att bära skjutvapen som vid ikraftträdandet av denna föreskrift genomgått föreskriven utbildning i hantering av skjutvapen för skyddsvakt enligt bilaga 4 RPSFS 2012:16, FAP 694-1, eller genomgått föreskriven utbildning i handhavande av skjutvapen för väktare enligt RPSFS 2012:18, FAP 579-2, och därefter genomgått förkortad utbildning i handhavande av skjutvapen för skyddsvakt enligt bilaga 5 FAP 694-1.
 
-@appendix Bilaga 1
-Grundutbildning för skyddsvakt
+@signature På Polismyndighetens vägnar / DAN ELIASSON / Lars Sjöberg / (Rättsavdelningen)
 
-De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med
+@appendix Bilaga 1 – Grundutbildning för skyddsvakt
+80 lektionstimmar
 
-Introduktion
+De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra.
 
-– Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
+Ämne: Introduktion
 
-Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
+Innehåll: – Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
-Målet ska nås genom teoretisk undervisning.
+Mål: Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
 
-2 timmar.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-Juridik
+Beräknad tid: 2 timmar.
 
-– 2 kap. regeringsformen.
+Ämne: Juridik
+
+Innehåll: – 2 kap. regeringsformen.
 
 – FN:s konvention om barnets rättigheter.
 
@@ -430,13 +432,9 @@ Juridik
 
 – Skyddsförordningen (2010:523).
 
-– Dokumentation över frihetsberövande enligt 6 kap.
+– Dokumentation över frihetsberövande enligt 6 kap. 1 § FAP 694-1.
 
-1 § FAP 694-1.
-
-– 8 kap. 5, 6 §§, 13 kap. 4 §, 19 kap. 5 §, 20 kap. 1,
-
-3 §§ brottsbalken.
+– 8 kap. 5, 6 §§, 13 kap. 4 §, 19 kap. 5 §, 20 kap. 1, 3 §§ brottsbalken.
 
 – Lag om straff för terroristbrott (2003:148).
 
@@ -446,7 +444,9 @@ Juridik
 
 – FAP 694-1.
 
-– Straffrättslig immunitet. Deltagaren ska efter utbildningsmomentet ha sådana PMFS 2017:9 juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för ett ingripande. Deltagaren ska skriftligen kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt
+– Straffrättslig immunitet.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för ett ingripande. Deltagaren ska skriftligen kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt
 
 – 13 § skyddslagen (2010:305),
 
@@ -454,19 +454,19 @@ Juridik
 
 – 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
 
-De nödvändiga juridiska kunskaperna ska inhämtas dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de olika överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte kontaktats. Ämnet ska ledas av en person som har minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Genomförande: De nödvändiga juridiska kunskaperna ska inhämtas dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de olika överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte kontaktats. Ämnet ska ledas av en person som har minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-26 timmar.
+Beräknad tid: 26 timmar.
 
-Risk- och hotbildsanalys
+Ämne: Risk- och hotbildsanalys
 
-– Aktuella säkerhetshot mot skyddsobjekt.
+Innehåll: – Aktuella säkerhetshot mot skyddsobjekt.
 
 – Historisk bild av brott mot skyddslagen.
 
 – Risk- och hotbildsanalys.
 
-Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
+Mål: Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – aktuella säkerhetshot och hotbilder,
 
@@ -476,13 +476,15 @@ Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – metoder för hur risker kan identifieras, samt
 
-– metoder för att hantera identifierade risker. Målet ska nås genom teoretisk undervisning.
+– metoder för att hantera identifierade risker.
 
-5 timmar.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-Bevakningstjänst
+Beräknad tid: 5 timmar.
 
-– Polisens uppgifter, ansvarsfördelning och samverkan.
+Ämne: Bevakningstjänst
+
+Innehåll: – Polisens uppgifter, ansvarsfördelning och samverkan.
 
 – Skyddsvaktens uppgifter.
 
@@ -502,15 +504,15 @@ Bevakningstjänst
 
 – Tekniska hjälpmedel vid bevakningen.
 
-Deltagaren ska efter utbildningsmomentet ha sådana kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevant för bevakningsuppgiften.
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevant för bevakningsuppgiften.
 
-Målet ska nås genom teoretisk undervisning.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Brand
+Ämne: Brand
 
-– Räddningstjänstens organisation och roll.
+Innehåll: – Räddningstjänstens organisation och roll.
 
 – Brandförlopp.
 
@@ -520,29 +522,29 @@ Brand
 
 – Brandsyn.
 
-Deltagaren ska efter utbildningen ha kunskap om hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder.
+Mål: Deltagaren ska efter utbildningen ha kunskap om hur bränder kan förebyggas samt hur man vidtar primära brandbekämpande åtgärder.
 
-Målet ska uppnås genom teoretisk undervisning och genom att deltagaren praktiskt får öva att släcka en brand Ämnet ska ledas av en person som med godkänt resultat lägst genomgått utbildning för räddningsinsats (9 veckor) i regi av Myndigheten för samhällsskydd och beredskap (MSB) eller motsvarande utbildning i äldre system eller motsvarande kunskap.
+Genomförande: Målet ska uppnås genom teoretisk undervisning och genom att deltagaren praktiskt får öva att släcka en brand Ämnet ska ledas av en person som med godkänt resultat lägst genomgått utbildning för räddningsinsats (9 veckor) i regi av Myndigheten för samhällsskydd och beredskap (MSB) eller motsvarande utbildning i äldre system eller motsvarande kunskap.
 
-5 timmar.
+Beräknad tid: 5 timmar.
 
-Yrkesetik och moral | PMFS 2017:9
+Ämne: Yrkesetik och moral
 
-– Värderingar.
+Innehåll: – Värderingar.
 
 – Människosyn.
 
 – Mental förberedelse på frestelser i bevakningsarbetet.
 
-Deltagaren ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt arbete. Deltagaren ska även i viss mån kunna förutse och identifiera de moraliska dilemman och frestelser som en skyddsvakt kan utsättas för i samband med sitt arbete.
+Mål: Deltagaren ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt arbete. Deltagaren ska även i viss mån kunna förutse och identifiera de moraliska dilemman och frestelser som en skyddsvakt kan utsättas för i samband med sitt arbete.
 
-Målet ska uppnås genom att deltagarna i diskussioner och rollspel analyserar situationer som bygger på verkliga eller fingerade situationer. Ämnet ska ledas av en person med intresse och god fallenhet för yrkesetiska frågeställningar.
+Genomförande: Målet ska uppnås genom att deltagarna i diskussioner och rollspel analyserar situationer som bygger på verkliga eller fingerade situationer. Ämnet ska ledas av en person med intresse och god fallenhet för yrkesetiska frågeställningar.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-Konflikthantering och självskydd
+Ämne: Konflikthantering och självskydd
 
-– Konflikthantering och annan yrkespsykologi.
+Innehåll: – Konflikthantering och annan yrkespsykologi.
 
 – Säkerhetstänkande.
 
@@ -552,7 +554,7 @@ Konflikthantering och självskydd
 
 – Rollspel.
 
-Deltagaren ska efter genomförd utbildning kunna
+Mål: Deltagaren ska efter genomförd utbildning kunna
 
 – redogöra för beskrivningsmodellen konflikttrappan,
 
@@ -564,31 +566,31 @@ Deltagaren ska efter genomförd utbildning kunna
 
 – genomföra utlärda grepptekniker korrekt, samt
 
-– i ett scenario uppvisa ett säkerhetsmässigt beteende genom att tillämpa lämplig placering, avstånd, kommunikation m.m. Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut i såväl teori som praktik. Momentet självskydd ska ledas av instruktör i auktoriserat utbildningsföretag behörig att leda ämnet konflikthantering och självskydd.
+– i ett scenario uppvisa ett säkerhetsmässigt beteende genom att tillämpa lämplig placering, avstånd, kommunikation m.m.
 
-14 timmar.
+Genomförande: Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut i såväl teori som praktik. Momentet självskydd ska ledas av instruktör i auktoriserat utbildningsföretag behörig att leda ämnet konflikthantering och självskydd.
 
-Akutsjukvård
+Beräknad tid: 14 timmar.
 
-– L-ABCDE.
+Ämne: Akutsjukvård
+
+Innehåll: – L-ABCDE.
 
 – Grundläggande HLR.
 
 – Hjärtstartarutbildning (AED).
 
-– Luftvägstopputbildning enligt Svenska rådet för
+– Luftvägstopputbildning enligt Svenska rådet för Hjärt/lungräddnings (HLR-rådet) rekommendationer och riktlinjer baserade på internationella riktlinjer från European Resuscitation Council (ERC).
 
-Hjärt/lungräddnings (HLR-rådet) rekommendationer och riktlinjer baserade på internationella riktlinjer från European Resuscitation Council (ERC).
+Mål: Efter att ha genomgått utbildningsmomentet ska deltagaren kunna ge första hjälpen.
 
-Efter att ha genomgått utbildningsmomentet ska deltagaren kunna ge första hjälpen.
+Genomförande: Målet ska uppnås genom teori och praktiska övningar. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå.
 
-Målet ska uppnås genom teori och praktiska övningar. Ämnet ska ledas av en legitimerad sjuksköterska eller annan person med minst motsvarande kunskapsnivå.
+Beräknad tid: 6 timmar.
 
-6 timmar.
+Ämne: Beslutsträning
 
-Beslutsträning
-
-– Analysera teoretiska problem.
+Innehåll: – Analysera teoretiska problem.
 
 – Välja lämpliga alternativa lösningar.
 
@@ -600,48 +602,48 @@ Beslutsträning
 
 – Tillämpa regler för rapportering.
 
-Deltagaren ska kunna lösa teoretiska problem genom att använda kunskaper från utbildningen.
+Mål: Deltagaren ska kunna lösa teoretiska problem genom att använda kunskaper från utbildningen.
 
-Teoretiska problem presenteras för deltagaren som därefter löser dessa enskilt med hjälp av tilldelat studiematerial. Deltagarna ska få återkoppling på sin lösning av läraren.
+Genomförande: Teoretiska problem presenteras för deltagaren som därefter löser dessa enskilt med hjälp av tilldelat studiematerial. Deltagarna ska få återkoppling på sin lösning av läraren.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Praktisk övning | PMFS 2017:9
+Ämne: Praktisk övning
 
-Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
+Innehåll: Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
 
-Deltagaren ska kunna utföra grundförfaranden genom att använda kunskaper från utbildningen.
+Mål: Deltagaren ska kunna utföra grundförfaranden genom att använda kunskaper från utbildningen.
 
-Formell praktisk övning.
+Genomförande: Formell praktisk övning.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagaren ska för att bli godkänd klara såväl ett skriftligt som praktiskt prov. Det praktiska provet ska utföras i form av ett rollspel där deltagaren på ett lämpligt sätt ska lösa en konstruerad bevakningsuppgift.
+Genomförande: Deltagaren ska för att bli godkänd klara såväl ett skriftligt som praktiskt prov. Det praktiska provet ska utföras i form av ett rollspel där deltagaren på ett lämpligt sätt ska lösa en konstruerad bevakningsuppgift.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-@appendix Bilaga 2
-Förkortad utbildning för skyddsvakt
+@appendix Bilaga 2 – Förkortad utbildning för skyddsvakt
+40 lektionstimmar
 
-De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med
+De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra.
 
-Introduktion
+Ämne: Introduktion
 
-– Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
+Innehåll: – Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
-Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
+Mål: Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
 
-Målet ska nås genom teoretisk undervisning.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-1 timme.
+Beräknad tid: 1 timme.
 
-Juridik
+Ämne: Juridik
 
-– 2 kap. regeringsformen.
+Innehåll: – 2 kap. regeringsformen.
 
 – FN:s konvention om barnets rättigheter.
 
@@ -659,13 +661,9 @@ Juridik
 
 – Skyddsförordningen (2010:523).
 
-– Dokumentation över frihetsberövande enligt 6 kap.
+– Dokumentation över frihetsberövande enligt 6 kap. 1 § FAP 694-1.
 
-1 § FAP 694-1.
-
-– 8 kap. 5, 6 §§, 13 kap. 4 §, 19 kap. 5 §, 20 kap. 1,
-
-3 §§ brottsbalken.
+– 8 kap. 5, 6 §§, 13 kap. 4 §, 19 kap. 5 §, 20 kap. 1, 3 §§ brottsbalken.
 
 – Lag om straff för terroristbrott (2003:148).
 
@@ -675,7 +673,9 @@ Juridik
 
 – FAP 694-1.
 
-– Straffrättslig immunitet. Deltagaren ska efter utbildningsmomentet ha sådana PMFS 2017:9 juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för ett ingripande. Deltagaren ska skriftligen kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt
+– Straffrättslig immunitet.
+
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana juridiska kunskaper att han eller hon kan tillämpa de regler som styr och i övrigt är relevanta för ett ingripande. Deltagaren ska skriftligen kunna redogöra för de juridiska överväganden som har föregått ett gripande enligt
 
 – 13 § skyddslagen (2010:305),
 
@@ -683,19 +683,19 @@ Juridik
 
 – 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
 
-Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte har kontaktats. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte har kontaktats. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-16 timmar.
+Beräknad tid: 16 timmar.
 
-Risk- och hotbildsanalys
+Ämne: Risk- och hotbildsanalys
 
-– Aktuella säkerhetshot mot skyddsobjekt.
+Innehåll: – Aktuella säkerhetshot mot skyddsobjekt.
 
 – Historisk bild av brott mot skyddslagen.
 
 – Risk- och hotbildsanalys.
 
-Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
+Mål: Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – aktuella säkerhetshot och hotbilder,
 
@@ -705,13 +705,15 @@ Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – metoder för hur risker kan identifieras, samt
 
-– metoder för att hantera identifierade risker. Målet ska nås genom teoretisk undervisning.
+– metoder för att hantera identifierade risker.
 
-4 timmar.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-Bevakningstjänst
+Beräknad tid: 4 timmar.
 
-– Polisens uppgifter, ansvarsfördelning och samverkan.
+Ämne: Bevakningstjänst
+
+Innehåll: – Polisens uppgifter, ansvarsfördelning och samverkan.
 
 – Skyddsvaktens uppgifter.
 
@@ -731,15 +733,15 @@ Bevakningstjänst
 
 – Tekniska hjälpmedel vid bevakningen.
 
-Deltagaren ska efter utbildningsmomentet ha sådana kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevant för bevakningsuppgiften.
+Mål: Deltagaren ska efter utbildningsmomentet ha sådana kunskaper att han eller hon kan tillämpa de regler som i övrigt är relevant för bevakningsuppgiften.
 
-Målet ska nås genom teoretisk undervisning.
+Genomförande: Målet ska nås genom teoretisk undervisning.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Beslutsträning
+Ämne: Beslutsträning
 
-– Analysera teoretiska problem.
+Innehåll: – Analysera teoretiska problem.
 
 – Välja lämpliga alternativa lösningar.
 
@@ -751,62 +753,58 @@ Beslutsträning
 
 – Tillämpa regler för rapportering.
 
-Deltagaren ska kunna lösa teoretiska problem genom att använda kunskaper från utbildningen.
+Mål: Deltagaren ska kunna lösa teoretiska problem genom att använda kunskaper från utbildningen.
 
-Teoretiska problem presenteras för deltagaren som därefter löser dessa enskilt med hjälp av tilldelat studiematerial. Deltagaren ska få återkoppling på sin lösning av läraren.
+Genomförande: Teoretiska problem presenteras för deltagaren som därefter löser dessa enskilt med hjälp av tilldelat studiematerial. Deltagaren ska få återkoppling på sin lösning av läraren.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Praktisk övning | PMFS 2017:9
+Ämne: Praktisk övning
 
-Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
+Innehåll: Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
 
-Deltagaren ska kunna utföra grundförfaranden genom att använda kunskaper från utbildningen.
+Mål: Deltagaren ska kunna utföra grundförfaranden genom att använda kunskaper från utbildningen.
 
-Praktisk övning.
+Genomförande: Praktisk övning.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-Skriftligt och praktiskt prov
+Ämne: Skriftligt och praktiskt prov
 
-Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
+Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
-Deltagaren ska för att bli godkänd klara såväl ett skriftligt som praktiskt prov. Det praktiska provet ska utföras i form av ett rollspel där deltagaren på ett lämpligt sätt ska lösa en konstruerad bevakningsuppgift.
+Genomförande: Deltagaren ska för att bli godkänd klara såväl ett skriftligt som praktiskt prov. Det praktiska provet ska utföras i form av ett rollspel där deltagaren på ett lämpligt sätt ska lösa en konstruerad bevakningsuppgift.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-@appendix Bilaga 3
-Utbildning för användare av pepparspray (OC-spray)
-
+@appendix Bilaga 3 – Utbildning för användare av pepparspray (OC-spray)
 8 lektionstimmar
 
 Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt enligt 2 kap. 1–2 §§ FAP 694-1 eller motsvarande utbildning enligt äldre bestämmelser får antas till utbildningen.
 
 Examination ska ske praktiskt och teoretiskt i olika moment under kursen. För att bli godkänd krävs närvaro vid samtliga moment och att deltagaren examinerats med godkänt resultat.
 
-Ämne | Juridik
+Ämne: Juridik
 
-Innehåll | – 8 och 10 §§ polislagen (1984:387).
+Innehåll: – 8 och 10 §§ polislagen (1984:387).
 
 – 24 kap brottsbalken.
 
 – FAP 694-1.
 
-Mål | Deltagaren ska efter utbildningsmomentet känna till
+Mål: Deltagaren ska efter utbildningsmomentet känna till
 
 – de regler som styr skyddsvakts användande av OC-spray, och
 
 – hur avrapportering ska ske.
 
-Genomförande | Målet ska nås genom teoretisk undervisning. Ämnet
+Genomförande: Målet ska nås genom teoretisk undervisning. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Beräknad tid: 2 timmar.
 
-Beräknad tid | 2 timmar.
+Ämne: Teknik och taktik
 
-Ämne | Teknik och taktik
-
-Innehåll | Information om
+Innehåll: Information om
 
 – OC-spray och dess effekter.
 
@@ -814,44 +812,34 @@ Innehåll | Information om
 
 – Mental förberedelse och stresshantering.
 
-Mål | Deltagaren ska känna till
+Mål: Deltagaren ska känna till vilken effekt som OC-spray kan orsaka, risker för sekundär spridning och kontaminering, och etiska och andra konsekvenser av användningen av OC-spray.
 
-vilken effekt som OC-spray kan orsaka, risker för sekundär spridning och kontaminering, och etiska och andra konsekvenser av användningen av OC-spray.
+Genomförande: Målet ska nås genom teoretisk undervisning. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
 
-Genomförande | Målet ska nås genom teoretisk undervisning. Utbild-
+Beräknad tid: 2 timmar.
 
-ningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
+Ämne: Praktisk övning
 
-Beräknad tid | 2 timmar.
+Innehåll: Målet ska nås genom praktisk övning med OC-spray.
 
-Praktisk övning | PMFS 2017:9
-
-Målet ska nås genom praktisk övning med OC-spray.
-
-– Förmåga att använda OC-spray,
+Mål: – Förmåga att använda OC-spray,
 
 – kunskap om OC-spray och dess effekter, och
 
 – effekter av exponering.
 
-Övningen ska omfatta handgrepp och taktik samt att deltagaren utsätts för OC-spray och påföljande sanering. Momentet sanering ska övas ingående. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
+Genomförande: Övningen ska omfatta handgrepp och taktik samt att deltagaren utsätts för OC-spray och påföljande sanering. Momentet sanering ska övas ingående. Utbildningsmomentet ska ledas av en person behörig att vara OC-sprayinstruktör i auktoriserat utbildningsföretag.
 
-4 timmar.
+Beräknad tid: 4 timmar.
 
-@appendix Bilaga 4
-Utbildning i hantering av skjutvapen för skyddsvakt
-
+@appendix Bilaga 4 – Utbildning i hantering av skjutvapen för skyddsvakt
 43 timmar
 
 Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt enligt 2 kap. 1–2 §§ FAP 694-1 eller motsvarande utbildning enligt äldre bestämmelser får antas till utbildningen.
 
-Ämne | Innehav och förvaring av bevaknings- och utbild-
+Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
-ningsföretags och väktares skjutvapen
-
-Innehåll | – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen
-
-(1996:67).
+Innehåll: – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67).
 
 – 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70).
 
@@ -859,49 +847,41 @@ Innehåll | – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen
 
 – 4 kap. 2–5 §§, 10 §, 7 kap. 1 § 1–5 Rikspolisstyrelsens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition (RPSFS 2005:9, FAP 943-1).
 
-Mål | Deltagaren ska efter utbildningsmomentet kunna re-
+Mål: Deltagaren ska efter utbildningsmomentet kunna redogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
-dogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+Genomförande: Målet ska uppnås genom teoretisk undervisning med utgångspunkt från relevanta författningsbestämmelser. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-Genomförande | Målet ska uppnås genom teoretisk undervisning med
+Beräknad tid: 5 timmar.
 
-utgångspunkt från relevanta författningsbestämmelser.
+Ämne: Skyddsvakts bärande och användande av skjutvapen
 
-Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
-
-Beräknad tid | 5 timmar.
-
-Ämne | Skyddsvakts bärande och användande av
-
-skjutvapen
-
-Innehåll | – 24 kap. 1 och 5 §§ brottsbalken.
+Innehåll: – 24 kap. 1 och 5 §§ brottsbalken.
 
 – 13 § skyddslagen (2010:305).
 
-Mål | Deltagaren ska efter att ha genomgått ämnet kunna
+Mål: Deltagaren ska efter att ha genomgått ämnet kunna redogöra för de regler som styr när en skyddsvakt får använda skjutvapen.
 
-redogöra för de regler som styr när en skyddsvakt får använda skjutvapen. Målet ska uppnås genom teoretisk undervisning uti- PMFS 2017:9 från fingerade eller verkliga fallbeskrivningar. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Genomförande: Målet ska uppnås genom teoretisk undervisning utifrån fingerade eller verkliga fallbeskrivningar. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Vapenkunskap
+Ämne: Vapenkunskap
 
-– Tjänstevapnets konstruktion och funktion.
+Innehåll: – Tjänstevapnets konstruktion och funktion.
 
 – Vapenvård, ammunitionsverkan.
 
 – Säkerhetsregler vid vapenhantering.
 
-Deltagaren ska efter utbildningsmomentet ha kunskap om generella säkerhetsregler vid vapenhantering, konstruktion och funktion av tjänstevapnet samt vapenvård. Kännedom om verkan av olika slags ammunition.
+Mål: Deltagaren ska efter utbildningsmomentet ha kunskap om generella säkerhetsregler vid vapenhantering, konstruktion och funktion av tjänstevapnet samt vapenvård. Kännedom om verkan av olika slags ammunition.
 
-Målet ska uppnås genom information om ammunitions verkan samt att deltagaren under ledning av instruktör utbildas i vapnets konstruktion, funktion samt vapenvård. Egenstudier av aktuellt kursmaterial. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Genomförande: Målet ska uppnås genom information om ammunitions verkan samt att deltagaren under ledning av instruktör utbildas i vapnets konstruktion, funktion samt vapenvård. Egenstudier av aktuellt kursmaterial. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-Vapenhantering – Allmänna grunder
+Ämne: Vapenhantering – Allmänna grunder
 
-– Ladda och patron ur.
+Innehåll: – Ladda och patron ur.
 
 – Riktmedel och siktbild.
 
@@ -921,13 +901,15 @@ Vapenhantering – Allmänna grunder
 
 – Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
-Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt. Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunder i vapenhantering. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Mål: Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt.
 
-4 timmar.
+Genomförande: Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunder i vapenhantering. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-Vapenhantering – Färdighetsträning
+Beräknad tid: 4 timmar.
 
-– Nödvärnsdrag (med tidskrav).
+Ämne: Vapenhantering – Färdighetsträning
+
+Innehåll: – Nödvärnsdrag (med tidskrav).
 
 – Eldgivning från låg färdigställning (med tidskrav).
 
@@ -939,15 +921,15 @@ Vapenhantering – Färdighetsträning
 
 – Skydd och skyl.
 
-Deltagaren ska ha god kunskap och färdighet i att bära och hantera tjänstevapnet säkert och tjänstemässigt. Deltagaren ska träna upp ett automatiserat beteende och på så sätt uppnå stresstålighet i vapenhanteringen.
+Mål: Deltagaren ska ha god kunskap och färdighet i att bära och hantera tjänstevapnet säkert och tjänstemässigt. Deltagaren ska träna upp ett automatiserat beteende och på så sätt uppnå stresstålighet i vapenhanteringen.
 
-Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Genomförande: Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-12 timmar.
+Beräknad tid: 12 timmar.
 
-Vapenhantering – Beslutsträning
+Ämne: Vapenhantering – Beslutsträning
 
-– Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
+Innehåll: – Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
 – Teoretisk kunskap om nödvärnssituationer och ingripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
 
@@ -955,38 +937,32 @@ Vapenhantering – Beslutsträning
 
 – Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
-Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen. En nödvärnssituation eller ett ingripande med stöd av PMFS 2017:9 laga befogenhet är en komplex händelse där deltagaren har ett stort antal faktorer som påverkar hans eller hennes förmåga att lyckas i situationen. Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Mål: Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen.
 
-8 timmar.
+Genomförande: En nödvärnssituation eller ett ingripande med stöd av laga befogenhet är en komplex händelse där deltagaren har ett stort antal faktorer som påverkar hans eller hennes förmåga att lyckas i situationen. Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-Kompetensprov
+Beräknad tid: 8 timmar.
 
-– Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+Ämne: Kompetensprov
 
-– Praktiskt prov på deltagarens färdighet att bära och
+Innehåll: – Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
-hantera skjutvapnet.
+– Praktiskt prov på deltagarens färdighet att bära och hantera skjutvapnet.
 
-Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt.
+Mål: Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt.
 
-Skriftligt prov. Det skriftliga provet ska ledas av en person med minst 15 högskolepoäng i juridik eller med motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Genomförande: Skriftligt prov. Det skriftliga provet ska ledas av en person med minst 15 högskolepoäng i juridik eller med motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-3 timmar.
+Beräknad tid: 3 timmar.
 
-@appendix Bilaga 5
-Förkortad utbildning i hantering av skjutvapen för skyddsvakt
-
+@appendix Bilaga 5 – Förkortad utbildning i hantering av skjutvapen för skyddsvakt
 16 timmar
 
 Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt enligt 2 kap. 1–2 §§ FAP 694-1 eller motsvarande utbildning enligt äldre bestämmelser samt föreskriven utbildning i hantering av skjutvapen enligt FAP 573-1 eller motsvarande utbildning enligt äldre bestämmelser får antas till utbildningen.
 
-Ämne | Innehav och förvaring av bevaknings- och
+Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
-utbildningsföretags och väktares skjutvapen
-
-Innehåll | – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen
-
-(1996:67).
+Innehåll: – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67).
 
 – 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70).
 
@@ -994,33 +970,27 @@ Innehåll | – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen
 
 – 4 kap. 2–5 §§, 10 §, 7 kap. 1 § 1–5 Rikspolisstyrelsens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition (RPSFS 2005:9); FAP 943-1.
 
-Mål | Deltagaren ska efter utbildningsmomentet kunna re-
+Mål: Deltagaren ska efter utbildningsmomentet kunna redogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
-dogöra för innehållet i de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags samt skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+Genomförande: Målet ska uppnås genom teoretisk undervisning med utgångspunkt från relevanta författningsbestämmelser. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-Genomförande | Målet ska uppnås genom teoretisk undervisning med
+Beräknad tid: 1 timme.
 
-utgångspunkt från relevanta författningsbestämmelser.
+Ämne: Skyddsvakts bärande och användande av skjutvapen
 
-Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
+Innehåll: – 24 kap. 1 och 5 §§ brottsbalken.
 
-Beräknad tid | 1 timme.
+– 13 § skyddslagen (2010:305).
 
-Ämne | Skyddsvakts bärande och användande av
+Mål: Deltagaren ska efter att ha genomgått ämnet kunna redogöra för de regler som styr när en skyddsvakt får använda skjutvapen.
 
-skjutvapen
+Genomförande: Målet ska uppnås genom teoretisk undervisning utifrån fingerade eller verkliga fallbeskrivningar. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
-Innehåll | – 24 kap. 1 och 5 §§ brottsbalken.
+Beräknad tid: 2 timmar.
 
-– 13 § skyddslagen (2010:305). Deltagaren ska efter att ha genomgått ämnet kunna PMFS 2017:9 redogöra för de regler som styr när en skyddsvakt får använda skjutvapen.
+Ämne: Vapenhantering – Repetition
 
-Målet ska uppnås genom teoretisk undervisning utifrån fingerade eller verkliga fallbeskrivningar. Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
-
-2 timmar.
-
-Vapenhantering – Repetition
-
-– Ladda och patron ur.
+Innehåll: – Ladda och patron ur.
 
 – Riktmedel och siktbild.
 
@@ -1040,15 +1010,15 @@ Vapenhantering – Repetition
 
 – Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
-Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt.
+Mål: Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt.
 
-Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunder i vapenhantering. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Genomförande: Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunder i vapenhantering. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-2 timmar.
+Beräknad tid: 2 timmar.
 
-Vapenhantering – Beslutsträning
+Ämne: Vapenhantering – Beslutsträning
 
-– Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
+Innehåll: – Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
 – Teoretisk kunskap om nödvärnssituationer och ingripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
 
@@ -1056,23 +1026,23 @@ Vapenhantering – Beslutsträning
 
 – Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
-Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen.
+Mål: Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen.
 
-En nödvärnssituation eller ett ingripande med stöd av laga befogenhet är en komplex händelse där deltagaren har ett stort antal faktorer som påverkar hans/hennes förmåga att lyckas i situationen. Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Genomförande: En nödvärnssituation eller ett ingripande med stöd av laga befogenhet är en komplex händelse där deltagaren har ett stort antal faktorer som påverkar hans/hennes förmåga att lyckas i situationen. Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-8 timmar.
+Beräknad tid: 8 timmar.
 
-Kompetensprov
+Ämne: Kompetensprov
 
-Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras. Praktiskt prov på deltagarens färdighet att bära och hantera skjutvapnet.
+Innehåll: Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras. Praktiskt prov på deltagarens färdighet att bära och hantera skjutvapnet.
 
-Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt. Skriftligt prov. Det skriftliga provet ska ledas av en PMFS 2017:9 person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
+Mål: Det ska efter kompetensprovet stå klart om deltagaren har den kunskap och färdighet som krävs för att han eller hon ska kunna bära och använda skjutvapen i bevakningsarbetet säkert och rättsenligt.
 
-3 timmar.
+Genomförande: Skriftligt prov. Det skriftliga provet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå. Det praktiska provet ska genomföras i enlighet med kravnivån på det prov som poliser måste klara för att få bära vapen i tjänsten. Provet ska i denna del ledas en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
-@appendix Bilaga 6
-Handfängsel för skyddsvakt
+Beräknad tid: 3 timmar.
 
+@appendix Bilaga 6 – Handfängsel för skyddsvakt
 1. Allmänt
 
 Handfängsel ska
@@ -1089,7 +1059,9 @@ Handfängsel ska
 
 – bör vara underhållsfria utöver nödvändig rengöring och eventuell smörjning utan att fängslens funktion försämras, och
 
-– konstruerade och tillverkade så att inga skador eller sjukdomar onödigtvis framkallas vare sig på den som beläggs med handfängsel eller den som utför åtgärden. Handfängslet ska m.a.o. ha en sådan konstruktion att sårskador i största möjliga mån undviks på den som beläggs med fängslet. Ytskiktet ska vara så utformat att det inte flagnar så att skarpa kanter kan bildas och därmed orsaka blödningar på en fängslad person. Nitar ska vara helt inslipade mot underlaget och vara utan skarpa kanter. Insidan av handfängslet ska vara väl avrundat.
+– konstruerade och tillverkade så att inga skador eller sjukdomar onödigtvis framkallas vare sig på den som beläggs med handfängsel eller den som utför åtgärden.
+
+Handfängslet ska m.a.o. ha en sådan konstruktion att sårskador i största möjliga mån undviks på den som beläggs med fängslet. Ytskiktet ska vara så utformat att det inte flagnar så att skarpa kanter kan bildas och därmed orsaka blödningar på en fängslad person. Nitar ska vara helt inslipade mot underlaget och vara utan skarpa kanter. Insidan av handfängslet ska vara väl avrundat.
 
 2. Konstruktion
 
@@ -1119,12 +1091,12 @@ Låsfunktionen ska
 
 Låsfunktionen bör ha minst 19 låspositioner.
 
-@appendix Bilaga 7
-Utbildning i expanderbar batong
+@appendix Bilaga 7 – Utbildning i expanderbar batong
+10 lektionstimmar
 
-Expanderbar batong och konflikthantering
+Ämne: Expanderbar batong och konflikthantering
 
-– 24 kap. brottsbalken.
+Innehåll: – 24 kap. brottsbalken.
 
 – 10 § 2 polislagen (1984:387), jfr 29 § samma lag.
 
@@ -1152,36 +1124,34 @@ Expanderbar batong och konflikthantering
 
 – kompetensprov.
 
-Deltagaren ska efter utbildningen ha god
+Mål: Deltagaren ska efter utbildningen ha god
 
 – färdighet i att använda expanderbar batong,
 
-– kunskap i konflikthantering och kommunikation,
-
-och
+– kunskap i konflikthantering och kommunikation, och
 
 – kunskap om de medicinska risker som följer med slag från en expanderbar batong.
 
-Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning. Utbildningsmomentet ska i den praktiska delen ledas av en person som med godkänt resultat har genomgått Polismyndighetens huvudinstruktörs eller instruktörsutbildning i konflikthantering med kommunikation och självskydd, eller med godkänt resultat utbildats till instruktör av sådan godkänd huvudinstruktör.
+Genomförande: Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning. Utbildningsmomentet ska i den praktiska delen ledas av en person som med godkänt resultat har genomgått Polismyndighetens huvudinstruktörs eller instruktörsutbildning i konflikthantering med kommunikation och självskydd, eller med godkänt resultat utbildats till instruktör av sådan godkänd huvudinstruktör.
 
 Inget krav på fortbildning.
 
-10 timmar.
+Beräknad tid: 10 timmar.
 
-@appendix Bilaga 8
-Batonger som får bäras av skyddsvakt
-
+@appendix Bilaga 8 – Batonger som får bäras av skyddsvakt
 Batonger som uppfyller kraven i avsnitt 1 och 2 får bäras av skyddsvakt som genomgått föreskriven utbildning för detta.
 
 1. Teknisk beskrivning av gummibatong för skyddsvakt
 
 Skyddsvakt får när han eller hon utför bevakning endast bära och använda gummibatong med egenskaper enligt följande.
 
-Färg: svart Format:
+Färg: svart
+
+Format:
 
 Material:
 
-1. Gummi – homogent utan blåsor för handtaget: svart yt- eller genomfärgat naturgummi hårdhetsgrad 70–75 grader IRH för övrigt: svart naturgummi, hårdhetsgrad ca 60 grader IRH.
+1. Gummi – homogent utan blåsor ¦ för handtaget: svart yt- eller genomfärgat naturgummi hårdhetsgrad 70–75 grader IRH ¦ för övrigt: svart naturgummi, hårdhetsgrad ca 60 grader IRH.
 
 2. Stålrör, härdat: SIS 142225, 18 dy X 1 mm. Stålröret ska vara koncentriskt belagt med gummi på sådant sätt att en jämn tjockleksökning erhålls från handtaget till batongens spets. Vid handtaget ska gummitjockleken vara minst 4 mm (från stålröret) och vid batongens tjockaste del minst 10 mm.
 
@@ -1215,9 +1185,7 @@ Batongen ska
 
 – kunna motstå skador som kan uppstå om batongen tappas från cirka 1 meters höjd vid upprepade tillfällen i hårt underlag.
 
-@appendix Bilaga 9
-OC-spray för skyddsvakt
-
+@appendix Bilaga 9 – OC-spray för skyddsvakt
 1. Krav
 
 1.1. Komponent
@@ -1240,7 +1208,7 @@ Den aktiva komponenten måste vara baserad på växtextrakt och Capsaisin deriva
 
 1.2. Drivgas
 
-Drivgasen får inte innehålla substanser som enligt Montrealprotokollet¹ är otillåtna med avseende på negativ inverkan på ozonlagret.
+Drivgasen får inte innehålla substanser som enligt Montrealprotokollet 1 är otillåtna med avseende på negativ inverkan på ozonlagret.
 
 2. Funktion
 
@@ -1248,11 +1216,9 @@ Behållaren får inte innehålla mer än 50 gram. Sprayen får antingen vara i f
 
 Behållaren ska vara kapabel att producera åtminstone tre repetitioner av sprayning som var och en varar minst en sekund där den sista sprayningen ska kunna levereras med acceptabelt resultat avseende nivå av Capsaisin och räckvidd.
 
-¹ Montreal Protocol on Substances that Deplete the Ozone Layer.
+1 Montreal Protocol on Substances that Deplete the Ozone Layer.
 
-@appendix Bilaga 10
-Hjälm för skyddsvakt
-
+@appendix Bilaga 10 – Hjälm för skyddsvakt
 1. Allmänt
 
 Skyddshjälm ska
@@ -1285,110 +1251,38 @@ Visir ska
 
 – överlappa hjälmskalet i sidled.
 
-@appendix Bilaga 11
-Tjänstetecken för och utmärkning av skyddsvakt
-
+@appendix Bilaga 11 – Tjänstetecken för och utmärkning av skyddsvakt
 Skyddsvakt som är arbetsledare får även bära armbindel, axelmarkering eller bricka som visar hans eller hennes funktion.
 
-Tjänstetecken | Bärandeföreskrift | Beskrivning
+Funktionsbeckning bröst
 
-Funktionsbeckning | Ska finnas på plaggets SKYDDSVAKT
+Bärandeföreskrift: Ska finnas på plaggets vänstra bröst. Inga andra funktionsbeteckningar är tillåtna att kombinera med denna.
 
-bröst | vänstra bröst. Inga | Svart botten med gul
+Beskrivning: SKYDDSVAKT ¦ Svart botten med gul text, maximalt yttermått 110 x 33 mm. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1.
 
-andra funktionsbeteck- text, maximalt ytter-
+Ärmemblem
 
-ningar är tillåtna att | mått 110 x 33 mm.
+Bärandeföreskrift: Ärmemblem ska finnas på samtliga unifomsplagg som bärs synliga. De ska antingen vara ¦ – fast monterade som tygmärke på båda ärmar eller ¦ – löstagbar svart armbindel med tryckt ärmemblem på båda ärmar. Armbindel får vara försedd med bevakningsföretagets och/eller uppdragsgivarens logotyp.
 
-kombinera med denna. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1.
-
-Bild 1
-
-Bärandeföreskrift | Beskrivning
-
-Ärmemblem ska finnas SKYDDSVAKT,
-
-på samtliga unifoms- | rektangulärt märke
-
-plagg som bärs syn- | med böjd övre kant på
-
-liga. De ska antingen | svart botten bestående
-
-vara | av en sköld med lilla
-
-– fast monterade som | riksvapnet lagd över
-
-tygmärke på båda är- | två korsande fasces vi-
-
-mar eller | lande på eklöv. Ovan-
-
-– löstagbar svart arm- | för skölden texten
-
-bindel med tryckt ärm- SKYDDS och under emblem på båda ärmar. skölden texten VAKT
-
-Armbindel får vara | med gul text. Broderat
-
-försedd med bevak- | i gult, svart och blått
-
-ningsföretagets och/el- garn.
-
-ler uppdragsgivarens | Om bevakningsupp-
-
-logotyp. | draget innebär krav på
-
-flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2. Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen.
+Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen.
 
 Ärmemblem får bäras på samtliga jackor, skjortor, pikétröjor etc.
 
-Bild 2 | PMFS 2017:9
+Beskrivning: SKYDDSVAKT, rektangulärt märke med böjd övre kant på svart botten bestående av en sköld med lilla riksvapnet lagd över två korsande fasces vilande på eklöv. Ovanför skölden texten SKYDDS och under skölden texten VAKT med gul text. Broderat i gult, svart och blått garn.
 
-Bärandeföreskrift | Beskrivning
+Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2.
 
-10 mm nedanför ärm- | Maximalt mått av
+Företagsemblem
 
-emblem ska, i förekom- 90 x 45 mm.
+Bärandeföreskrift: 10 mm nedanför ärmemblem ska, i förekommande fall, bevakningsföretagets och/eller uppdragsgivarens logotyp finnas. Valfria färger. Inga andra emblem är tillåtna.
 
-mande fall, bevak- | Om bevakningsupp-
+Beskrivning: Maximalt mått av 90 x 45 mm.
 
-ningsföretagets och/el- draget innebär krav på
+Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt.
 
-ler uppdragsgivarens | flamskyddad klädsel
+@appendix Bilaga 12 – Varselväst för skyddsvakt
+Varselväst
 
-logotyp finnas. Valfria eller liknande får em-
+Bärandeföreskrift: Får bäras vid all tjänstgöring. Om tjänstgöring kräver synlighet enligt EN 471 klass 2 ska västen vara utformad enligt bild 3. I annat fall får en midjekort väst med synlighet enligt klass 1 bäras, se bild 4. Västen får även förses med text ”ARBETSLEDARE”.
 
-färger. Inga andra em- | blemet utföras på ett
-
-blem är tillåtna. | för uppgiften lämpligt
-
-sätt.
-
-@appendix Bilaga 12
-Varselväst för skyddsvakt
-
-Bärandeföreskrift | Beskrivning
-
-Får bäras vid all tjänst- Fluorescerande gul
-
-göring. Om tjänstgö- | väst med reflexer.
-
-ring kräver synlighet | SKYDDSVAKT
-
-enligt EN 471 klass 2 | tryckt i reflekterande
-
-ska västen vara utfor- | material på blå botten
-
-mad enligt bild 3. I an- fram- och baktill på
-
-nat fall får en mid- | plagget. Bottenplattan
-
-jekort väst med synlig- ska vara blå enligt het enligt klass 1 bäras, NCS² 7015-R90B.
-
-se bild 4. Västen får | Se bild 3 och 4.
-
-även förses med text ”ARBETSLEDARE”.
-
-Bild 4
-
-Elanders Sverige AB, 2018
-
-@signature På Polismyndighetens vägnar / DAN ELIASSON / Lars Sjöberg / (Rättsavdelningen)
+Beskrivning: Fluorescerande gul väst med reflexer. SKYDDSVAKT tryckt i reflekterande material på blå botten fram- och baktill på plagget. Bottenplattan ska vara blå enligt NCS27015-R90B. Se bild 3 och 4.

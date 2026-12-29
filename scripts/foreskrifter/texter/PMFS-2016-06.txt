@@ -174,4 +174,4 @@ Polismyndigheten får, om särskilda skäl föreligger, medge undantag från des
 @transitions PMFS 2023:13
 Dessa föreskrifter och allmänna råd träder i kraft den 1 december 2023.
 
-@signature På Polismyndighetens vägnar / DAN ELIASSON / Martin Lundin / (Nationella operativa avdelningen) / Elanders Sverige AB, 2016
+@signature På Polismyndighetens vägnar / DAN ELIASSON / Martin Lundin / (Nationella operativa avdelningen)

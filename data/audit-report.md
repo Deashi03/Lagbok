@@ -1,28 +1,22 @@
 # Granskning av lagtexten
 
-Datum: 2026-12-29. 5162 författningar.
+Datum: 2026-12-29. 5164 författningar.
 
 ## Siffror
 
-- författningar: 5162
+- författningar: 5164
 - förordningar med lag: 1902
 - länkade hänvisningar %: 98.0
-- dubblerat kapitel: 1
-- kommande upphävande: 18
+- kommande upphävande: 19
 - paragraf som ännu inte trätt i kraft: 2381
 - tidigare lydelse utan datum (visas som tidigare): 46
 - träder i kraft när regeringen bestämmer: 379
-- upphävd paragraf (visas förminskad): 3586
+- upphävd paragraf (visas förminskad): 3597
 - utgången lydelse sparad (visas inte): 4
-
-## Fel
-
-### dubblerat kapitel (1)
-- PMFS 2017:10 kap. 18
 
 ## Upplysningar (inte fel)
 
-### upphävd paragraf (visas förminskad) (3586)
+### upphävd paragraf (visas förminskad) (3597)
 - 1949:105 4:7
 - 2014:801 13:19
 - 1991:1559 3:6 a
@@ -110,9 +104,10 @@ Datum: 2026-12-29. 5162 författningar.
 - 1962:700 26:4 c
 - 1962:700 26:4 d
 
-### kommande upphävande (18)
+### kommande upphävande (19)
 - 1998:603 2030-07-01
 - 2010:1390 2027-04-01
+- ÅFS 2005:9 2027-02-01
 - 2023:454 2027-01-01
 - 2021:400 2027-01-01
 - 2023:462 2027-01-01

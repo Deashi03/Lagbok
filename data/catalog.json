@@ -9309,6 +9309,23 @@
       "url": "https://polisen.se/fc9fa4bc7e04e276ad5871214f4bd7b8/siteassets/forfattningssamling/fap-nummer/fap512-01-rpsfs2009-09/"
     },
     {
+      "sfs": "RPSFS 2009:22",
+      "name": "Rikspolisstyrelsens föreskrifter och allmänna råd om motorsport i terräng",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": true,
+      "check": "rikspolisstyrelsens föreskrifter och allmänna råd om motorsport i terräng",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 2009:22",
+        "FAP 512-2",
+        "FAP 512-02"
+      ],
+      "fap": "FAP 512-2",
+      "short": "Motorsport i terräng",
+      "url": "https://polisen.se/22c5e5b28676cb64329ce4a289262e81/siteassets/forfattningssamling/fap-nummer/fap512-02-rpsfs2009-22/"
+    },
+    {
       "sfs": "PMFS 2026:14",
       "name": "Polismyndighetens föreskrifter och allmänna råd om besiktning av tivolianordningar",
       "type": "föreskrift",
@@ -9626,7 +9643,7 @@
       "name": "Polismyndighetens föreskrifter och allmänna råd om skyddsvakter",
       "type": "föreskrift",
       "aliases": [],
-      "chaptered": false,
+      "chaptered": true,
       "check": "polismyndighetens föreskrifter och allmänna råd om skyddsvakter",
       "section": "pmfs",
       "searchAliases": [
@@ -9882,6 +9899,24 @@
       "fap": "FAP 798-1",
       "short": "Polisens uniformer",
       "url": "https://polisen.se/2f27ccebd5a45e4c44e774d23515d446/siteassets/forfattningssamling/fap-nummer/fap798-01-pmfs2026_18.pdf"
+    },
+    {
+      "sfs": "RPSFS 1974:1",
+      "name": "Rikspolisstyrelsens anvisningar om polisfanans användning m.m.",
+      "type": "föreskrift",
+      "aliases": [],
+      "chaptered": false,
+      "check": "rikspolisstyrelsens anvisningar om polisfanans användning m.m.",
+      "section": "pmfs",
+      "searchAliases": [
+        "RPSFS 1974:1",
+        "RPSFS 1974:01",
+        "FAP 799-1",
+        "FAP 799-01"
+      ],
+      "fap": "FAP 799-1",
+      "short": "Polisfanans användning m.m.",
+      "url": "https://polisen.se/8a72d07c1a77de281e0e55b80e6e3363/siteassets/forfattningssamling/fap-nummer/fap799-01-1974/"
     },
     {
       "sfs": "PMFS 2024:8",

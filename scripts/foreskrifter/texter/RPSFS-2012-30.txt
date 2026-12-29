@@ -86,4 +86,4 @@ I polismyndighetens arkivredovisning enligt arkivlagen (1990:782) bör framgå a
 @transitions 
 Denna författning träder i kraft den 1 november 2012, då Rikspolisstyrelsens föreskrifter och allmänna råd om polismyndighetens befattning med automatisk trafiksäkerhetskontroll (ATK) (RPSFS 2012:24, FAP 331-9) ska upphöra att gälla.
 
-@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Bengt Svensson / (Polisavdelningen) / Elanders Sverige AB, 2012
+@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Bengt Svensson / (Polisavdelningen)

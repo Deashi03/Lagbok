@@ -1,6 +1,6 @@
 """Bygger en föreskrift (Lagbokens JSON-form) ur en PDF."""
 import re,sys,json,collections,os,glob
-sys.path.insert(0,'/tmp/work')
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from pdfparse import extract
 from structure import clean_pages,PARA,KAP,LIST
 SH='\u00ad'
@@ -322,6 +322,7 @@ def plausible_next(st,num,tn,prev,l,S):
     if v>lv and v-lv<=30*3:return True
     return False
 def is_heading(l,tn,S,st,prev):
+    if re.match(r'Upphävd\b',tn):return False
     if l.style=='I':
         if tn.endswith(('.',',',';')) and not tn.endswith('m.m.'):return False
         if l.rend<15:return False
@@ -391,6 +392,28 @@ def finish(d):
                 o['amendedBy']=sorted(marks,key=key)[-1]
             if it.get('after_advice'):o['_after_advice']=True
             items.append(o)
+        # Ett allmänt råd med egen rubrik: etiketten flyttas till texten under rubriken.
+        for i,x in enumerate(items):
+            if x['type']=='para' and re.search(r'\n\nAllmän(?:na|t) råd\s*$',x['text']):
+                j=i+1
+                while j<len(items) and items[j]['type']=='heading':j+=1
+                if j<len(items) and j>i+1 and items[j].get('unnumbered') and not re.match(r'Allmän(?:na|t) råd',items[j]['text']):
+                    m=re.search(r'\n\n(Allmän(?:na|t) råd)\s*$',x['text']);x['text']=x['text'][:m.start()];items[j]['text']=m.group(1)+'\n\n'+items[j]['text']
+        # Ett allmänt råd som fortsätter under en egen rubrik behåller sin etikett.
+        last=None
+        for x in items:
+            if x['type']!='para':continue
+            if x.get('unnumbered') and last is not None and not last.get('unnumbered') and not re.match(r'Allmän(?:na|t) råd',x['text']):
+                m=re.findall(r'(?m)^(Allmän(?:na|t) råd)$',last['text'])
+                if m:x['text']=m[-1]+'\n\n'+x['text']
+            last=x
+        # Onumrerade stycken som följer direkt efter ett annat onumrerat stycke under samma rubrik slås ihop.
+        merged=[]
+        for x in items:
+            if x['type']=='para' and x.get('unnumbered') and merged and merged[-1]['type']=='para' and merged[-1].get('unnumbered'):
+                merged[-1]['text']+='\n\n'+x['text'];continue
+            merged.append(x)
+        items=merged
         out['chapters'].append({'number':ch['number'],'title':ch['title'],'items':items})
     def withfn(text):
         col=[];text=resolve_fn(text,col)

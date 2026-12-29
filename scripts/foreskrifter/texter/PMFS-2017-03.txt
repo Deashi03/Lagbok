@@ -68,4 +68,4 @@ Vid prövning av fråga om återkallelse av tillstånd bör Polismyndigheten bea
 @transitions 
 Denna författning träder i kraft 1 juli 2017, då Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2000:27, FAP 579-1) för tillämpning av lagen om yrkesmässig försäljning av dyrkverktyg (1979:357) ska upphöra att gälla.
 
-@signature På Polismyndighetens vägnar / DAN ELIASSON / Thomas Eriksson / (Rättsavdelningen) / Elanders Sverige AB, 2017
+@signature På Polismyndighetens vägnar / DAN ELIASSON / Thomas Eriksson / (Rättsavdelningen)

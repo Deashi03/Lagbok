@@ -1,7 +1,7 @@
 /* Lagboken: snabb offlinevänlig juridisk läsapp utan externa JavaScript-beroenden. */
 (function () {
   'use strict';
-  const APP_VERSION='1.7.6';
+  const APP_VERSION='1.8.0';
   const $ = (sel, root=document) => root.querySelector(sel);
   const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
   const view = $('#view');
@@ -544,7 +544,7 @@
   function paraHtml(meta,ch,item){
     const key=meta.sfs+'|'+ch.number+'|'+item.number;
     const anchor=' id="p-'+attr(searchCore.paraKey(item.number))+'" data-paragraph="'+attr(item.number)+'"';
-    if(item.repealed)return '<article class="paragraph reader-block repealed"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+' upphävd')+'"><span class="paragraph-num">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>'+
+    if(item.repealed)return '<article class="paragraph reader-block repealed"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+' upphävd')+'">'+(item.unnumbered?'':'<span class="paragraph-num">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+
       '<span class="repealed-text">'+html(item.text)+'</span></article>';
     const resolved=lawModel.resolve(withHistory(meta.sfs,ch.number,item),state.atDate||undefined),current=resolved.current;
     // Lydelse vid ett valt datum: markera var den skiljer sig från i dag.
@@ -566,7 +566,7 @@
     return '<article class="paragraph reader-block'+(resolved.pending?' pending-para':'')+'" data-key="'+attr(key)+'"'+anchor+' aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number)+(title?' '+title:''))+'">'+
       '<header class="paragraph-header">'+
       '<button type="button" class="paragraph-heading-button" data-action="para-menu" data-key="'+attr(key)+'" aria-label="'+attr(numLabel(meta.sfs,item.number,ch.number))+' – meny">'+
-      (item.unnumbered?'<span class="paragraph-num unnumbered">'+(isFs(meta.sfs)?(/^Allmän(?:na|t) råd/.test(item.text)?'Allmänna råd':'Text'):'Lagtext')+'</span>':'<span class="paragraph-num'+(ch.unit==='artikel'?' article-num':'')+'">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+(title?'<span class="paragraph-title">'+html(title)+'</span>':'')+'</button>'+
+      (item.unnumbered?(isFs(meta.sfs)?'':'<span class="paragraph-num unnumbered">Lagtext</span>'):'<span class="paragraph-num'+(ch.unit==='artikel'?' article-num':'')+'">'+html(numLabel(meta.sfs,item.number,ch.number))+'</span>')+(title?'<span class="paragraph-title">'+html(title)+'</span>':'')+'</button>'+
       '<button type="button" class="para-menu-button" data-action="para-menu" data-key="'+attr(key)+'" aria-label="Meny för '+attr(numLabel(meta.sfs,item.number,ch.number))+': kopiera, dela, spara, samla eller anteckna">⋯</button>'+
       '</header>'+status+dateNote+'<div class="paragraph-content">'+textHtml(current.text,meta,ch)+'</div>'+amended(current)+others+
       linksRow(key,back)+noteHtml(key)+'</article>';
@@ -706,7 +706,7 @@
     if(!inLaw)return;
     const data=state.laws.get(meta.sfs),ch=data&&r.chapter!=null?data.chapters.find(c=>String(c.number)===String(r.chapter)):null;
     const where=ch&&ch.unit==='artikel'?chapShort(meta.sfs,ch.number):ch&&ch.number!=='0'?ch.number+' kap. '+(ch.title||''):refLabel(meta.sfs);
-    set('#top-title',e=>{e.innerHTML='<span class="tt-name">'+html(meta.name)+'</span><span class="tt-sub">'+html((abbrOf(meta)?abbrOf(meta)+' · ':'')+where)+'</span>';});
+    set('#top-title',e=>{e.innerHTML='<span class="tt-name">'+html(meta.short||meta.name)+'</span><span class="tt-sub">'+html((abbrOf(meta)?abbrOf(meta)+' · ':'')+where)+'</span>';});
   }
   // Sökning i hela lagboken inifrån en lag: samma träffar som på startsidan, i en lista under sökraden.
   function runAll(q){
@@ -1145,7 +1145,7 @@
     hideHighlightBar();
     const meta=lawById(r.sfs);
     syncLawTools(r,meta);
-    $('#top-title').textContent = r.page==='law'?(meta?meta.name:'Lagbok'):({home:'Lagbok',catalog:'Lagbok',search:'Lagbok',saved:'Sparat',fap:r.sfs?'FAP':'Polisens FAP',settings:'Inställningar',about:'Om',collection:'Samling',upcoming:'Kommande ändringar',register:'Register',nytt:'Nytt i lagen'}[r.page]||'Lagbok');
+    $('#top-title').textContent = r.page==='law'?(meta?(meta.short||meta.name):'Lagbok'):({home:'Lagbok',catalog:'Lagbok',search:'Lagbok',saved:'Sparat',fap:r.sfs?'FAP':'Polisens FAP',settings:'Inställningar',about:'Om',collection:'Samling',upcoming:'Kommande ändringar',register:'Register',nytt:'Nytt i lagen'}[r.page]||'Lagbok');
     if(r.page!=='law'){state.returnStack=[];}
     if(state.find&&(r.page!=='law'||r.sfs!==state.find.sfs))state.find=null;
     else while(state.returnStack.length&&state.returnStack[state.returnStack.length-1].hash===location.hash)state.returnStack.pop();

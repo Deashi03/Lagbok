@@ -47,4 +47,4 @@ Polismyndigheten får besluta om undantag från dessa föreskrifter om det finns
 @transitions PMFS 2024:10
 Dessa föreskrifter träder i kraft den 8 november 2024.
 
-@signature På Polismyndighetens vägnar / ANDERS THORNBERG / Ulf Malmqvist / (Nationella operativa avdelningen) / Elanders Sverige AB, 2023
+@signature På Polismyndighetens vägnar / ANDERS THORNBERG / Ulf Malmqvist / (Nationella operativa avdelningen)

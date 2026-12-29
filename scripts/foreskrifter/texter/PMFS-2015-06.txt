@@ -65,4 +65,4 @@ Kontroll av korten kan ske vid besök hos den registreringsansvarige eller genom
 @transitions 
 Denna författning träder i kraft den 1 september 2015, då Rikspolisstyrelsens föreskrifter och allmänna råd om registreringskort för hotellgäster m.m. (RPSFS 2008:10, FAP 279-1) ska upphöra att gälla.
 
-@signature På Polismyndighetens vägnar / EVA ÅRESTAD RADNER / Eva-Lotta Hedin / (Rikspolischefens kansli) / Elanders Sverige AB, 2015
+@signature På Polismyndighetens vägnar / EVA ÅRESTAD RADNER / Eva-Lotta Hedin / (Rikspolischefens kansli)

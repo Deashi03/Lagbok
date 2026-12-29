@@ -316,4 +316,4 @@ Om det finns särskilda skäl får Polismyndigheten besluta om undantag från de
 
 4. Ett godkännandebevis som utfärdats enligt Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2012:15) om besiktning av tivolianordningar, FAP 513-1, ska gälla under den tid som anges i godkännandebeviset.
 
-@signature POLISMYNDIGHETEN / Stefan Hector / Jessica Vikström / (Nationella operativa avdelningen) / Elanders Sverige AB, 2026
+@signature POLISMYNDIGHETEN / Stefan Hector / Jessica Vikström / (Nationella operativa avdelningen)

@@ -28,7 +28,7 @@ def convert(key,fetched):
     # Ämnet ("OC-spray (pepparspray)") visas i listor, där alla titlar annars börjar likadant.
     short=re.sub(r'^.*?\b(?:föreskrifter och allmänna råd|allmänna råd|föreskrifter|anvisningar)\s+(?:om|för|till|angående|med)\s+','',title)
     short=short[0].upper()+short[1:]
-    chapters=[]
+    chapters=[];gone=[]
     for ch in o['chapters']:
         items=[];n=0
         for it in ch['items']:
@@ -36,7 +36,7 @@ def convert(key,fetched):
             p={'type':'para','number':it['number'],'text':it['text']}
             if it.get('unnumbered'):n+=1;p['number']='r%d'%n;p['unnumbered']=True
             if it.get('amendedBy'):p['amendedBy']=it['amendedBy']
-            if re.match(r'(?i)^(?:har\s+)?upphävts\s+genom\b',it['text']) and len(it['text'])<120:p['repealed']=True
+            if re.match(r'(?i)^(?:(?:har\s+)?upphävts\s+genom|upphävd)\b',it['text']) and len(it['text'])<120:p['repealed']=True
             items.append(p)
         # rubriker pekar på nästa paragraf; rubriker utan paragraf efter sig tas bort
         waiting=[]
@@ -49,6 +49,9 @@ def convert(key,fetched):
         if waiting:print('  rubrik utan text:',key,[h['text'] for h in waiting])
         c={'number':ch['number'],'title':ch['title'],'items':items}
         if not any(x['type']=='para' for x in items):print('  kapitel utan paragrafer:',key,ch['number']);continue
+        paras=[x for x in items if x['type']=='para']
+        if ch['number']!='0' and len(paras)==1 and paras[0].get('repealed') and paras[0].get('unnumbered'):
+            gone.append({'number':ch['number'],'title':ch['title']});continue
         chapters.append(c)
     if not chapters:return None
     trans=[{'sfs':t['sfs'],'text':t['text']} for t in o['transitions'] if t['text'].strip()]
@@ -66,6 +69,7 @@ def convert(key,fetched):
     if start and start>dt.date.today().isoformat():d['inForce']={'date':start}
     if r.get('repealAt'):d['repealAt']=r['repealAt']
     d['chapters']=chapters;d['transitions']=trans
+    if gone:d['repealedChapters']=gone
     if o['appendix']:d['appendix']='\n\n'.join((a['title']+'\n\n'+a['text']).strip() for a in o['appendix'])
     (ROOT/'data/laws'/(slug(r['id'])+'.json')).write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     fap=r.get('fap','');al=[r['id']]

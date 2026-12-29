@@ -153,4 +153,4 @@ Ystad ¦ Handelsfartyg: Ystad ¦ Färjefartyg: Ystad ¦ Kryssningsfartyg: Ystad 
 
 2. Genom föreskrifterna upphävs Polismyndighetens föreskrifter (PMFS 2015:5) om gränsövergångsställen, FAP 272-2.
 
-@signature POLISMYNDIGHETEN / Petra Lundh / Cecilia Uddenfeldt Wort / (Nationella operativa avdelningen) / Elanders Sverige AB, 2026
+@signature POLISMYNDIGHETEN / Petra Lundh / Cecilia Uddenfeldt Wort / (Nationella operativa avdelningen)
