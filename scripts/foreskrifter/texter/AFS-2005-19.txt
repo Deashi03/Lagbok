@@ -35,9 +35,6 @@ De kodsystem eller klassificeringar som utarbetas av Åklagarmyndigheten för re
 § 7
 Närmare bestämmelser om tillämpning av dessa föreskrifter finns i Åklagarmyndighetens handbok om diarieföring.
 
-@transitions 
-Ikraftträdandebestämmelser.
-
 @transitions ÅFS 2005:19
 Denna författning träder i kraft den 19 december 2005. Samtidigt upphör RÅFS 2000:4 att gälla.
 

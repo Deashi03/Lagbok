@@ -3,11 +3,6 @@
 @preamble
 Polismyndigheten föreskriver, efter samråd med Säkerhetspolisen, följande med stöd av 15 § 1 och 2 skyddsförordningen (2010:523) och meddelar följande allmänna råd.
 
-# Innehållsförteckning   <<B9.6>>
-
-§ -
-Bilaga 5 – Förkortad utbildning i hantering av skjutvapen för
-
 = 1 kap. Definitioner
 
 § 1
@@ -407,9 +402,7 @@ De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med
 
 Introduktion
 
-– Definition av begreppen skyddsvakt och skydds-
-
-objekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
+– Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
 Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
 
@@ -425,19 +418,13 @@ Juridik
 
 – 24 kap. 7 § andra stycket rättegångsbalken.
 
-– Lagen (1964:167) med särskilda bestämmelser om
-
-unga lagöverträdare.
+– Lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare.
 
 – 27 kap. 4 § rättegångsbalken.
 
-– 23 och 24 kap. brottsbalken samt kriterierna för de
+– 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk.
 
-mest relevanta brotten i denna balk.
-
-– 10 § första stycket 2, 19 § första stycket 1 och 29 §
-
-polislagen (1984:387).
+– 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387).
 
 – Skyddslag (2010:305).
 
@@ -465,9 +452,7 @@ polislagen (1984:387).
 
 – 24 kap. 7 § andra stycket rättegångsbalken, eller
 
-– 35 § lagen (1964:167) med särskilda bestämmelser
-
-om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
+– 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
 
 De nödvändiga juridiska kunskaperna ska inhämtas dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de olika överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte kontaktats. Ämnet ska ledas av en person som har minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
@@ -485,13 +470,9 @@ Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – aktuella säkerhetshot och hotbilder,
 
-– olika typer av hotande verksamhet mot olika
+– olika typer av hotande verksamhet mot olika skyddsobjekt,
 
-skyddsobjekt,
-
-– exempel på handlingar som kännetecknar förbere-
-
-delser och fullbordandet av olika typer av brottsliga angrepp,
+– exempel på handlingar som kännetecknar förberedelser och fullbordandet av olika typer av brottsliga angrepp,
 
 – metoder för hur risker kan identifieras, samt
 
@@ -501,9 +482,7 @@ delser och fullbordandet av olika typer av brottsliga angrepp,
 
 Bevakningstjänst
 
-– Polisens uppgifter, ansvarsfördelning och samver-
-
-kan.
+– Polisens uppgifter, ansvarsfördelning och samverkan.
 
 – Skyddsvaktens uppgifter.
 
@@ -553,9 +532,7 @@ Yrkesetik och moral | PMFS 2017:9
 
 – Människosyn.
 
-– Mental förberedelse på frestelser i bevakningsarbe-
-
-tet.
+– Mental förberedelse på frestelser i bevakningsarbetet.
 
 Deltagaren ska efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt arbete. Deltagaren ska även i viss mån kunna förutse och identifiera de moraliska dilemman och frestelser som en skyddsvakt kan utsättas för i samband med sitt arbete.
 
@@ -571,9 +548,7 @@ Konflikthantering och självskydd
 
 – Greppteknik.
 
-– Användande av utrustning bl.a. batong och hand-
-
-fängsel.
+– Användande av utrustning bl.a. batong och handfängsel.
 
 – Rollspel.
 
@@ -581,23 +556,15 @@ Deltagaren ska efter genomförd utbildning kunna
 
 – redogöra för beskrivningsmodellen konflikttrappan,
 
-– ge praktiska exempel på hur man vid ingripanden
+– ge praktiska exempel på hur man vid ingripanden kan undvika beteenden som motsvaras av trappans steg 3, 4 och 6,
 
-kan undvika beteenden som motsvaras av trappans steg 3, 4 och 6,
+– redogöra för vad som definierar ett aktivt lyssnande,
 
-– redogöra för vad som definierar ett aktivt lyss-
-
-nande,
-
-– redogöra för minst tre konfliktreducerande strate-
-
-gier,
+– redogöra för minst tre konfliktreducerande strategier,
 
 – genomföra utlärda grepptekniker korrekt, samt
 
-– i ett scenario uppvisa ett säkerhetsmässigt beteende
-
-genom att tillämpa lämplig placering, avstånd, kommunikation m.m. Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut i såväl teori som praktik. Momentet självskydd ska ledas av instruktör i auktoriserat utbildningsföretag behörig att leda ämnet konflikthantering och självskydd.
+– i ett scenario uppvisa ett säkerhetsmässigt beteende genom att tillämpa lämplig placering, avstånd, kommunikation m.m. Med utgångspunkt från Polismyndighetens handbok i självskydd ska lämpliga metoder läras ut i såväl teori som praktik. Momentet självskydd ska ledas av instruktör i auktoriserat utbildningsföretag behörig att leda ämnet konflikthantering och självskydd.
 
 14 timmar.
 
@@ -627,9 +594,7 @@ Beslutsträning
 
 – Välja lagstöd och grundförfarande.
 
-– Tillämpa rättssäkerhetsprinciperna och regler för
-
-tvångsmedelsanvändning.
+– Tillämpa rättssäkerhetsprinciperna och regler för tvångsmedelsanvändning.
 
 – Göra riskanalys och besluta om handlingsplan.
 
@@ -666,9 +631,7 @@ De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med
 
 Introduktion
 
-– Definition av begreppen skyddsvakt och skyddsob-
-
-jekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
+– Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
 Deltagaren ska efter utbildningsmomentet ha övergripande kunskap om skyddsvaktens uppgift, vilka objekt som kan vara skyddsobjekt och skillnader mellan dessa, exempelvis värdedepå jämfört med myndighetsbyggnad.
 
@@ -684,19 +647,13 @@ Juridik
 
 – 24 kap. 7 § andra stycket rättegångsbalken.
 
-– Lagen (1964:167) med särskilda bestämmelser om
-
-unga lagöverträdare.
+– Lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare.
 
 – 27 kap. 4 § rättegångsbalken.
 
-– 23 och 24 kap. brottsbalken samt kriterierna för de
+– 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk.
 
-mest relevanta brotten i denna balk.
-
-– 10 § första stycket 2, 19 § första stycket 1 och 29 §
-
-polislagen (1984:387).
+– 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387).
 
 – Skyddslag (2010:305).
 
@@ -724,9 +681,7 @@ polislagen (1984:387).
 
 – 24 kap. 7 § andra stycket rättegångsbalken, eller
 
-– 35 § lagen (1964:167) med särskilda bestämmelser
-
-om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
+– 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare. Deltagaren ska också, i förekommande fall, kunna redogöra varför den som blivit gripen frigivits utan att Polismyndigheten har kontaktats.
 
 Målet ska uppnås genom att innehållet i de nämnda bestämmelserna lärs ut dels genom problembaserad inlärning och undervisning, dels genom seminariediskussioner med utgångspunkt från verklighetsbaserade händelser. Deltagaren ska vidare, med hänsyn till föreskriven dokumentationsskyldighet, öva sig i att på ett juridiskt relevant sätt skriftligen redogöra för de överväganden som föregått ett gripande och, i förekommande fall, varför Polismyndigheten inte har kontaktats. Ämnet ska ledas av en person med minst 15 högskolepoäng i juridik eller med minst motsvarande kunskapsnivå.
 
@@ -744,13 +699,9 @@ Deltagaren ska efter utbildningsmomentet ha fått övergripande kännedom om
 
 – aktuella säkerhetshot och hotbilder,
 
-– olika typer av hotande verksamhet mot olika
+– olika typer av hotande verksamhet mot olika skyddsobjekt,
 
-skyddsobjekt,
-
-– exempel på handlingar som kännetecknar förbere-
-
-delser och fullbordandet av olika typer av brottsliga angrepp,
+– exempel på handlingar som kännetecknar förberedelser och fullbordandet av olika typer av brottsliga angrepp,
 
 – metoder för hur risker kan identifieras, samt
 
@@ -760,9 +711,7 @@ delser och fullbordandet av olika typer av brottsliga angrepp,
 
 Bevakningstjänst
 
-– Polisens uppgifter, ansvarsfördelning och samver-
-
-kan.
+– Polisens uppgifter, ansvarsfördelning och samverkan.
 
 – Skyddsvaktens uppgifter.
 
@@ -796,9 +745,7 @@ Beslutsträning
 
 – Välja lagstöd och grundförfarande.
 
-– Tillämpa av rättssäkerhetsprinciperna och regler för
-
-tvångsmedelsanvändning.
+– Tillämpa av rättssäkerhetsprinciperna och regler för tvångsmedelsanvändning.
 
 – Göra riskanalys och besluta om handlingsplan.
 
@@ -972,9 +919,7 @@ Vapenhantering – Allmänna grunder
 
 – Åtgärder vid eldavbrott och magasinsbyte.
 
-– Repetition av generella säkerhetsregler samt säker-
-
-hetsregler på skjutbanan.
+– Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
 Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt. Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunder i vapenhantering. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
@@ -990,9 +935,7 @@ Vapenhantering – Färdighetsträning
 
 – Enhandsskjutning.
 
-– Ficklampstekniker (skjutning under sämre ljusför-
-
-hållanden).
+– Ficklampstekniker (skjutning under sämre ljusförhållanden).
 
 – Skydd och skyl.
 
@@ -1004,21 +947,13 @@ Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i 
 
 Vapenhantering – Beslutsträning
 
-– Vapenanvändning med stöd av 24 kap. 1 och 5 §§
+– Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
-brottsbalken samt 13 § skyddslagen.
+– Teoretisk kunskap om nödvärnssituationer och ingripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
 
-– Teoretisk kunskap om nödvärnssituationer och in-
+– Realistiska övningar genom att deltagarna får träna på att tolka olika situationer samt fatta och verkställa för situationen adekvat beslut.
 
-gripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
-
-– Realistiska övningar genom att deltagarna får träna
-
-på att tolka olika situationer samt fatta och verkställa för situationen adekvat beslut.
-
-– Upplevelsebaserade övningar i syfte att tydliggöra
-
-mänsklig förmåga respektive begränsning.
+– Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
 Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen. En nödvärnssituation eller ett ingripande med stöd av PMFS 2017:9 laga befogenhet är en komplex händelse där deltagaren har ett stort antal faktorer som påverkar hans eller hennes förmåga att lyckas i situationen. Deltagaren ska öva på sådana situationer under så realistiska förhållanden som möjligt. Deltagaren ska efter sådana övningar ges möjlighet att utvärdera sin egen förmåga. Utbildningsmomentet ska ledas av en person behörig att vara vapeninstruktör i auktoriserat utbildningsföretag.
 
@@ -1026,9 +961,7 @@ Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situatione
 
 Kompetensprov
 
-– Skriftligt prov på deltagarens kunskap om den del
-
-av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
+– Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
 – Praktiskt prov på deltagarens färdighet att bära och
 
@@ -1105,9 +1038,7 @@ Vapenhantering – Repetition
 
 – Åtgärder vid eldavbrott och magasinsbyte.
 
-– Repetition av generella säkerhetsregler samt säker-
-
-hetsregler på skjutbanan.
+– Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
 Deltagaren ska förstå förutsättningarna i grundträningen och kunna utföra momenten på ett säkert sätt.
 
@@ -1117,21 +1048,13 @@ Målet ska uppnås genom att deltagaren får praktisk övning i allmänna grunde
 
 Vapenhantering – Beslutsträning
 
-– Vapenanvändning med stöd av 24 kap. 1 och 5 §§
+– Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
-brottsbalken samt 13 § skyddslagen.
+– Teoretisk kunskap om nödvärnssituationer och ingripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
 
-– Teoretisk kunskap om nödvärnssituationer och in-
+– Realistiska övningar genom att deltagarna får träna på att tolka olika situationer samt fatta och verkställa för situationen adekvat beslut.
 
-gripanden med stöd av laga befogenhet ska förstärkas genom att deltagarna får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt.
-
-– Realistiska övningar genom att deltagarna får träna
-
-på att tolka olika situationer samt fatta och verkställa för situationen adekvat beslut.
-
-– Upplevelsebaserade övningar i syfte att tydliggöra
-
-mänsklig förmåga respektive begränsning.
+– Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
 Deltagaren ska efter utbildningsmomenten ha god förmåga att hantera situationer där tjänstevapnet kan komma till användning med stöd av nödvärnsrätten enligt 24 kap. 1 och 5 §§ brottsbalken eller laga befogenhet enligt 13 § skyddslagen.
 
@@ -1237,9 +1160,7 @@ Deltagaren ska efter utbildningen ha god
 
 och
 
-– kunskap om de medicinska risker som följer med
-
-slag från en expanderbar batong.
+– kunskap om de medicinska risker som följer med slag från en expanderbar batong.
 
 Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning. Utbildningsmomentet ska i den praktiska delen ledas av en person som med godkänt resultat har genomgått Polismyndighetens huvudinstruktörs eller instruktörsutbildning i konflikthantering med kommunikation och självskydd, eller med godkänt resultat utbildats till instruktör av sådan godkänd huvudinstruktör.
 

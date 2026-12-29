@@ -313,8 +313,6 @@ En polismyndighet som beslutar villkor för en vapenhandlares eller en sammanslu
 Rikspolisstyrelsen kan meddela undantag från dessa föreskrifter.
 
 @transitions 
-Ikraftträdande- och övergångsbestämmelser
-
 1. Denna författning träder i kraft den 1 mars 2005, då Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2003:13, FAP 556-2) om vapenhandlares och vissa sammanslutningar förvaring av skjutvapen m.m. skall upphöra att gälla.
 
 2. Den som före den 1 januari 2004 innehade ett skåp som inte uppfyller kraven i Svensk Standard men som godkänts eller accepterats enligt RPS- eller SSF-norm som gällde före den 1 juli 1992 får även efter den 1 januari 2004 förvara skjutvapen i ett sådant, dock längst till utgången av år 2010.

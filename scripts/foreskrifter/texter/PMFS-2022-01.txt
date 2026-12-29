@@ -1,5 +1,6 @@
 @title Säkerhetspolisens föreskrifter om säkerhetsskydd
 @decided beslutade den 31 januari 2022.
+@note Lagbokens anmärkning: Ändringarna genom PMFS 2026:8 är inarbetade i texten av Lagboken, eftersom någon sammanställd version inte har getts ut.
 @preamble
 Säkerhetspolisen föreskriver följande med stöd av 3 kap. 10 § och 8 kap. 6 § säkerhetsskyddsförordningen (2021:955).
 
@@ -12,7 +13,7 @@ Dessa föreskrifter innehåller kompletterande bestämmelser till säkerhetsskyd
 
 Innehållet i föreskrifterna är uppdelat enligt följande:
 
-1 kap. – Allmänna bestämmelser 2 kap. – Grundläggande bestämmelser om säkerhetsskydd 3 kap. – Informationssäkerhet 4 kap. – Informationssäkerhet i och kring informationssystem 5 kap. – Fysisk säkerhet 6 kap. – Personalsäkerhet 7 kap. – Skyldigheter när en annan aktör kan få tillgång till säkerhetskänslig verksamhet
+1 kap. – Allmänna bestämmelser ¦ 2 kap. – Grundläggande bestämmelser om säkerhetsskydd ¦ 3 kap. – Informationssäkerhet ¦ 4 kap. – Informationssäkerhet i och kring informationssystem ¦ 5 kap. – Fysisk säkerhet ¦ 6 kap. – Personalsäkerhet ¦ 7 kap. – Skyldigheter när en annan aktör kan få tillgång till säkerhetskänslig verksamhet
 
 8 kap. – Överklagande och undantag från föreskrifterna
 
@@ -182,8 +183,8 @@ För anmälan vid säkerhetshotande händelser eller verksamhet enligt 2 kap. 4 
 
 # Skadebedömning   <<I9.5>>
 
-§ 19
-Vid en säkerhetshotande händelse eller verksamhet enligt 2 kap. 4 § första stycket 1 och 2 säkerhetsskyddsförordningen (2021:955) ska verksamhetsutövaren snarast, dock senast i samband med att anmälan görs till Säkerhetspolisen, påbörja arbetet med en skadebedömning.
+§ 19 {PMFS 2026:8}
+Vid en säkerhetshotande händelse eller verksamhet enligt 2 kap. 4 § första stycket 1–3 säkerhetsskyddsförordningen (2021:955) ska verksamhetsutövaren snarast, dock senast i samband med att anmälan görs till Säkerhetspolisen, påbörja arbetet med en skadebedömning.
 
 # Verksamhetsutövare utan utsedd säkerhetsskyddschef   <<B9.5>>
 
@@ -320,8 +321,10 @@ Verksamhetsutövaren ska se till att hårdvara och tredjepartsprogramvara i info
 
 # Åtgärder inför driftsättning eller förändring   <<B9.5>>
 
-§ 3
-Verksamhetsutövaren ska, innan ett informationssystem som har betydelse för säkerhetskänslig verksamhet tas i drift, genomföra tester av skyddsåtgärderna. Resultatet ska jämföras med de säkerhetskrav som gäller för informationssystemet. Den särskilda säkerhetsskyddsbedömningen ska uppdateras med eventuella avvikelser och de kompensatoriska åtgärder som måste vidtas.
+§ 3 {PMFS 2026:8}
+Verksamhetsutövaren ska, innan ett informationssystem som har betydelse för säkerhetskänslig verksamhet tas i drift eller i väsentliga avseenden förändras, genomföra tester av skyddsåtgärderna eller på annat sätt säkerställa att samtliga skyddsåtgärder är testade.
+
+Resultatet av testerna ska dokumenteras och jämföras med de säkerhetskrav som gäller för informationssystemet. Den särskilda säkerhetsskyddsbedömningen ska uppdateras med eventuella avvikelser och de kompensatoriska åtgärder som måste vidtas.
 
 § 4
 Verksamhetsutövaren ska innan ett informationssystem som har betydelse för säkerhetskänslig verksamhet tas i drift, bedöma vilka resurser och kompetenser som krävs för att bibehålla fastställt säkerhetsskydd under informationssystemets förväntade livstid.
@@ -333,8 +336,8 @@ Verksamhetsutövaren ska fastställa rutiner för hanteringen av informationssys
 
 # Granskning av säkerheten   <<B9.5>>
 
-§ 6
-Verksamhetsutövaren ska årligen granska säkerheten i ett informationssystem som är avsett för att behandla säkerhetsskyddsklassificerade uppgifter i säkerhetsskyddsklassen hemlig eller kvalificerat hemlig eller i informationssystem som är av motsvarande betydelse för Sveriges säkerhet.
+§ 6 {PMFS 2026:8}
+Verksamhetsutövaren ska årligen granska säkerheten i ett informationssystem som är avsett för att behandla säkerhetsskyddsklassificerade uppgifter i säkerhetsskyddsklassen hemlig eller kvalificerat hemlig eller i informationssystem som är av motsvarande betydelse för Sveriges säkerhet. Granskningen ska innefatta tester i enlighet med vad som föreskrivs i 3 §.
 
 # Unika identiteter och spårbarhet   <<B9.5>>
 
@@ -393,8 +396,8 @@ Verksamhetsutövaren ska se till att programvara i informationssystem som har be
 
 Om det finns särskilda skäl får verksamhetsutövaren besluta om undantag från kravet i första stycket.
 
-§ 20
-Verksamhetsutövaren ska ha dokumentation som visar logiska samband och inbördes beroenden mellan komponenter som används i informationssystem som har betydelse för säkerhetskänslig verksamhet.
+§ 20 {PMFS 2026:8}
+Verksamhetsutövaren ska ha dokumentation som visar logiska samband och inbördes beroenden mellan komponenter som används i informationssystem som har betydelse för säkerhetskänslig verksamhet. Om beroenden finns till komponenter utanför informationssystemet ska även detta dokumenteras.
 
 § 21
 Verksamhetsutövaren ska för informationssystem som är avsett för att behandla säkerhetsskyddsklassificerade uppgifter i säkerhetsskyddsklassen kvalificerat hemlig, dokumentera vilken hård- och mjukvara som används i informationssystemet och deras inbördes beroenden.
@@ -530,32 +533,86 @@ Vem som deltagit i utbildningar ska dokumenteras. Av dokumentationen ska även t
 
 # Säkerhetsprövning   <<B9.5>>
 
-§ 2
-Verksamhetsutövaren ska med utgångspunkt i säkerhetsskyddsanalysen föra förteckning över vilka anställningar eller annat deltagande i den säkerhetskänsliga verksamheten som placerats i säkerhetsklass eller som ska föregås av registerkontroll enligt 3 kap. 15 § säkerhetsskyddslagen (2018:585).
+# Befattningsanalys   <<I9.5>>
 
-§ 3
-Verksamhetsutövaren ska med utgångspunkt i säkerhetsskyddsanalysen besluta om och föra förteckning över vilka anställningar eller annat deltagande i den säkerhetskänsliga verksamheten som ska föranleda säkerhetsprövning utan placering i säkerhetsklass.
+§ 2 {PMFS 2026:8}
+Verksamhetsutövaren ska, med utgångspunkt i säkerhetsskyddsanalysen, i en befattningsanalys bedöma vilka anställningar eller annat deltagande i den säkerhetskänsliga verksamheten som ska placeras i säkerhetsklass eller som innebär säkerhetsprövning utan placering i säkerhetsklass.
 
-§ 4
-Grundutredning enligt 5 kap. 2 § säkerhetsskyddsförordningen (2021:955) ska innehålla en säkerhetsprövningsintervju där lojalitet, pålitlighet och sårbarhet hos den som prövas bedöms.
+Av befattningsanalysen ska följande framgå för varje befattning.
+
+1. Unik beteckning för befattningen.
+
+2. Beskrivning av de arbetsuppgifter som innebär deltagande i den säkerhetskänsliga verksamheten.
+
+3. I vilken omfattning befattningen medför tillgång till säkerhetsskyddsklassificerade uppgifter samt i vilka säkerhetsskyddsklasser dessa är indelade.
+
+4. Vilken skada för Sveriges säkerhet (konsekvensnivå) en person i befattningen har möjlighet att orsaka.
+
+5. Förslag på säkerhetsklass eller säkerhetsprövning utan placering i säkerhetsklass.
+
+Befattningsanalysen ska uppdateras vid behov, dock senast i samband med att säkerhetsskyddsanalysen uppdateras.
+
+Befattningsanalysen ska fastställas av säkerhetsskyddschefen eller den som han eller hon bestämmer.
+
+# Beslut om säkerhetsprövning utan placering i säkerhetsklass   <<I9.5>>
+
+§ 3 {PMFS 2026:8}
+Verksamhetsutövaren ska, med utgångspunkt i befattningsanalysen, besluta om vilka anställningar eller annat deltagande i den säkerhetskänsliga verksamheten som ska föranleda säkerhetsprövning utan placering i säkerhetsklass.
+
+# Säkerhetsprövningsintervju och uppföljande säkerhetsprövning   <<I9.5>>
+
+§ 4 {PMFS 2026:8}
+Grundutredningen enligt 5 kap. 2 § säkerhetsskyddsförordningen (2021:955) ska innehålla en säkerhetsprövningsintervju där lojalitet, pålitlighet och sårbarhet hos den som prövas bedöms.
 
 Verksamhetsutövaren ska inom ramen för säkerhetsprövningen löpande under anställningen eller deltagandet göra dessa bedömningar.
 
+# Dokumentation   <<I9.5>>
+
 § 5
 Uppgifter som framkommit vid säkerhetsprövningen och som behövs för att verksamhetsutövaren ska kunna följa upp säkerhetsprövningen under den tid som deltagandet i den säkerhetskänsliga verksamheten pågår ska dokumenteras.
+
+# Avslutande säkerhetssamtal   <<I9.5>>
 
 § 6
 Verksamhetsutövaren ska genomföra avslutande säkerhetssamtal när personens deltagande i den säkerhetskänsliga verksamheten upphör, om det inte är uppenbart obehövligt.
 
 # Registerkontroll och särskild personutredning   <<B9.5>>
 
-# Ansökan   <<I9.5>>
+# Ansökan om registerkontroll   <<I9.5>>
 
-§ 7
-Den som beslutar om placering i säkerhetsklass ska ansöka om registerkontroll och särskild personutredning på av Säkerhetspolisen anvisad blankett. Om anställningen eller deltagandet är tidsbegränsat ska tiden anges.
+§ 7 {PMFS 2026:8}
+Ansökan om registerkontroll och särskild personutredning ska göras på det sätt Säkerhetspolisen anvisar. Om anställningen eller deltagandet är tidsbegränsat ska tiden anges.
 
-§ 8
-Vid ansökan om registerkontroll i säkerhetsklass 1 eller vid ansökan efter beslut av regeringen enligt 5 kap. 12 § andra stycket säkerhetsskyddsförordningen (2021:955) ska regeringsbeslutet ligga till grund för ansökan och finnas tillgängligt hos verksamhetsutövaren.
+# Förteckning över registerkontroller   <<I9.5>>
+
+§ 7 a {PMFS 2026:8}
+Verksamhetsutövaren ska föra förteckning över följande uppgifter om pågående registerkontroller.
+
+1. Säkerhetspolisens id-nummer för registerkontroll.
+
+2. Den registerkontrollerades namn och personnummer eller samordningsnummer, eller om sådant saknas födelsedatum.
+
+3. Säkerhetsklass.
+
+4. Kontrollorsak.
+
+5. Såvitt avser registerkontrollerade personer i säkerhetsklass 1 eller 2, eventuell make, maka eller sambos namn och personnummer eller samordningsnummer, eller om sådant saknas födelsedatum.
+
+6. Såvitt avser registerkontroller som har sin grund i säkerhetsskyddsavtal, namn på motparten och den hänvisning till säkerhetsskyddsavtalet som har angetts vid ansökan om registerkontroll enligt 9 §.
+
+7. Vem som har ansökt om registerkontrollen, om verksamhetsutövaren inte själv har gjort det.
+
+Uppgifterna i punkterna 2–7 ska föras in i förteckningen senast i samband med ansökan om registerkontroll. När svar på ansökan har mottagits ska förteckningen uppdateras med uppgiften i punkten 1.
+
+Uppgifterna i förteckningen ska kvarstå i vart fall till dess Säkerhetspolisens svar på avanmälan har mottagits.
+
+§ 7 b {PMFS 2026:8}
+Den som ansöker om registerkontroll åt annan ska föra motsvarande förteckning som anges i 7 a § över sådana registerkontroller.
+
+# Förutsättningar för ansökan   <<I9.5>>
+
+§ 8 {PMFS 2026:8}
+Vid ansökan om registerkontroll ska beslut om placering i säkerhetsklass eller beslut av regeringen enligt 5 kap. 12 § andra stycket säkerhetsskyddsförordningen (2021:955) finnas tillgängligt hos verksamhetsutövaren.
 
 § 9
 Ansökan om registerkontroll av personal hos en aktör som verksamhetsutövaren har ingått säkerhetsskyddsavtal med, får göras först när avtalet har anmälts till Säkerhetspolisen.
@@ -574,22 +631,46 @@ I ansökan om registerkontroll ska kontrollorsaken framgå tydligt. Kontrollorsa
 
 # Svar på ansökan om registerkontroll   <<I9.5>>
 
-§ 12
-Svar på ansökan om registerkontroll ska lämnas till den som ansökt om registerkontrollen.
+§ 12 {PMFS 2026:8}
+Säkerhetspolisen lämnar svar på ansökan om registerkontroll till den som har ansökt om registerkontrollen hos Säkerhetspolisen. Den som har ansökt om registerkontroll åt annan ska vidarebefordra svaret och registerkontrollens id-nummer till den som ska göra bedömningen enligt 3 kap. 4–4 d §§ säkerhetsskyddslagen (2018:585).
 
-Om det vid registerkontrollen eller den särskilda personutredningen framkommit uppgifter som ska lämnas ut för säkerhetsprövning ska svaret istället lämnas till den som ska göra bedömningen enligt 3 kap. 4–4b §§ säkerhetsskyddslagen (2018:585).
+Om det vid registerkontrollen eller den särskilda personutredningen framkommit uppgifter som ska lämnas ut för säkerhetsprövning lämnar Säkerhetspolisen i stället svaret till den som ska göra bedömningen enligt 3 kap. 4–4 d §§ säkerhetsskyddslagen.
 
-Om en uppgift har lämnats ut för säkerhetsprövning ska den som beslutar om placering i säkerhetsklass och Säkerhetspolisen underrättas om den kontrollerade godkänts vid säkerhetsprövningen eller inte.
+Om en uppgift har lämnats ut för säkerhetsprövning ska den som ansökt om registerkontrollen hos Säkerhetspolisen och Säkerhetspolisen underrättas om den registerkontrollerade godkänts vid säkerhetsprövning eller inte.
 
-# Förnyad kontroll   <<I9.5>>
+# Ny ansökan   <<I9.5>>
 
-§ 13
-Verksamhetsutövaren ska se till att en förnyad registerkontroll görs när någon som innehar en säkerhetsklassad befattning får en annan befattning som inte omfattas av tidigare kontrollorsak eller den befintliga befattningen blir placerad i en annan säkerhetsklass. Detsamma gäller, såvitt avser registerkontrollerade personer i säkerhetsklass 1 eller 2, om den kontrollerade ingått äktenskap eller inlett ett samboförhållande efter den senaste registerkontrollen.
+§ 13 {PMFS 2026:8}
+Verksamhetsutövaren ska se till att en ny ansökan om registerkontroll görs när uppgifter som angetts i ansökan har ändrats eller nya uppgifter har tillkommit, och uppgifterna avser
 
-# Ändring av den kontrollerades förhållanden   <<I9.5>>
+1. kontrollorsak,
 
-§ 14
-Verksamhetsutövaren ska se till att registerkontroll avseende make, maka eller sambo avslutas, såvitt avser registerkontrollerade personer i säkerhetsklass 1 eller 2, om den kontrollerades äktenskap har upplösts eller om samboförhållandet har upphört. Underrättelsen ska ske på av Säkerhetspolisen anvisad blankett.
+2. säkerhetsklass,
+
+3. den registerkontrollerades person- eller samordningsnummer,
+
+4. vem som beslutar om placering i säkerhetsklass, eller
+
+5. såvitt avser registerkontrollerade personer i säkerhetsklass 1 eller 2, att den registerkontrollerade ingått äktenskap eller inlett ett samboförhållande.
+
+När svar på den nya ansökan har mottagits ska den tidigare registerkontrollen avanmälas.
+
+# Ändring av den registerkontrollerades förhållanden   <<I9.5>>
+
+§ 14 {PMFS 2026:8}
+Verksamhetsutövaren ska se till att registerkontroll avseende make, maka eller sambo avslutas, såvitt avser registerkontrollerade personer i säkerhetsklass 1 eller 2, om den registerkontrollerades äktenskap har upplösts eller om samboförhållandet har upphört. Underrättelsen ska ske på det sätt Säkerhetspolisen anvisar.
+
+# Avanmälan   <<I9.5>>
+
+§ 14 a {PMFS 2026:8}
+Den som har ansökt om registerkontroll ska avanmäla sådan kontroll på det sätt Säkerhetspolisen anvisar.
+
+# Svar på avanmälan av registerkontroll   <<I9.5>>
+
+§ 14 b {PMFS 2026:8}
+Svar på avanmälan av registerkontroll lämnas till den som ansökt om kontrollen hos Säkerhetspolisen.
+
+Om ansökan avser registerkontroll hos annan ska den som ansökt om registerkontrollen hos Säkerhetspolisen informera den som ska göra bedömningen enligt 3 kap. 4–4 d §§ säkerhetsskyddslagen (2018:585) om svaret.
 
 # Funktion som svarar för hantering av registerkontroller   <<I9.5>>
 
@@ -628,10 +709,8 @@ En verksamhetsutövare som avser att ingå ett säkerhetsskyddsavtal i nivå 1 s
 
 # Säkerhetsprövning och utbildning   <<B9.5>>
 
-§ 5
-Verksamhetsutövaren ska med utgångspunkt i säkerhetsskyddsanalysen och den särskilda säkerhetsskyddsbedömningen bedöma vilka befattningar hos motparten som ska placeras i säkerhetsklass och vilka befattningar hos motparten som ska säkerhetsprövas utan placering i säkerhetsklass.
-
-Bedömningen ska resultera i en förteckning och omfatta motpartens ledning, personal och övriga hos motparten som ska delta i den säkerhetskänsliga verksamheten.
+§ 5 {PMFS 2026:8}
+Verksamhetsutövaren ska, inför ett förfarande som innebär ett krav på säkerhetsskyddsavtal, i den särskilda säkerhetsskyddsbedömningen göra en befattningsanalys enligt 6 kap. 2 §. Analysen ska omfatta motpartens ledning, personal och övriga hos motparten som ska säkerhetsprövas.
 
 § 6
 Verksamhetsutövaren ska säkerställa att personal hos en motpart som verksamhetsutövaren ingått säkerhetsskyddsavtal med har relevant kunskap inom säkerhetsskydd och tillräcklig kännedom om verksamhetsutövarens skyddsvärden för arbetet de ska utföra.
@@ -692,7 +771,7 @@ Säkerhetspolisen och tillsynsmyndigheterna får medge undantag från bestämmel
 
 Innan en tillsynsmyndighet fattar beslut om undantag enligt första stycket ska myndigheten samråda med Säkerhetspolisen.
 
-@transitions 
+@transitions PMFS 2022:1
 1. Dessa föreskrifter träder i kraft den 1 mars 2022.
 
 2. Genom föreskrifterna upphävs Säkerhetspolisens föreskrifter om säkerhetsskydd (PMFS 2019:2).
@@ -702,5 +781,12 @@ Innan en tillsynsmyndighet fattar beslut om undantag enligt första stycket ska 
 4. Bestämmelserna i 3 kap. 5, 10, 14, 21 och 23 §§ behöver inte tillämpas på säkerhetsskyddsklassificerade handlingar i säkerhetsskyddsklassen konfidentiell förrän den 1 januari 2023.
 
 5. Bestämmelsen i 6 kap. 12 § andra stycket ska inte tillämpas förrän den 1 januari 2023.
+
+@transitions PMFS 2026:8
+1. Dessa föreskrifter träder i kraft den 15 maj 2026.
+
+2. Befattningsanalys enligt 6 kap. 2 § behöver inte vara upprättad förrän den 1 oktober 2026.
+
+3. Förteckning enligt 6 kap. 7 a och 7 b §§ behöver inte vara upprättad över samtliga registerkontroller förrän den 1 oktober 2026.
 
 @signature CHARLOTTE VON ESSEN / Carl Rundström / (Rättsenheten) / Elanders Sverige AB, 2022

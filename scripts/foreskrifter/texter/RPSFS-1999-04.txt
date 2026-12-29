@@ -30,6 +30,8 @@ Om skälig misstanke inte har uppkommit och den undersökte begär att protokoll
 # Bevis om ögonundersökning   <<I9.8>>
 
 § -
+Allmänna råd
+
 Bevis om utförd ögonundersökning enligt bestämmelserna i 4 § lagen (1999:216) om ögonundersökning vid misstanke om vissa brott i trafiken bör utfärdas på blankett som fotokopieras från förlaga enligt bilaga 3.
 
 # Vilken utbildning skall polismyndigheten bedriva?   <<B10.5>>
@@ -37,13 +39,11 @@ Bevis om utförd ögonundersökning enligt bestämmelserna i 4 § lagen (1999:21
 § 5
 Polismyndigheten skall bedriva utbildning för poliser i drogtecken och symptom. Utbildningen skall ledas av en person som med godkänt resultat har genomgått Rikspolisstyrelsens utbildning till instruktör i ämnet.
 
-Allmänna råd
-
-
-
 # Kvalitetskontroll   <<I9.8>>
 
 § -
+Allmänna råd
+
 För att bibehålla en hög kunskapsnivå hos de personer som utbildats bör de genom polismyndighetens försorg ges möjlighet att fortlöpande underhålla och utveckla sina kunskaper på området.
 
 @transitions 

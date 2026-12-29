@@ -28,7 +28,7 @@ Dessa föreskrifter gäller även Ekobrottsmyndigheten, Statens kriminaltekniska
 
 Finns skjutvapen och ammunition hos andra statliga myndigheter som avses i 18 § andra stycket förordningen (1996:31) om statliga myndigheters skjutvapen m.m. gäller dessa föreskrifter även för dem.
 
-Vid myndigheter som avses i första och andra styckena skall vad som i dessa föreskrifter sägs om polismyndighet, polis och polispersonal äga motsvarande tilllämpning.
+Vid myndigheter som avses i första och andra styckena skall vad som i dessa föreskrifter sägs om polismyndighet, polis och polispersonal äga motsvarande tillämpning.
 
 # Samråd   <<B12.5>>
 
@@ -87,9 +87,7 @@ Certifiering kan utföras även av ett certifieringsorgan i något annat land in
 
 1. är ackrediterat för uppgiften mot standarden SS EN 45 011 av ett ackrediteringsorgan som uppfyller och tillämpar kraven i standarden SS EN 45 010, eller
 
-2. på annat sätt erbjuder likvärdiga garantier i fråga om teknisk och yrkes-
-
-mässig kompetens samt garantier för oberoende.
+2. på annat sätt erbjuder likvärdiga garantier i fråga om teknisk och yrkesmässig kompetens samt garantier för oberoende.
 
 § 5
 För att verifiera kraven enligt 1 § första stycket och 2 § första stycket skall provning utföras av ett provningsorgan som är ackrediterat för uppgiften av SWEDAC enligt lagen (1992:1119) om teknisk kontroll. Provningen skall omfatta de metoder som anges i SS EN 1143-1 respektive SS 3492.
@@ -98,9 +96,7 @@ Provning kan även utföras av ett organ som
 
 1. är ackrediterat för uppgiften mot standarden ISO/IEC 17 025 och omfattar de metoder som anges i SS EN 1143-1 respektive SS 3492 av ett ackrediteringsorgan som uppfyller och tillämpar kraven i SS EN 45 003, eller
 
-2. på annat sätt erbjuder likvärdiga garantier i fråga om teknisk och yrkes-
-
-mässig kompetens samt garantier för oberoende.
+2. på annat sätt erbjuder likvärdiga garantier i fråga om teknisk och yrkesmässig kompetens samt garantier för oberoende.
 
 = 3 kap. Vapenkategorier
 
@@ -201,8 +197,8 @@ En polismyndighet bör i en lokal föreskrift närmare ange hur förvaringen av 
 
 = 5 kap. Förvaring av skjutvapen och ammunition i vissa fall
 
-§ - {PMFS 2023:4}
-Observera att 5 kap. inte gäller Polismyndigheten, Säkerhetspolisen, Kustbevakningen och Tullverket, se
+§ -
+Observera att 5 kap. inte gäller Polismyndigheten, Säkerhetspolisen, Kustbevakningen och Tullverket, se PMFS 2023:4.
 
 § 1
 En polis som har tilldelats ett skjutvapen får förvara vapnet med tillhörande ammunition på annat sätt än vad som har föreskrivits i 4 kap. om förvaringen är tillfällig (högst 12 timmar) och vapnet inte utan oskäligt besvär kan lämnas in till en polisstation. I sådant fall skall vapnet delas genom att en för vapnet vital del tas bort. Vad som avses med en för ett skjutvapen vital del framgår av 16 kap. Rikspolisstyrelsens föreskrifter och allmänna råd om vapenlagstiftningen (FAP 551-3). Den vitala delen skall vara under ständig uppsikt. Vapnets huvuddel och ammunition skall förvaras väl gömda på skilda platser i låsta utrymmen. Platserna skall väljas så att obehöriga får svårt att finna vapendelen och ammunitionen.
@@ -245,15 +241,11 @@ Om ett utrymme enligt denna författning skall vara larmat gäller följande:
 
 1. Förvaringsutrymmet skall vara försett med punktskydd som detekterar (reagerar) vid angrepp (exempelvis seismiska detektorer).
 
-2. Larm som inte överförs i Polisens ledningsnät skall överföras genom en
-
-övervakad förbindelse som vid angrepp avger larm inom 10 minuter. Sker förvaringen i säkerhetsskåp eller i ett lika säkert förvaringsutrymme, skall dock larmöverföringen ske genom en fast uppkopplad ledning som skall vara kontinuerligt övervakad.
+2. Larm som inte överförs i Polisens ledningsnät skall överföras genom en övervakad förbindelse som vid angrepp avger larm inom 10 minuter. Sker förvaringen i säkerhetsskåp eller i ett lika säkert förvaringsutrymme, skall dock larmöverföringen ske genom en fast uppkopplad ledning som skall vara kontinuerligt övervakad.
 
 3. Larmet skall överföras till en länskommunikationscentral (LKC).
 
-4. Centralutrustning inklusive överföringsutrustning skall vara placerad inom
-
-larmskyddat område.
+4. Centralutrustning inklusive överföringsutrustning skall vara placerad inom larmskyddat område.
 
 5. Tiden för en insats efter ett larm skall, så långt det är möjligt, stå i relation till det fysiska skyddet, så att larmad personal kan vara på plats innan det fysiska skyddet har penetrerats.
 
@@ -263,6 +255,11 @@ larmskyddat område.
 
 § 1
 Rikspolisstyrelsen kan meddela undantag från dessa föreskrifter.
+
+@transitions RPSFS 2005:9
+1. Denna författning träder i kraft den 1 januari 2006, då Rikspolisstyrelsens föreskrifter (FAP 943-1) Förvaring av tjänstevapen och ammunition gällande fr.o.m. 1974-01-01 skall upphöra att gälla.
+
+2. Bestämmelserna i 4 kap. 3 – 8 §§ och 7 kap. 1 § träder dock i kraft den 1 april 2008.
 
 @transitions PMFS 2023:4
 Polismyndigheten föreskriver med stöd av 20 § första stycket 7 polisförordningen (2014:1102) och 18 § andra stycket förordningen (1996:31) om statliga myndigheters skjutvapen m.m. att bestämmelserna i 5 kap. 1–3 §§ Rikspolisstyrelsens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition inte ska gälla för Polismyndigheten, Säkerhetspolisen, Kustbevakningen och Tullverket från och med den 1 juni 2023. På Polismyndighetens vägnar ANDERS THORNBERG Martin Lundin (Nationella operativa avdelningen) Elanders Sverige AB, 2023

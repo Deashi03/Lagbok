@@ -21,9 +21,7 @@ Systemet sållningsinstrument är ett av Rikspolisstyrelsen framtaget IT-system 
 Systemet använder en central databas för hantering av data.
 
 § 4
-Systemet bevisinstrument är ett av Rikspolisstyrelsen framtaget IT-system för automatiserad behandling av personuppgifter, tekniska data och 376242 RPSFS 19_2012.fm Page² Thursday, June 7, 2012 10:06 AM
-
-uppgifter för statistik avseende prov tagna med instrumentet enligt 1 § lagen (1976:1090) om alkoholutandningsprov.
+Systemet bevisinstrument är ett av Rikspolisstyrelsen framtaget IT-system för automatiserad behandling av personuppgifter, tekniska data och uppgifter för statistik avseende prov tagna med instrumentet enligt 1 § lagen (1976:1090) om alkoholutandningsprov.
 
 I systemet ingår en central databas vars huvudsakliga uppgifter är att
 
@@ -59,7 +57,7 @@ Rikspolisstyrelsen är central systemägare. Respektive polismyndighet är lokal
 # Godkänd utrustning   <<B9.6>>
 
 § 8
-Endast sållningsinstrument och bevisinstrument som har anskaffats med stöd av ett ramavtal¹ som har ingåtts av Rikspolisstyrelsen får användas. Detsamma gäller i fråga om utrustning för kalibrering enligt 13 § och periodisk kontroll enligt 19 §. Vid mobil användning ska bevisinstrumentet vara fastsatt och anslutet till fordonets (motsvarande) elsystem med anordningar som har godkänts av Rikspolisstyrelsen. 376242 RPSFS 19_2012.fm Page³ Thursday, June 7, 2012 10:06 AM
+Endast sållningsinstrument och bevisinstrument som har anskaffats med stöd av ett ramavtal¹ som har ingåtts av Rikspolisstyrelsen får användas. Detsamma gäller i fråga om utrustning för kalibrering enligt 13 § och periodisk kontroll enligt 19 §. Vid mobil användning ska bevisinstrumentet vara fastsatt och anslutet till fordonets (motsvarande) elsystem med anordningar som har godkänts av Rikspolisstyrelsen.
 
 ¹ Ramavtal som avses i 8 och 18 §§ har föregåtts av upphandling enligt lagen (1992:1528) om offentlig upphandling.
 
@@ -108,7 +106,7 @@ En polis eller en bilinspektör som avses i fordonslagen (2002:574), som har gen
 
 1. säkra bevisning vid misstanke om brott som anges i 1 § första stycket lagen (1976:1090) om alkoholutandningsprov,
 
-2. underlätta handläggningen av ärenden angående sådana brott, och 376242 RPSFS 19_2012.fm Page⁴ Thursday, June 7, 2012 10:06 AM
+2. underlätta handläggningen av ärenden angående sådana brott, och
 
 3. ge underlag för statistik, planering av polisarbetet mot i 1 § första stycket lagen om alkoholutandningsprov angivna brott samt verksamhetsuppföljning.
 
@@ -144,7 +142,7 @@ Verifiering och omverifiering av bevisinstrument ska utföras av Statens krimina
 § 19
 Med periodisk kontroll av ett bevisinstrument avses en kontroll av instrumentets funktioner och mätnoggrannhet. Kontrollen utförs med en ansluten våtgassimulator för generering av våtgas med en känd alkoholhalt.
 
-Periodisk kontroll ska genomföras med de tidsintervall som beslutas av Rikspolisstyrelsen. 376242 RPSFS 19_2012.fm Page⁵ Thursday, June 7, 2012 10:06 AM
+Periodisk kontroll ska genomföras med de tidsintervall som beslutas av Rikspolisstyrelsen.
 
 Kontrollen får utföras endast av den som har genomgått av Rikspolisstyrelsen beslutad och av polismyndigheten anordnad lokal funktionsinriktad utbildning i periodisk kontroll.
 
@@ -187,9 +185,7 @@ Till ansökan bör bifogas ett av polismyndigheten utfärdat intyg om att den s�
 # Information om behandling av personuppgifter   <<B9.6>>
 
 § 24
-Inför provtagningen med bevisinstrumentet ska provtagaren, i enlighet med 23 § personuppgiftslagen (1998:204), lämna muntlig information till 376242 RPSFS 19_2012.fm Page⁶ Thursday, June 7, 2012 10:06 AM
-
-den misstänkte om att personuppgifter kommer att behandlas. En uppgift om att information har lämnats ska dokumenteras.
+Inför provtagningen med bevisinstrumentet ska provtagaren, i enlighet med 23 § personuppgiftslagen (1998:204), lämna muntlig information till den misstänkte om att personuppgifter kommer att behandlas. En uppgift om att information har lämnats ska dokumenteras.
 
 # Provtagning med bevisinstrument   <<B9.6>>
 
@@ -226,6 +222,6 @@ Rikspolisstyrelsen får, om särskilda skäl föreligger, medge undantag från d
 @transitions 
 1. Denna författning träder i kraft den 1 juli 2012, då Rikspolisstyrelsens föreskrifter och allmänna råd om alkoholutandningsprov (RPSFS 2004:8, FAP 333-2) ska upphöra att gälla.
 
-2. Med undantag från vad som sägs i 22 § denna författning får den som är behörig instruktör enligt 13 § andra stycket 2 Rikspolisstyrelsens föreskrifter och allmänna råd om alkoholutandningsprov (RPSFS 2004:8, FAP 333-2), genomföra utbildning av provtagare, dock längst till den 1 juli 2013. 376242 RPSFS 19_2012.fm Page⁷ Thursday, June 7, 2012 10:06 AM
+2. Med undantag från vad som sägs i 22 § denna författning får den som är behörig instruktör enligt 13 § andra stycket 2 Rikspolisstyrelsens föreskrifter och allmänna råd om alkoholutandningsprov (RPSFS 2004:8, FAP 333-2), genomföra utbildning av provtagare, dock längst till den 1 juli 2013.
 
-@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Bengt Svensson / (Polisavdelningen) / 376242 RPSFS 19_2012.fm Page⁸ Thursday, June 7, 2012 10:06 AM
+@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Bengt Svensson / (Polisavdelningen) / Elanders Sverige AB, 2012

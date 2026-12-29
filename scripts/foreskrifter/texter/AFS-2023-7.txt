@@ -190,7 +190,7 @@ Om inte annat följer av andra stycket handläggs ärenden enligt 3 § förordni
 § 7
 Om det i ett ärende uppkommer en sådan fråga om garantier som riksåklagaren ska pröva enligt 12 § förordningen (2003:1178) om överlämnande till Sverige enligt en europeisk arresteringsorder, 11 § förordningen (2012:566) om överlämnande till Sverige enligt en nordisk arresteringsorder eller 2 kap. 9 § förordningen (2021:713) om kompletterande bestämmelser om straffrättsligt samarbete mellan Europeiska unionen och Förenade kungariket, ska frågan överlämnas till riksåklagaren. Inför överlämnandet ska samråd ske med rättsavdelningen. Vid överlämnandet ska handläggande åklagare ge in det underlag som behövs för riksåklagarens beslut.
 
-Arresteringsorder för verkställighet av frihetsberövande påföljd i Sverige
+# Arresteringsorder för verkställighet av frihetsberövande påföljd i Sverige
 
 § 8 {ÅFS 2026:1}
 Ärenden om europeisk och nordisk arresteringsorder samt arresteringsorder enligt lagen med kompletterande bestämmelser om straffrättsligt samarbete mellan Europeiska unionen och Förenade kungariket för verkställighet av frihetsberövande påföljd i Sverige handläggs vid Åklagarmyndigheten, Riksenheten mot internationell och organiserad brottslighet, om de avser dom efter åtal av åklagare vid Åklagarmyndigheten och vid Ekobrottsmyndigheten om de avser dom efter åtal av åklagare vid Ekobrottsmyndigheten.

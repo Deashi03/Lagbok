@@ -9,13 +9,15 @@ För Ekobrottsmyndighetens verksamhet gäller dessa föreskrifter endast i fråg
 § 2
 I dessa föreskrifter avses med
 
-personal inom åklagarväsendet: anställd personal vid Åklagarmyndigheten och Ekobrottsmyndigheten, poliser som tjänstgör vid Ekobrottsmyndigheten samt uppdragstagare vid respektive myndighet, datamedia: media som kan lagra data såsom hårddisk, band, CD, DVD, USB och annat elektroniskt minne,
+personal inom åklagarväsendet: anställd personal vid Åklagarmyndigheten och Ekobrottsmyndigheten, poliser som tjänstgör vid Ekobrottsmyndigheten samt uppdragstagare vid respektive myndighet,
+
+datamedia: media som kan lagra data såsom hårddisk, band, CD, DVD, USB och annat elektroniskt minne,
 
 it-system: ett informationsbehandlingssystem som baseras på informationsteknik, såsom datorkommunikations- eller datorsystem,
 
 it-utrustning: materiel såsom datorer, mobila enheter, datamedia, kablage eller nätverksutrustning som anskaffats för tjänstebruk inom åklagarväsendet,
 
-åklagarväsendets gemensamma it-infrastruktur: Åklagarmyndighetens it-infrastruktur, vilken används som gemensam it-infrastruktur i åklagarväsendet, och de godkända system, programvaror och itutrustningar som är anslutna till denna it-infrastruktur,
+åklagarväsendets gemensamma it-infrastruktur: Åklagarmyndighetens it-infrastruktur, vilken används som gemensam it-infrastruktur i åklagarväsendet, och de godkända system, programvaror och it-utrustningar som är anslutna till denna it-infrastruktur,
 
 behörighet: tilldelad åtkomsträttighet till it-system, resurser eller filer.
 

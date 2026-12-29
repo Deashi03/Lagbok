@@ -1,7 +1,8 @@
 @title Rikspolisstyrelsens föreskrifter och allmänna råd om europeiskt skjutvapenpass m.m.
 @decided beslutade den 9 augusti 2000.
+@note Jfr rådets direktiv 91/477/EEG av den 18 juni 1991 om kontroll av förvärv och innehav av vapen (EGT L 256, 13.9.1991, s. 51, Celex 391L0477) samt rådets direktiv 93/15/EEG av den 5 april 1993 om harmonisering av bestämmelserna om utsläppande på marknaden och övervakning av explosiva varor för civilt bruk (EGT L 121, 15.5.1993, s. 20, Celex 393L0015).
 @preamble
-Rikspolisstyrelsen föreskriver¹ följande med stöd av 3 kap. 9 § tredje stycket och 17 kap. 4 § vapenförordningen (1996:70) och meddelar följande allmänna råd.
+Rikspolisstyrelsen föreskriver följande med stöd av 3 kap. 9 § tredje stycket och 17 kap. 4 § vapenförordningen (1996:70) och meddelar följande allmänna råd.
 
 = 1 kap. Europeiskt skjutvapenpass
 
@@ -21,19 +22,13 @@ Ett skjutvapenpass får ha en giltighetstid av längst fem år. Giltighetstiden 
 
 Om endast skjutvapen ur kategori D är införda i passet, får giltighetstiden vara längst tio år.
 
-¹ Jfr rådets direktiv 91/477/EEG av den 18 juni 1991 om kontroll av förvärv och innehav av vapen (EGT L 256, 13.9.1991, s. 51, Celex 391L0477) samt rådets direktiv 93/15/EEG av den 5 april 1993 om harmonisering av bestämmelserna om utsläppande på marknaden och övervakning av explosiva varor för civilt bruk (EGT L 121, 15.5.1993,
-
-s. 20, Celex 393L0015).
-
-ett bevis om att den person som anges i passet har rätt att bruka vapnet i sitt hemland.
-
-Polismyndigheten bör också upplysa sökanden om att tillstånd kan krävas av ett medlemsland för att få föra dit ett eller flera skjutvapen ur kategori B, C eller D.
-
 Allmänna råd
 
 Om innehavaren av ett skjutvapenpass som avser vapen ur endast kategori D vill föra in skjutvapen även ur andra kategorier, kan skjutvapenpasset återkallas och ersättas med ett skjutvapenpass med fem års giltighet.
 
-Polismyndigheten bör upplysa sökanden om att skjutvapenpasset inte medför någon generell rätt att föra ett skjutvapen mellan medlemsländer, utan att det är en identitetshandling för vapnet och
+Polismyndigheten bör upplysa sökanden om att skjutvapenpasset inte medför någon generell rätt att föra ett skjutvapen mellan medlemsländer, utan att det är en identitetshandling för vapnet och ett bevis om att den person som anges i passet har rätt att bruka vapnet i sitt hemland.
+
+Polismyndigheten bör också upplysa sökanden om att tillstånd kan krävas av ett medlemsland för att få föra dit ett eller flera skjutvapen ur kategori B, C eller D.
 
 § 5
 Sökanden skall inställa sig personligen för att ansöka om skjutvapenpass. Sökandens identitet skall kontrolleras.

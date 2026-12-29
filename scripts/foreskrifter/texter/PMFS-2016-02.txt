@@ -76,13 +76,11 @@ Ansökan om stöd ska innehålla:
 
 4. underlag som visar vem som har rätt att företräda sökanden,
 
-5. avsiktsförklaring om samverkan mellan sökanden och övriga i projek- PMFS 2016:2 tet deltagande organisationer,
+5. avsiktsförklaring om samverkan mellan sökanden och övriga i projektet deltagande organisationer,
 
 6. uppgifter om sökandens mervärdeskatteskyldighet, och
 
-7. upphandlingspolicy och planerad upphandlingsplan. I de fall upp-
-
-handling enligt lagen (2007:1091) om offentlig upphandling eller lagen (2011:1029) om upphandling på försvars- och säkerhetsområdet inte krävs ska istället en redogörelse för planerade inköp av varor och tjänster bifogas. Polismyndigheten får begära in ytterligare uppgifter som anses nödvändiga för prövningen av ansökan.
+7. upphandlingspolicy och planerad upphandlingsplan. I de fall upphandling enligt lagen (2007:1091) om offentlig upphandling eller lagen (2011:1029) om upphandling på försvars- och säkerhetsområdet inte krävs ska istället en redogörelse för planerade inköp av varor och tjänster bifogas. Polismyndigheten får begära in ytterligare uppgifter som anses nödvändiga för prövningen av ansökan.
 
 # Kontroll av ansökan   <<B9.6>>
 

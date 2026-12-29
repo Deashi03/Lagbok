@@ -1341,21 +1341,15 @@ Deltagaren ska efter att ha genomgått ämnet ha
 
 – teknisk färdighet,
 
-– förmåga att kommunicera taktiskt med kollega
+– förmåga att kommunicera taktiskt med kollega samt med motparten,
 
-samt med motparten,
-
-– förmåga till korrekt bedömning och fatta rätt be-
-
-slut,
+– förmåga till korrekt bedömning och fatta rätt beslut,
 
 – förståelse för de medicinska risker som finns,
 
 samt
 
-– kunskap om lagstödet i samband med handfäng-
-
-selanvändning.
+– kunskap om lagstödet i samband med handfängselanvändning.
 
 Ämnet ska ledas av en person som med godkänt resultat genomgått Polismyndighetens huvudinstruktörsutbildning eller som genomgått utbildning enligt 7 kap. 10 § under ledning av huvudinstruktör med godkänt resultat.
 
@@ -1402,9 +1396,7 @@ Innehåll 2 kap. regeringsformen, 24 kap. 7 § andra stycket
 rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation över frihetsberövande enligt 10 kap. 1–3 §§ FAP 573-1.
 
 @transitions 
-Mål Deltagaren ska efter utbildningsmomentet ha för-
-
-djupade juridiska kunskaper om de regler som styr en väktares arbete.
+Mål Deltagaren ska efter utbildningsmomentet ha fördjupade juridiska kunskaper om de regler som styr en väktares arbete.
 
 @transitions 
 Genomförande Målet ska nås genom att de nödvändiga juridiska
@@ -1420,9 +1412,7 @@ Beräknad tid 8 timmar.
 Ämne Bevakningstjänst
 
 @transitions 
-Innehåll Personligt uppträdande vid stationär och ronde-
-
-rande bevakning, såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
+Innehåll Personligt uppträdande vid stationär och ronderande bevakning, såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
 
 Deltagaren ska efter utbildningsmomentet ha fått PMFS 2017:10 en fördjupad kunskap om de olika former av bevakning som väktare normalt utför och vad en väktare har att särskilt beakta vid utförandet av dessa.
 
@@ -1600,17 +1590,11 @@ Konflikthantering och självskydd
 
 – greppteknik,
 
-– tekniker för anbringande av föreskrivna hand-
+– tekniker för anbringande av föreskrivna handfängsel, tekniker för användande av gummibatong,
 
-fängsel, tekniker för användande av gummibatong,
+– information om de medicinska risker som följer med användandet av batong och handfängsel och
 
-– information om de medicinska risker som följer
-
-med användandet av batong och handfängsel och
-
-– rollspel med utgångspunkt i en fingerad konflikt-
-
-situation.
+– rollspel med utgångspunkt i en fingerad konfliktsituation.
 
 Deltagarna ska efter utbildningsmomentet ha repeterat och förbättrat sina kunskaper i konflikthantering så att de i större utsträckning kan lösa konfliktsituationer utan våld eller att behöva anbringa handfängsel. I de fall batong, handfängsel eller annat våld måste användas ska de ha tränats så att bara det våld som behövs för att lösa uppgiften används. Deltagaren ska också ha fått kunskap om de medicinska risker som följer med användandet av batong, handfängsel och andra former av våld.
 
@@ -1821,14 +1805,10 @@ Endast den som är behörig att utföra arbete som väktare eller genomgår utbi
 Ämne Butikskontroll
 
 @transitions 
-Innehåll Begreppen svinn och butikskontroll. Butikskontrol-
-
-lantens uppgifter och roll i arbetet med att minska svinnet i varuhus och butiker.
+Innehåll Begreppen svinn och butikskontroll. Butikskontrollantens uppgifter och roll i arbetet med att minska svinnet i varuhus och butiker.
 
 @transitions 
-Mål Deltagaren ska efter utbildningsmomentet ha känne-
-
-dom om hur varuhus och butiker arbetar för att minska svinnet, butikskontrollantens roll i detta arbete och vilka bevakningsuppgifter som innefattas i begreppet butikskontroll.
+Mål Deltagaren ska efter utbildningsmomentet ha kännedom om hur varuhus och butiker arbetar för att minska svinnet, butikskontrollantens roll i detta arbete och vilka bevakningsuppgifter som innefattas i begreppet butikskontroll.
 
 Deltagaren ska vidare ha fått en allmän kunskap om hur omfattningen av svinnet utvecklats genom åren och hur stor del av detta som bedöms orsakas av stölder och liknande.
 
@@ -2115,13 +2095,9 @@ Deltagaren ska efter utbildningen ha god
 
 – färdighet i att använda expanderbar batong,
 
-– kunskap i konflikthantering och kommunikation
+– kunskap i konflikthantering och kommunikation och
 
-och
-
-– kunskap om de medicinska risker som följer med
-
-slag från en expanderbar batong.
+– kunskap om de medicinska risker som följer med slag från en expanderbar batong.
 
 Målet ska uppnås genom förflyttningsövningar och händelsestyrda övningar. Kursen ska avslutas med kunskapskontroll i form av en tillämpad praktisk övning.
 

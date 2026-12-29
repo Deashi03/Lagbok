@@ -67,6 +67,8 @@ Av 23 § första stycket häktesförordningen följer att åklagaren har en ovil
 # Restriktionsbeslut som inte fattas efter en häktningsförhandlin g   <<I9.5>>
 
 § -
+Allmänna råd
+
 När den misstänkte är anhållen eller frihetsberövad efter att ha varit häktad i sin utevaro bör underrättelseskyldigheten normalt fullgöras genom att åklagaren, i direkt anslutning till att restriktionsbeslutet har fattats, ger den utredande myndigheten i uppdrag att se till att den frihetsberövade och den myndighet som svarar för förvaringslokalen omedelbart får kopior av beslutet.
 
 I de fall det inte är möjligt att registrera restriktionsbeslutet i verksamhetsstödet Cåbra eller det av annan anledning inte är möjligt att översända beslutet till den utredande myndigheten får åklagaren ge den utredande myndigheten i uppdrag att skriftligen dokumentera beslutet om restriktioner och se till att den frihetsberövade och den myndighet som svarar för förvaringslokalen omedelbart får del av dokumentationen. En kopia av restriktionsbeslutet översänds så snart det kan ske.
@@ -80,6 +82,8 @@ Inför häktningsförhandlingen och senast innan förhandlingen påbörjas bör 
 # Restriktionsbeslut som fattas efter en häktningsförhandling   <<I9.5>>
 
 § - {ÅFS 2021:2}
+Allmänna råd
+
 Efter en häktningsförhandling där den misstänkte är närvarande underrättas häktet om restriktionsbeslutet genom att en ifylld underrättelseblankett lämnas till transportpersonalen. Den häktade och försvararen underrättas om restriktionsbeslutet genom att ifyllda underrättelseblanketter lämnas till dem. Blanketterna kan förberedas i Cåbra före förhandlingen.
 
 Om utskrivna underrättelseblanketter inte kan överlämnas direkt i anslutning till häktningsförhandlingen, t.ex. för att åklagaren eller den misstänkte är närvarande via länk, ska underrättelser istället omedelbart skickas per e-post eller på annat sätt omedelbart lämnas till häktet och den häktade. Försvararen ska få en skriftlig underrättelse så snart det kan ske.

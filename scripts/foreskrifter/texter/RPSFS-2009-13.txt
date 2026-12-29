@@ -8,47 +8,41 @@ Rikspolisstyrelsen föreskriver följande med stöd av 2 kap. 1 §, 2 kap. 3 § 
 
 = 1 kap. Författningsbestämmelser
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 2 kap. Inledande bestämmelser
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 3 kap. Tillstånd att inneha skjutvapen
 
 # Bosättning   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Allmänna lämplighetskrav   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 § 1
 Upphävd. (PMFS 2024:2)
 
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd. (PMFS 2024:2)
 
 # Sammanslutningars vapeninnehav   <<B12.5>>
 
 § 2
-De sammanslutningar som får beviljas tillstånd att inneha skjutvapen anges i
-
-bilaga 1.
+De sammanslutningar som får beviljas tillstånd att inneha skjutvapen anges i bilaga 1.
 
 § 3
 En sammanslutning som ansöker om tillstånd att inneha skjutvapen ska bifoga styrelseprotokoll över beslut om inköp av det vapen ansökan avser. I ansökan ska lämnas uppgift även om den plats där vapnet ska förvaras, förvaringsutrymmets beskaffenhet och vem som är ansvarig för förvaringen.
@@ -64,79 +58,61 @@ Det är lämpligt att tillståndsmyndigheten årligen efter årsmötet infordrar
 
 # Allmänt   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Jägarexamen   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Jaktmarker   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Vapengarderob för jaktvapen   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Vapenanpassning   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Enhandsvapen för jakt m.m.   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Salongsgevär   <<B12.5>>
 
-§ 1
-Med ett salongsgevär ska avses ett enskottsgevär i klass 4 med kaliber.22
-
-(5,6 mm) och med en vikt som i originalutförande understiger 2,5 kilo.
+§ 1 {PMFS 2024:2}
+Med ett salongsgevär ska avses ett enskottsgevär i klass 4 med kaliber.22 (5,6 mm) och med en vikt som i originalutförande understiger 2,5 kilo.
 
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Luftgevär   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 = 5 kap. Behov av skjutvapen för målskjutning
 
@@ -161,13 +137,14 @@ När tillstånd ges till innehav av flera vapen måste förvaringsfrågan uppmä
 
 # Krav på skjutskicklighet m.m.   <<B12.5>>
 
-§ -
+§ 1
 De krav på skjutskicklighet som gäller för tillstånd till innehav av målskjutningsvapen framgår av bilaga 2.
 
 Allmänna råd
 
 Allt fler skyttesammanslutningar har infört krav på innehav av s.k. Grönt kort för att få delta i sammanslutningens skytteverksamhet. Innehav av Grönt kort innebär att man genomgått viss utbildning och avlagt prov beträffande bland annat bestämmelser som gäller vid vapeninnehav och praktiskt handhavande av skjutvapen. Innehav av Grönt kort är dock inte obligatoriskt för att tillstånd till innehav av skjutvapen ska meddelas.
 
+§ 2
 Ett kompetensprov för märke avseende enhandsvapen, med undantag av jaktvapen och effektbegränsade kolsyre-, luft-, fjäder- eller harpunvapen, har två års giltighetstid. Är intyget om avlagt prov äldre än två år ska sökanden åläggas att avlägga ett nytt prov.
 
 # Vapengarderob för målskjutningsvapen   <<B12.5>>
@@ -196,9 +173,7 @@ När det gäller enhandsvapen finns det särskilda krav i 2 kap. 3 § första st
 
 - ha visat prov på särskild skjutskicklighet och
 
-- vara aktiv medlem i en sammanslutning som antingen auktoriserats enligt
-
-vapenlagen eller är ansluten till en auktoriserad sådan och som inom ra- men för sin verksamhet bedriver skytte med sådant vapen som ansökan avser.
+- vara aktiv medlem i en sammanslutning som antingen auktoriserats enligt vapenlagen eller är ansluten till en auktoriserad sådan och som inom ramen för sin verksamhet bedriver skytte med sådant vapen som ansökan avser.
 
 När det gäller helautomatiska vapen finns det särskilda krav i 2 kap. 3 § första stycket 3 vapenförordningen på att sökanden ska
 
@@ -226,9 +201,7 @@ För att uppfylla kravet på aktivt medlemskap ska sökanden som inte sedan tidi
 § 6 {PMFS 2016:4}
 För att uppfylla kravet på aktivt medlemskap ska sökanden som sedan tidigare innehar enhandsvapen för målskjutning
 
-- ha varit medlem i sådan sammanslutning som avses i 2 kap. 3 § första
-
-stycket 2 vapenförordningen (1996:70) i minst sex månader och
+- ha varit medlem i sådan sammanslutning som avses i 2 kap. 3 § första stycket 2 vapenförordningen (1996:70) i minst sex månader och
 
 - under de senaste sex månaderna ha deltagit i sammanslutningens skjutningar (träning eller tävling) och/eller representerat sammanslutningen i externa tävlingar, sammantaget i genomsnitt minst en gång per månad.
 
@@ -257,14 +230,11 @@ Styrelsens beslut att lämna intyg över aktivitet och skjutskicklighet bör dok
 
 # Bedömningen av behovet   <<B12.5>>
 
-§ -
-Allmänna råd
-
-
-
 # Allmänt   <<I12.0>>
 
 § - {PMFS 2016:4}
+Allmänna råd
+
 Tillstånd att inneha ett skjutvapen får enligt 2 kap. 4 § vapenlagen (1996:67) meddelas endast när den enskilde behöver vapnet för ett godtagbart ändamål. Bestämmelsen syftar till att säkerställa att vapnet kommer att användas för avsett skjutningsändamål samtidigt som utövande av seriöst skytte inte begränsas. Den restriktiva bedömning, som kravet på synnerliga skäl i 2 kap. 6 § vapenlagen innebär, omfattar även sökandens behov av vapnet.
 
 Vid prövningen bör det göras en sammanvägd bedömning av samtliga omständigheter som sökanden har angett för att visa sitt behov.
@@ -278,18 +248,20 @@ Nedan följer exempel när sökanden bör anses ha ett behov av sökt enhandsvap
 # Behov av ett första enhandsvapen   <<I12.0>>
 
 § - {PMFS 2016:4}
+Allmänna råd
+
 Behov av ett första enhandsvapen bör anses föreligga om sökanden är aktiv medlem enligt 5 kap. 5 § denna författning.
 
 # Behov av ytterligare enhandsvapen   <<I12.0>>
 
 § - {PMFS 2016:4}
+Allmänna råd
+
 Behov av ytterligare enhandsvapen bör anses föreligga om sökanden
 
 - är aktiv medlem enligt 5 kap. 6 § denna författning och
 
-- kan visa att han eller hon inom ramen för kravet på aktivt medlemskap har
-
-tränat eller tävlat minst två gånger under de senaste sex månaderna med respektive enhandsvapen som sökanden innehar tillstånd för.
+- kan visa att han eller hon inom ramen för kravet på aktivt medlemskap har tränat eller tävlat minst två gånger under de senaste sex månaderna med respektive enhandsvapen som sökanden innehar tillstånd för.
 
 Vid behovsbedömningen bör dock inte bara användningen av de enhandsvapen sökanden innehar tillstånd för vara avgörande, utan hänsyn bör även tas till sökandens motivering av sitt framtida behov av sökt vapen.
 
@@ -298,6 +270,8 @@ Om sökanden innehar ett enhandsvapen med i allt väsentligt samma konstruktion 
 # Behov av enhandsvapen vid förnyelse av tillstånd   <<I12.0>>
 
 § - {PMFS 2016:4}
+Allmänna råd
+
 Syftet med tidsbegränsade tillstånd för enhandsvapen enligt 2 kap. 6 a § vapenlagen (1996:97) är att säkerställa en regelbunden uppföljning och kontroll av att förutsättningarna för tillstånd är uppfyllda. Personer som inte tränar eller tävlar i målskytte har inte längre något behov av enhandsvapen för det ändamålet och uppfyller därmed inte de förutsättningar som gäller för tillstånd att inneha sådana vapen.
 
 Vid en prövning om förnyelse av ett tillstånd att inneha enhandsvapen bör bedömningen av behovet av vapnet utgå från den historiska användningen av det aktuella vapnet men även till sökandens motivering av sitt framtida behov.
@@ -310,12 +284,10 @@ Ett behov av sökt vapen bör anses föreligga om sökanden
 
 # Helautomatiska skjutvapen   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Svartkrutsvapen   <<B12.5>>
 
@@ -359,21 +331,17 @@ Således är en anställning som officer eller polis i sig inte tillräcklig gru
 
 # Start- och signalvapen   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Vapen hos museer   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Vapen för skyddsändamål¹   <<B12.5>>
 
@@ -387,6 +355,8 @@ Allmänna råd
 # Auktoriserade bevakningsföretag   <<I12.0>>
 
 § -
+Allmänna råd
+
 Behov av skjutvapen kan finnas för en väktare med särskilt kvalificerade bevakningsuppgifter. Enligt 2 kap. 3 § d vapenlagen får auktoriserade bevakningsföretag meddelas tillstånd till innehav av skjutvapen och ammunition, för utlåning till väktare som har meddelats tillstånd att som lån inneha ett sådant vapen.
 
 Auktoriserade bevakningsföretag får meddelas tillstånd till innehav av skjutvapen endast om företagets bevakningspersonal har rätt att bära skjutvapen i sådant bevakningsarbete som avses i punkten a eller, efter särskilt beslut, enligt punkterna b och c i avsnitt 2 i bilaga 12 i Rikspolisstyrelsens föreskrifter och allmänna råd till lagen (1974:191) och förordningen (1989:149) om bevakningsföretag (FAP 579-2).
@@ -402,6 +372,8 @@ Tillståndsgivning beträffande gaspistol eller likartat vapen, som t.ex. spray,
 # Auktoriserade utbildningsföretag   <<I12.0>>
 
 § -
+Allmänna råd
+
 Av 2 kap. 3 § vapenlagen framgår att ett företag som är auktoriserat av länsstyrelsen, enligt lagen om bevakningsföretag, som utbildningsföretag inte får meddelas tillstånd att inneha skjutvapen. För att ett sådant företag ska kunna genomföra utbildning för väktare i handhavandet av skjutvapen bör föreståndaren i företaget, med stöd av 2 kap. 5 a § vapenförordningen, kunna meddelas tillstånd att inneha vapen för utbildningsändamål (s.k. udda ändamål). Tillståndet bör endast omfatta skjutvapen som avses i avsnitt 4 i bilaga 12 i FAP 579-2.
 
 Av tillståndet bör framgå att vapnet endast får lånas ut till väktare som genomgår en av utbildningsföretaget bedriven föreskriven utbildning eller fortbildning av väktare enligt bilaga 11 och 12 i FAP 579-2.
@@ -428,6 +400,8 @@ Kulsprutepistoler eller andra helautomatiska skjutvapen bör i regel inte tillå
 # Avgränsat samlingsområde   <<I12.0>>
 
 § -
+Allmänna råd
+
 För att belysa den tekniska utvecklingen, t.ex. av en viss vapentyp eller konstruktionsdetalj eller inom ett visst användningsområde, kan en samling av vapen inom ett avgränsat område ofta ha ett betydande vapenhistoriskt värde.
 
 För att hänföras till begreppet samling bör området vara någorlunda avgränsat, så att det finns rimliga möjligheter att åstadkomma en något så när komplett samling. Begränsningen bör också vara så klart angiven att det är möjligt att senare avgöra vilka vapen som har sin givna plats inom en viss samlingsinriktning.
@@ -443,6 +417,8 @@ En seriös samlare som under lång tid har visat ett starkt intresse och goda ku
 # Villkor för förvaring m.m.   <<I12.0>>
 
 § -
+Allmänna råd
+
 När tillstånd lämnas bör polismyndigheten som regel besluta om villkor för förvaringen enligt 5 kap. 5 § vapenlagen. De villkor som polismyndigheten i särskilda fall beslutar för vapenförvaringen bör bl.a. avse det yttre skyddet för de lokaler där det förvaras särskilt intressanta vapen. Villkor kan lämnas om att dörrar eller fönster ska vara av viss beskaffenhet (säkerhetsklass) eller att lås eller larmanordning av speciellt slag ska installeras. Det kan vara motiverat att polismyndigheten även anger villkor om hur vapen ska förvaras i en bostadslägenhet eller en annan lokal. Polismyndigheten har dock att bestämma de särskilda villkoren med hänsyn till effekten av det totala skyddet, dvs. med hänsyn till den sammanlagda effekten av såväl yttre som inre säkerhetsanordningar.
 
 Vid beslut om villkor för förvaringen bör uppmärksammas att vapensamlingar kan innehålla vapen som inte är intressanta i kriminella sammanhang dvs. stöldbegärliga och där ammunition inte finns i handeln.
@@ -451,59 +427,56 @@ Frågan om att som villkor för innehavet ställa krav på att ett vapen ska gö
 
 # Vapen med huvudsakligt prydnads- eller särskilt affektionsvärde   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 # Tillståndspliktiga vapendelar   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 § 1
 Upphävd. (PMFS 2024:2)
 
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd. (PMFS 2024:2)
 
 § 2
 Upphävd. (PMFS 2024:2)
 
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd. (PMFS 2024:2)
 
 = 7 kap. Tidsbegränsade tillstånd
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 8 kap. Tillståndsbevisets innehåll m.m.
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 9 kap. Vapenärendesystem m.m.
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 10 kap. Förvärv av ammunition
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 11 kap. Duplettbevis
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 12 kap. Tillstånd till in- och utförsel av skjutvapen eller ammunition
 
@@ -518,7 +491,7 @@ Den som enligt 2 kap. 11-12 §§ vapenlagen vill föra in ett vapen till Sverige
 
 Krävs inte tillstånd i sökandens hemland för innehav av skjutvapen av den typ som önskas införas i Sverige dvs. sökanden är inte prövad ur bl.a. lämplighetssynpunkt, bör tillstånd till införsel inte meddelas.
 
-För tillstånd till införsel bör i princip tillämpas samma kvalifikationskrav som för innehavstillstånd. Avser en ansökan ett kortvarigt bruk av vapen i Sverige för styrkt ändamål, exempelvis jakt eller tävling, bör tillståndsgivningen emellertid vara generös. Tillståndsmyndigheten bör dock i allmänhet infordra uppgifter om sökandens kvalifikationer för vapeninnehav, exempelvis från den som anordnar jakten eller tävlingen. I övriga fall bör som regel en noggrannnare utredning göras om sökandens personliga förhållanden och behov av att få föra in vapen och ammunition.
+För tillstånd till införsel bör i princip tillämpas samma kvalifikationskrav som för innehavstillstånd. Avser en ansökan ett kortvarigt bruk av vapen i Sverige för styrkt ändamål, exempelvis jakt eller tävling, bör tillståndsgivningen emellertid vara generös. Tillståndsmyndigheten bör dock i allmänhet infordra uppgifter om sökandens kvalifikationer för vapeninnehav, exempelvis från den som anordnar jakten eller tävlingen. I övriga fall bör som regel en noggrannare utredning göras om sökandens personliga förhållanden och behov av att få föra in vapen och ammunition.
 
 För en person som är bosatt i Norge eller i ett annat land inom den europeiska unionen än Sverige, Danmark och Finland krävs för inresa i Sverige, förutom tillstånd till införsel, även innehav av ett i hemlandet utfärdat skjutvapenpass.
 
@@ -558,9 +531,7 @@ Utförseltillstånd bör inte meddelas till
 
 2. en stat som har inre väpnade oroligheter eller
 
-3. en stat där det förekommer omfattande och grova kränkningar av mänsk-
-
-liga rättigheter.
+3. en stat där det förekommer omfattande och grova kränkningar av mänskliga rättigheter.
 
 Om en ansökan avser utförsel av fler än 30 handeldvapen till ett land utanför Europeiska unionen bör normalt krävas att köparen bifogar ett s.k. slutanvändarintyg i original. Av intyget ska framgå vad vapnen ska användas till och att vapnen inte kommer att exporteras vidare till tredje land.
 
@@ -616,13 +587,13 @@ Sökanden ska visa att han eller hon besitter erforderliga kunskaper, exempelvis
 # Ordentlighet och pålitlighet   <<B12.5>>
 
 § -
-Kraven på en sökandes lämplighet gäller även beträffande en juridisk person. I prövningen ingår att bedöma lämpligheten hos styrelseledamöter och andra personer med avgörande inflytande i företaget. Det bör också tillses att föreståndare och ersättare har en sådan ställning inom företaget att de självständigt kan bedriva verksamheten på ett riktigt sätt. Enligt 5 kap. 3 § vapenförordningen (1996:70) ska föreståndare och ersättare vara godkända av polismyndigheten.
-
 Allmänna råd
 
 Sökandens allmänna laglydnad bör tillmätas stor betydelse. Därvid bör det kunna ställas större krav på en vapenhandlare än på en person som önskar förvärva vapen för eget bruk. Den som dömts för exempelvis våldsbrott, egendomsbrott, häleriförseelser och bokföringsbrott bör, om inte brotten är att betrakta som ringa, inte meddelas tillstånd förrän en avsevärd tid förflutit, i regel tre till fem år räknat från den dag då den brottsliga gärningen begicks. Tiden bör stå i relation till brottets svårighetsgrad. Detsamma gäller för den som är känd i missbrukssammanhang.
 
 Vid tillståndsprövningen bör beaktas även sökandens förhållande i skattehänseende. En sökandes redbarhet och lämplighet kan ifrågasättas om t.ex. mervärdesskattebestämmelserna har åsidosatts i tidigare verksamhet. Sådana överträdelser kan utgöra ett tecken på att bokföring och övriga anteckningar inte kommer att skötas på ett korrekt sätt.
+
+Kraven på en sökandes lämplighet gäller även beträffande en juridisk person. I prövningen ingår att bedöma lämpligheten hos styrelseledamöter och andra personer med avgörande inflytande i företaget. Det bör också tillses att föreståndare och ersättare har en sådan ställning inom företaget att de självständigt kan bedriva verksamheten på ett riktigt sätt. Enligt 5 kap. 3 § vapenförordningen (1996:70) ska föreståndare och ersättare vara godkända av polismyndigheten.
 
 # Yrkesmässighet   <<B12.5>>
 
@@ -642,14 +613,23 @@ Allmänna råd
 
 De uppgifter som ska ingå i en vapenhandlares inköps- och försäljningsförteckning framgår av Rikspolisstyrelsens föreskrifter och allmänna råd om inköps- och försäljningsförteckning m.m. (FAP 551-4).
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ 3
+Upphävd. (PMFS 2024:2)
 
 # Polismyndighetens årliga uppgiftsskyldighet   <<B12.5>>
 
 § 4
 Polismyndigheten ska senast den 31 mars varje år lämna uppgift till Rikspolisstyrelsen om
 
-hur många vapenhandlartillstånd som fanns vid utgången av föregående kalenderår, hur många och vilka vapenhandlare som inspekterats under föregående kalenderår, vapenhandlarnas inköps- och försäljningsförteckningar har förts i enlighet med Rikspolisstyrelsens föreskrifter och allmänna råd om inköps- och försäljningsförteckningar m.m. enligt 5 kap. vapenförordningen (1996:70) (FAP 551-4), vapenhandlarna har förvarat sina skjutvapen i överensstämmelse med vad som föreskrivs i Rikspolisstyrelsens föreskrifter och allmänna råd om vapenhandlares och vissa sammanslutningars förvaring av skjutvapen m.m. (FAP 556-2), samt i vilken omfattning och på vilket sätt kontrollerna genomförts.
+– hur många vapenhandlartillstånd som fanns vid utgången av föregående kalenderår,
+
+– hur många och vilka vapenhandlare som inspekterats under föregående kalenderår,
+
+– vapenhandlarnas inköps- och försäljningsförteckningar har förts i enlighet med Rikspolisstyrelsens föreskrifter och allmänna råd om inköps- och försäljningsförteckningar m.m. enligt 5 kap. vapenförordningen (1996:70) (FAP 551-4),
+
+– vapenhandlarna har förvarat sina skjutvapen i överensstämmelse med vad som föreskrivs i Rikspolisstyrelsens föreskrifter och allmänna råd om vapenhandlares och vissa sammanslutningars förvaring av skjutvapen m.m. (FAP 556-2), samt
+
+– i vilken omfattning och på vilket sätt kontrollerna genomförts.
 
 # Auktionshandel   <<B12.5>>
 
@@ -678,31 +658,37 @@ För att föra in helautomatiska vapen till Sverige krävs, enligt 2 kap. 16 § 
 
 = 14 kap. Skjutvapen i dödsbo och konkursbo
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 15 kap. Utlåning av skjutvapen
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 16 kap. Reparation och översyn av skjutvapen
 
 # Ändring   <<B12.5>>
 
-§ -
+§ - {PMFS 2024:2}
 Allmänna råd
 
-
-
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+Upphävd.
 
 § 1
-Enligt 8 kap. 2 § vapenförordningen (1996:70) ska den som tar emot ett
-
-skjutvapen för reparation eller översyn föra anteckningar i en särskild reparationsförteckning över mottagna vapen.
+Enligt 8 kap. 2 § vapenförordningen (1996:70) ska den som tar emot ett skjutvapen för reparation eller översyn föra anteckningar i en särskild reparationsförteckning över mottagna vapen.
 
 En sådan reparationsförteckning ska innehålla uppgifter om
 
-vapenägarens namn, person- eller organisationsnummer och folkbokföringsadress, vapnets typ, fabrikat, modell, kaliber och tillverkningsnummer, vapenlicensnummer, datum för vapnets inlämnande och datum för vapnets utlämnande eller motsvarande.
+– vapenägarens namn, person- eller organisationsnummer och folkbokföringsadress,
+
+– vapnets typ, fabrikat, modell, kaliber och tillverkningsnummer,
+
+– vapenlicensnummer,
+
+– datum för vapnets inlämnande och
+
+– datum för vapnets utlämnande eller motsvarande.
 
 § 2
 Vid polismyndighetens prövning av en ansökan om reparationstillstånd ska hänsyn tas till sökandens allmänna lämplighet att tillfälligt inneha vapen av det slag som det är fråga om. Ett tillstånd kan begränsas till att avse endast vapen av en viss typ.
@@ -765,14 +751,28 @@ Med säkerhetsskåp ska förstås ett skåp som uppfyller Svensk Standard SS 349
 
 Med ett ackrediterat certifieringsorgan avses
 
-ett organ ackrediterat för uppgiften av Styrelsen för ackreditering och teknisk kontroll (SWEDAC) eller av ett motsvarande organ från ett annat land inom EES eller ett organ som på annat sätt erbjuder motsvarande garantier i fråga om teknisk och yrkesmässig kompetens, garantier om oberoende samt kännedom om och garantier om uppfyllande av dessa föreskrifter.
+– ett organ ackrediterat för uppgiften av Styrelsen för ackreditering och teknisk kontroll (SWEDAC) eller av ett motsvarande organ från ett annat land inom EES eller
 
-² Svensk Standard SS tillhandahålls av SIS – Standardiseringen i Sverige Förlag AB
+– ett organ som på annat sätt erbjuder motsvarande garantier i fråga om teknisk och yrkesmässig kompetens, garantier om oberoende samt kännedom om och garantier om uppfyllande av dessa föreskrifter.
+
+² Svensk Standard SS tillhandahålls av SIS – Standardiseringen i Sverige Förlag AB.
 
 § 5
 Med lika säkert förvaringsutrymme ska förstås att
 
-omslutande delar ska bestå av lägst 4 mm stålplåt, fogar ska ha minst samma motståndsförmåga mot inbrott som övriga omslutande delar, regelverket ska ha kolvar i minst tre riktningar samt vara av s.k. avlastad typ, vilket innebär att låsets spärrelement inte får belastas när regelverkets kolvar belastas i öppningsriktningen, låsmekanismen ska vara borrskyddad, en separat mekanism ska finnas som aktiveras vid inslagning eller sprängning mot låset och varvid mekanismen ska spärra regelverket i låst läge, regelverkets och bakkantsbeslagens ingrepp får inte vara mindre än 20 mm och förvaringsutrymmet enligt ovan ska vara försett med ett lås för säkerhetsskåp enligt 4 §.
+– omslutande delar ska bestå av lägst 4 mm stålplåt,
+
+– fogar ska ha minst samma motståndsförmåga mot inbrott som övriga omslutande delar,
+
+– regelverket ska ha kolvar i minst tre riktningar samt vara av s.k. avlastad typ, vilket innebär att låsets spärrelement inte får belastas när regelverkets kolvar belastas i öppningsriktningen,
+
+– låsmekanismen ska vara borrskyddad,
+
+– en separat mekanism ska finnas som aktiveras vid inslagning eller sprängning mot låset och varvid mekanismen ska spärra regelverket i låst läge,
+
+– regelverkets och bakkantsbeslagens ingrepp får inte vara mindre än 20 mm och
+
+– förvaringsutrymmet enligt ovan ska vara försett med ett lås för säkerhetsskåp enligt 4 §.
 
 § 6
 Ett skåp som utan vapen har en vikt som understiger 150 kg ska vara förankrat i byggnadsstommen. Ett sådant skåp kan som alternativ till förankring förses med tyngder så att vikten 150 kg uppnås.
@@ -803,7 +803,7 @@ Allmänna råd
 
 Vad som sägs i 8 § gäller t.ex. när en vapeninnehavare är på väg till jaktmarken och gör uppehåll i färden för att tanka eller äta eller under pågående jakt tillfälligt lämnar ett vapen i en bil.
 
-³ Svenska Stöldskyddsföreningens (SSF) norm för hänglås och beslag klass 3 eller annan norm som garanterar att likvärdig skyddsnivå uppnås
+³ Svenska Stöldskyddsföreningens (SSF) norm för hänglås och beslag klass 3 eller annan norm som garanterar att likvärdig skyddsnivå uppnås.
 
 § 9
 Vid tillfälligt kortare avbrott i uppsikten i samband med förflyttning av skjutvapen i tåg ska vapnets huvuddel eller vapen som är försett med vapenlås antingen polletteras eller förvaras i låda eller fodral i kupé.
@@ -878,10 +878,6 @@ Utöver vad som anges i 6 – 12 §§ ska ett skjutvapen, som medförs på allm�
 # Särskilda förvaringsvillkor   <<B12.5>>
 
 § -
-I vapenregistret bör noteras att förvaringsvillkor har meddelats.
-
-En överträdelse av sådana villkor om förvaring av vapen, som polismyndigheten har meddelat med stöd av 2 kap. 5 § eller 5 kap. 5 § vapenlagen är straffbar. Det är därför viktigt att villkoren får en klar och entydig utformning. Villkoren bör skrivas i ett särskilt beslut, varav det även framgår hur beslutet kan överklagas.
-
 Allmänna råd
 
 Polismyndigheten bör pröva om särskilda förvaringsvillkor ska meddelas i samband med att ett tillstånd till innehav av vapen beviljas. Det är antalet vapen som förvaras, vilken typ av vapen det är och vilken farlighetsgrad de har som bör vara avgörande för vilken säkerhetsnivå som bör råda vid förvaringen.
@@ -893,6 +889,10 @@ Vid förvaring av mer än fem helautomatiska vapen eller tio enhandsvapen eller 
 Beträffande helautomatiskt vapen bör polismyndigheten överväga särskilda förvaringsvillkor om högre skyddsnivå beträffande förvaring av komplett vapen. En huvuddel bör förvaras i säkerhetsskåp eller lika säkert förvaringsutrymme och den för vapnet vitala delen bör förvaras på annat säkert sätt.
 
 Effektbegränsade skjutvapen samt sådana föremål som avses i 1 kap. 3 § vapenlagen bör normalt inte omfattas av särskilda förvaringsvillkor.
+
+I vapenregistret bör noteras att förvaringsvillkor har meddelats.
+
+En överträdelse av sådana villkor om förvaring av vapen, som polismyndigheten har meddelat med stöd av 2 kap. 5 § eller 5 kap. 5 § vapenlagen är straffbar. Det är därför viktigt att villkoren får en klar och entydig utformning. Villkoren bör skrivas i ett särskilt beslut, varav det även framgår hur beslutet kan överklagas.
 
 # Förvaring i dödsbo och konkursbo   <<B12.5>>
 
@@ -927,6 +927,8 @@ Har tillstånd till förvaring hos annan meddelats innebär det att vapnet ska f
 # Förvaring hos föräldrar   <<I12.0>>
 
 § -
+Allmänna råd
+
 Förvaring hos föräldrar bör kunna medges t.ex. när en son eller dotter, som jagat tillsammans med en förälder, flyttar från föräldrahemmet men även fortsättningsvis kommer att jaga på föräldrarnas marker eller tillsammans med en förälder.
 
 En elev som studerar t.ex. vid ett skytte- eller naturbruksgymnasium och som fortfarande kan anses bosatt i föräldrahemmet men temporärt bor på studieorten bör kunna förvara vapnet på utbildningsorten med stöd av ett särskilt förvaringsvillkor.
@@ -934,6 +936,8 @@ En elev som studerar t.ex. vid ett skytte- eller naturbruksgymnasium och som for
 # Förvaring hos annan i övriga fall   <<I12.0>>
 
 § -
+Allmänna råd
+
 Förvaring hos annan än förälder kan medges t.ex. när någon flyttar till en storstad på grund av sitt arbete, men har kvar en väsentlig anknytning till sin hembygd, där han eller hon avser att fortsätta att bedriva jakt. Ett annat fall där förvaring hos annan bör kunna övervägas är om vapenägaren under en längre period vistas i utlandet, t.ex. i samband med FN-tjänstgöring, eller i vart fall långt från hemmet. Den omständigheten att det är bekvämare att förvara ett vapen hos någon som bor i anslutning till jaktmarken i stället för att själv transportera vapnet dit är inte ett sådant skäl för att tillstånd till förvaring hos annan bör meddelas.
 
 # Kontroll av förvaring   <<B12.5>>
@@ -953,15 +957,18 @@ Upptäcks vid en kontroll sådana brister beträffande förvaringen att säkerhe
 
 = 18 kap. Omprövning av tillstånd m.m.
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 19 kap. Anmälan enligt 6 kap. 6 § vapenlagen
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 20 kap. Inlösen av skjutvapen och ammunition
 
-# Upphävd. (PMFS 2024:2)   <<I12.0>>
+§ - {PMFS 2024:2}
+Upphävd.
 
 = 21 kap. Vilka offentliga eller privata organisationer eller individer som får utföra deaktivering
 
@@ -995,28 +1002,10 @@ Krav på skjutskicklighet
 
 Följande krav på skjutskicklighet gäller för tillstånd till innehav av vapen för målskjutning. Gäller olika krav på skjutskicklighet för olika ålderskategorier (t.ex. veteranklass eller motsvarande) tillämpas dessa.
 
-Vapentyp | Krav
+Enhandsvapen med undantag av kolsyre-, luft- eller fjädervapen. ¦ Krav: International Practical Shooting Confederation Sveriges silvermärke, Svenska Pistolskytteförbundets pistolskyttemärke i guld, Svenska Svartkruts Skytte Federationens pistolskyttemärke i guld eller Svenska Skyttesportförbundets silvermärke för internationell sportpistol, grovpistol eller fripistol eller bevis om att han eller hon uppfyller motsvarande krav.
 
-Enhandsvapen med undantag | International Practical Shooting
+Enhands halvautomatiskt kolsyre-, luft- eller fjädervapen som inte är effektbegränsat. ¦ Krav: Samma krav som ovan eller Svenska Skyttesportförbundets silvermärke för luftpistol, påbyggnadsmärke.
 
-av kolsyre-, luft- eller fjäderva- | Confederation Sveriges silver-
-
-pen. | märke, Svenska Pistolskytteför-
-
-bundets pistolskyttemärke i guld, Svenska Svartkruts Skytte Federationens pistolskyttemärke i guld eller Svenska Skyttesportförbundets silvermärke för internationell sportpistol, grovpistol eller fripistol eller bevis om att han eller hon uppfylller motsvarande krav.
-
-Enhands halvautomatiskt kol- | Samma krav som ovan eller
-
-syre-, luft- eller fjädervapen som Svenska Skyttesportförbundets
-
-inte är effektbegränsat. | silvermärke för luftpistol, på-
-
-byggnadsmärke.
-
-Kulsprutepistol eller annat hel- | Uppfyllt kraven för innehav av
-
-automatiskt vapen. | automatvapenskyttemärket i
-
-guld under tre år.
+Kulsprutepistol eller annat helautomatiskt vapen. ¦ Krav: Uppfyllt kraven för innehav av automatvapenskyttemärket i guld under tre år.
 
 @signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Carina Vangstad / (Rättsavdelningen)

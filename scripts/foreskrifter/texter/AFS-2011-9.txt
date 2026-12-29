@@ -66,7 +66,7 @@ Innan beslut fattas om indelning av åklagare från Ekobrottsmyndigheten ska sam
 § -
 Om åklagare önskar byta ett tilldelat pass för jour eller beredskap ska han eller hon så snart som möjligt uppmärksamma kammarens ledning på detta och i första hand själv hitta någon att byta pass med.
 
-Åklagare får avstå från ett pass utan att samtidigt åta sig ett annat, lik- som åta sig ett pass utan att samtidigt lämna tilldelat pass ifrån sig. I båda fallen krävs dock kammarledningens godkännande.
+Åklagare får avstå från ett pass utan att samtidigt åta sig ett annat, liksom åta sig ett pass utan att samtidigt lämna tilldelat pass ifrån sig. I båda fallen krävs dock kammarledningens godkännande.
 
 Att åklagare kan befrias från jour- och beredskapstjänstgöring framgår av tidigare avsnitt.
 
@@ -82,7 +82,7 @@ För varje jourområde är en eller flera åklagare indelade till jourtjänstgö
 # Jourpassens längd   <<BI10.0>>
 
 § -
-Natt mot vardag Natt mot helgdag Dagpass (helgdagar) ¦ 16.00 – 08.00 16.00 – 09.00 08.00 – 17.00
+Natt mot vardag: 16.00 – 08.00 ¦ Natt mot helgdag: 16.00 – 09.00 ¦ Dagpass (helgdagar): 08.00 – 17.00
 
 Om det bedöms lämpligt kan två eller flera åklagare dela på ett enskilt jourpass genom att dela upp det i kortare perioder.
 
@@ -218,9 +218,9 @@ Bland annat vid ärenden som aktualiserar misstankar om ämbetsbrott och privata
 
 Telefonnummer till nu angivna beredskapsfunktioner finns tillgängliga på Åklagarmyndighetens intranät.
 
-# Anvisningar för jourområdet¹   <<B11.0>>
+# Anvisningar för jourområdet   <<B11.0>>
 
-§ -
+§ - {ÅFS 2014:13}
 För varje jourområde ska finnas fastställda anvisningar för jour- och beredskapsfrågor.
 
 För jourområde som berör flera åklagarområden ska anvisningarna beslutas gemensamt av berörda områdeschefer. Av dessa anvisningar ska framgå vem av områdescheferna som är samordningsansvarig för jour- och beredskapsfrågor i området och som ansvarar för att en organisation för jour och häktningsberedskap upprättas (se 5 § ÅFS 2005:17).
@@ -233,8 +233,8 @@ Om inte annat framgår av sådana anvisningar för jour- och beredskapsfrågor g
 
 # Upprättande av planer och listor   <<B11.0>>
 
-§ - {ÅFS 2014:13}
-Regionala rutiner har företräde – rubriken och avsnittet upphävt
+§ -
+Regionala rutiner har företräde – rubriken och avsnittet upphävt (ÅFS 2014:13)
 
 # Hela jourområdet   <<BI10.0>>
 
@@ -245,7 +245,7 @@ En årsplan ska upprättas senast den 1 november året före det år planen ska 
 
 Jourområdets kammare ska senast den 1 oktober anmäla antalet åklagare som ska indelas i jour till den kammare som ansvarar för att upprätta årsplanen.
 
-¹ Ny rubrik och nytt avsnitt enligt ÅFS 2014:13 Indelning av åklagare från Ekobrottsmyndigheten ska ske efter samråd med berörda kammarchefer inom Ekobrottsmyndigheten.
+Indelning av åklagare från Ekobrottsmyndigheten ska ske efter samråd med berörda kammarchefer inom Ekobrottsmyndigheten.
 
 Veckolistor upprättas enligt rutiner inom respektive jourområde.
 

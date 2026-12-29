@@ -1,189 +1,152 @@
 @title Polismyndighetens föreskrifter om gränsövergångsställen
-@decided 
+@decided beslutade den 20 mars 2026.
 @preamble
-Utkom från trycket beslutade den 20 mars 2026. den 27 mars 2026 Polismyndigheten föreskriver följande med stöd av 8 kap. 13 § 5 utlänningsförordningen (2006:97).
+Polismyndigheten föreskriver följande med stöd av 8 kap. 13 § 5 utlänningsförordningen (2006:97).
 
 § 1
 I 6 kap. 1 § första stycket utlänningsförordningen (2006:97) anges i vilka kommuner som det finns gränsövergångsställen enligt artikel 2.8 i Europaparlamentets och rådets förordning (EU) 2016/399. Gränsövergångsställen ska finnas på de platser och med de funktioner i respektive kommun som framgår av nedanstående tabell.
 
-# Kommun Gränsöver- Gränsövergångsställen för fartyg (hamn) gångsställen för luftfartyg Flygplats Handels- Färjefartyg Kryssnings- Fiskefartyg Fritidsfartyg   <<B8.5>>
+Tabellen återges här kommun för kommun, med gränsövergångsställen för luftfartyg (flygplats) och för fartyg (hamn) per fartygstyp.
 
-§ -
-fartyg ¦ fartyg
+Arvidsjaur ¦ Flygplats: Arvidsjaur Airport
 
-Arvidsjaur ¦ Arvidsjaur Airport
+Borgholm ¦ Fritidsfartyg: Borgholm
 
-Borgholm ¦ Borgholm
+Borlänge ¦ Flygplats: Dala Airport
 
-Borlänge ¦ Dala Airport
+Falkenberg ¦ Handelsfartyg: Falkenberg hamn ¦ Fritidsfartyg: Falkenberg hamn
 
-Falkenberg ¦ Falkenberg ¦ Falkenberg
+Gotland ¦ Flygplats: Visby Airport ¦ Handelsfartyg: Slite; Kappelshamn; Klintehamn; Visby ¦ Färjefartyg: Slite; Visby ¦ Kryssningsfartyg: Visby ¦ Fiskefartyg: Herrvik; Ronehamn; Slite; Visby ¦ Fritidsfartyg: Slite; Visby
 
-hamn ¦ hamn
+Grums ¦ Handelsfartyg: Gruvön
 
-Gotland ¦ Visby Airport Slite ¦ Slite ¦ Visby ¦ Herrvik ¦ Slite
+Gävle ¦ Handelsfartyg: Gävle hamnar ¦ Fritidsfartyg: Gävle gästhamn
 
-Kappelshamn ¦ Ronehamn
+Göteborg ¦ Handelsfartyg: Göteborgs hamnar ¦ Färjefartyg: Göteborgs hamnar ¦ Kryssningsfartyg: Göteborgs hamnar ¦ Fritidsfartyg: Göteborgs gästhamn
 
-Klintehamn ¦ Slite
+Halmstad ¦ Flygplats: Halmstad City Airport ¦ Handelsfartyg: Halmstad hamn ¦ Fritidsfartyg: Halmstad hamn
 
-Visby ¦ Visby ¦ Visby ¦ Visby
+Helsingborg ¦ Handelsfartyg: Helsingborgs hamn ¦ Färjefartyg: Helsingborgs hamn ¦ Kryssningsfartyg: Helsingborgs hamn ¦ Fritidsfartyg: Helsingborgs hamn (Norra hamnen)
 
-Grums ¦ Gruvön
+Hudiksvall ¦ Handelsfartyg: Hudiksvalls hamnar ¦ Fritidsfartyg: Hudiksvalls gästhamn
 
-Gävle ¦ Gävle hamnar ¦ Gävle gästhamn
+Härnösand ¦ Handelsfartyg: Härnösands hamnar ¦ Fritidsfartyg: Härnösands hamnar
 
-Göteborg ¦ Göteborgs ¦ Göteborgs ¦ Göteborgs ¦ Göteborgs
+Härryda ¦ Flygplats: Göteborg Landvetter Airport
 
-hamnar ¦ hamnar ¦ hamnar ¦ gästhamn
+Höganäs ¦ Handelsfartyg: Höganäs hamn
 
-Halmstad ¦ Halmstad City Halmstad ¦ Halmstad
+Jönköping ¦ Flygplats: Jönköping Airport
 
-Airport ¦ hamn ¦ hamn
+Kalix ¦ Handelsfartyg: Kalix hamn (Karlsborg) ¦ Fritidsfartyg: Kalix hamn (Karlsborg)
 
-# Kommun Gränsöver- Gränsövergångsställen för fartyg (hamn)   <<B8.5>>
+Kalmar ¦ Flygplats: Kalmar Öland Airport ¦ Handelsfartyg: Kalmar ¦ Kryssningsfartyg: Kalmar ¦ Fritidsfartyg: Kalmar
 
-# Flygplats Handels- Färjefartyg Kryssnings- Fiskefartyg Fritidsfartyg   <<B8.5>>
+Karlshamn ¦ Handelsfartyg: Karlshamns hamnar; Elleholm ¦ Färjefartyg: Karlshamns hamnar ¦ Kryssningsfartyg: Karlshamns hamnar ¦ Fritidsfartyg: Karlshamns hamnar (Gästhamnen, Östra piren)
 
-§ -
-fartyg ¦ fartyg
+Karlskrona ¦ Handelsfartyg: Handelshamnen; Verköhamnen ¦ Färjefartyg: Verköhamnen ¦ Kryssningsfartyg: Handelshamnen; Verköhamnen ¦ Fiskefartyg: Handelshamnen; Verköhamnen; Saltö fiskhamn ¦ Fritidsfartyg: Handelshamnen (Gästhamnen, Tallebryggan)
 
-Helsingborgs Helsingborgs Helsingborgs ¦ Helsingborgs
+Karlstad ¦ Flygplats: Karlstad Airport ¦ Handelsfartyg: Karlstad
 
-hamn ¦ hamn ¦ hamn ¦ hamn (Norra hamnen)
+Kiruna ¦ Flygplats: Kiruna Airport
 
-Hudiksvalls hamnar Härnösands hamnar ¦ Hudiksvalls gästhamn Härnösands hamnar
+Kramfors ¦ Handelsfartyg: Kramfors hamnar
 
-Höganäs hamn
+Kristianstad ¦ Flygplats: Kristianstad Österlen Airport ¦ Handelsfartyg: Åhus ¦ Färjefartyg: Åhus ¦ Fritidsfartyg: Åhus (Småbåtshamnen)
 
-Kalix hamn (Karlsborg) ¦ Kalix hamn (Karlsborg)
+Köping ¦ Handelsfartyg: Köpings hamn
 
-Kalmar Öland Kalmar ¦ Kalmar ¦ Kalmar
+Landskrona ¦ Handelsfartyg: Landskrona ¦ Fritidsfartyg: Landskrona (Lundåkra hamn)
 
-Karlshamns ¦ Karlshamns Karlshamns ¦ Karlshamns
+Linköping ¦ Flygplats: Linköping City Airport
 
-hamnar ¦ hamnar ¦ hamnar ¦ hamnar (Gästhamnen, Östra piren) Elleholm
+Luleå ¦ Flygplats: Luleå Airport ¦ Handelsfartyg: Luleå hamn ¦ Kryssningsfartyg: Luleå hamn ¦ Fritidsfartyg: Luleå hamn
 
-Handelshamnen ¦ Verköhamnen ¦ Handelshamnen ¦ Handelshamnen ¦ Handelshamnen (Gästhamnen,
+Lysekil ¦ Handelsfartyg: Lysekil; Brofjorden ¦ Kryssningsfartyg: Lysekil ¦ Fritidsfartyg: Lysekil (Gästhamnen)
 
-Verköhamnen ¦ Verköhamnen Verkö- ¦ Talle bryggan)
+Malmö ¦ Handelsfartyg: Malmö ¦ Färjefartyg: Malmö ¦ Kryssningsfartyg: Malmö ¦ Fritidsfartyg: Malmö (Limhamns småbåtshamn); Malmö (Dockans gästhamn)
 
-hamnen Saltö fiskhamn Karlstad
+Malung-Sälen ¦ Flygplats: Scandinavian Mountains Airport
 
-Kramfors hamnar
+Mörbylånga ¦ Fritidsfartyg: Grönhögen
 
-Åhus ¦ Åhus ¦ Åhus (Småbåtshamnen) Köpings hamn PMFS 2026:5
+Mönsterås ¦ Handelsfartyg: Mönsterås
 
-# Kommun Gränsöver- Gränsövergångsställen för fartyg (hamn)   <<B8.5>>
+Nacka ¦ Handelsfartyg: Bergs oljehamn
 
-# Flygplats Handels- Färjefartyg Kryssnings- Fiskefartyg Fritidsfartyg   <<B8.5>>
+Norrköping ¦ Flygplats: Norrköping Airport ¦ Handelsfartyg: Norrköpings hamn ¦ Fritidsfartyg: Mems sluss
 
-§ -
-fartyg ¦ fartyg
+Norrtälje ¦ Handelsfartyg: Hallstavik ¦ Färjefartyg: Kapellskär
 
-Landskrona ¦ Landskrona (Lundåkra hamn)
+Nyköping ¦ Flygplats: Stockholm Skavsta Airport
 
-Luleå Airport Luleå hamn ¦ Luleå hamn ¦ Luleå hamn
+Nynäshamn ¦ Handelsfartyg: Nynäshamns hamnar ¦ Färjefartyg: Nynäshamns hamnar ¦ Kryssningsfartyg: Nynäshamns hamnar ¦ Fritidsfartyg: Nynäshamn (Gästhamnen)
 
-Lysekil ¦ Lysekil ¦ Lysekil (Gästhamnen) Brofjorden
+Oskarshamn ¦ Handelsfartyg: Oskarshamn ¦ Fritidsfartyg: Oskarshamn
 
-Malmö ¦ Malmö ¦ Malmö ¦ Malmö (Limhamns småbåtshamn)
+Oxelösund ¦ Handelsfartyg: Oxelösund ¦ Färjefartyg: Oxelösund
 
-Malmö (Dockans gästhamn)
+Pajala ¦ Flygplats: Pajala Airport
 
-Grönhögen Mönsterås Bergs oljehamn
+Piteå ¦ Handelsfartyg: Piteå hamn ¦ Fritidsfartyg: Piteå hamn
 
-Norrköpings ¦ Mems sluss hamn
+Ronneby ¦ Flygplats: Ronneby Airport
 
-Hallstavik ¦ Kapellskär
+Sigtuna ¦ Flygplats: Stockholm Arlanda Airport
 
-Nynäshamns Nynäshamns Nynäshamns ¦ Nynäshamn
+Simrishamn ¦ Handelsfartyg: Simrishamn ¦ Fiskefartyg: Simrishamn (Fiskehamnen) ¦ Fritidsfartyg: Simrishamn (Småbåtshamnen)
 
-hamnar ¦ hamnar ¦ hamnar ¦ (Gästhamnen)
+Skellefteå ¦ Flygplats: Skellefteå Airport ¦ Handelsfartyg: Skelleftehamn ¦ Fritidsfartyg: Skelleftehamn
 
-Oskarshamn ¦ Oskarshamn
+Stenungsund ¦ Handelsfartyg: Stenungsund hamn
 
-Oxelösund ¦ Oxelösund
+Stockholm ¦ Flygplats: Bromma Stockholm Airport ¦ Handelsfartyg: Stockholms hamnar ¦ Färjefartyg: Stockholms hamnar ¦ Kryssningsfartyg: Stockholms hamnar ¦ Fritidsfartyg: Stockholms hamnar
 
-Piteå hamn ¦ Piteå hamn PMFS 2026:5
+Strömstad ¦ Handelsfartyg: Strömstad ¦ Färjefartyg: Strömstad ¦ Kryssningsfartyg: Strömstad
 
-# Kommun Gränsöver- Gränsövergångsställen för fartyg (hamn) gångsställen för luftfartyg Flygplats Handels- Färjefartyg Kryssnings- Fiskefartyg Fritidsfartyg   <<B8.5>>
+Sundsvall ¦ Handelsfartyg: Sundsvalls hamnar ¦ Kryssningsfartyg: Sundsvalls hamnar ¦ Fritidsfartyg: Sundsvalls hamnar
 
-§ -
-fartyg ¦ fartyg
+Svedala ¦ Flygplats: Malmö Airport
 
-Simrishamn ¦ Simrishamn ¦ Simrishamn Simrishamn
+Söderhamn ¦ Handelsfartyg: Söderhamns hamnar
 
-(Fiskehamnen) ¦ (Småbåtshamnen)
+Södertälje ¦ Handelsfartyg: Södertälje
 
-Skellefteå ¦ Skellefteå ¦ Skelleftehamn ¦ Skelleftehamn
+Sölvesborg ¦ Handelsfartyg: Nogersund; Sölvesborgs hamn ¦ Fiskefartyg: Nogersund
 
-Airport
+Timrå ¦ Flygplats: Sundsvall Timrå Airport ¦ Handelsfartyg: Timrå hamnar
 
-Stenungsund ¦ Stenungsund hamn
+Tjörn ¦ Handelsfartyg: Wallhamn
 
-Stockholm ¦ Bromma ¦ Stockholms ¦ Stockholms Stockholms ¦ Stockholms
+Trelleborg ¦ Handelsfartyg: Trelleborg ¦ Färjefartyg: Trelleborg ¦ Fiskefartyg: Trelleborgs hamn (västra delen) ¦ Fritidsfartyg: Trelleborg (Gislöv)
 
-Stockholm ¦ hamnar ¦ hamnar ¦ hamnar ¦ hamnar Airport
+Trollhättan ¦ Flygplats: Göteborg Stallbacka Airport
 
-Strömstad ¦ Strömstad ¦ Strömstad ¦ Strömstad
+Uddevalla ¦ Handelsfartyg: Uddevalla hamn
 
-Sundsvall ¦ Sundsvalls ¦ Sundsvalls ¦ Sundsvalls
+Umeå ¦ Flygplats: Umeå Airport ¦ Handelsfartyg: Holmsund ¦ Fritidsfartyg: Holmsund
 
-hamnar ¦ hamnar ¦ hamnar
+Varberg ¦ Handelsfartyg: Varberg ¦ Fritidsfartyg: Varberg
 
-Svedala ¦ Malmö Airport
+Värmdö ¦ Fritidsfartyg: Bullandö (Gästhamnen)
 
-Söderhamn Södertälje ¦ Söderhamns hamnar Södertälje
+Västerås ¦ Flygplats: Stockholm-Västerås Airport ¦ Handelsfartyg: Västerås hamn
 
-Sölvesborg ¦ Nogersund ¦ Nogersund
+Växjö ¦ Flygplats: Växjö Småland Airport
 
-Sölvesborgs hamn
+Ystad ¦ Handelsfartyg: Ystad ¦ Färjefartyg: Ystad ¦ Kryssningsfartyg: Ystad ¦ Fritidsfartyg: Ystad (Småbåtshamnen)
 
-Timrå ¦ Sundsvall ¦ Timrå hamnar
+Älvkarleby ¦ Handelsfartyg: Harnäs-Skutskär
 
-Timrå Airport
+Ängelholm ¦ Flygplats: Ängelholm Helsingborg Airport
 
-Tjörn ¦ Wallhamn
+Örebro ¦ Flygplats: Örebro Airport
 
-Trelleborg ¦ Trelleborg ¦ Trelleborg ¦ Trelleborgs ¦ Trelleborg
+Örnsköldsvik ¦ Flygplats: Örnsköldsvik Airport ¦ Handelsfartyg: Husums hamn; Örnsköldsviks hamnar ¦ Fritidsfartyg: Örnsköldsviks hamnar
 
-hamn (västra (Gislöv) delen)
+Östhammar ¦ Handelsfartyg: Hargshamn
 
-Trollhättan ¦ Göteborg Stallbacka Airport
-
-Uddevalla ¦ Uddevalla hamn
-
-Umeå ¦ Umeå Airport Holmsund ¦ Holmsund
-
-Varberg ¦ Varberg ¦ Varberg
-
-Värmdö ¦ Bullandö (Gästhamnen) Västerås Stockholm- Västerås
-
-Västerås ¦ hamn Airport
-
-Växjö ¦ Växjö Småland Airport PMFS 2026:5
-
-# Kommun Gränsöver- Gränsövergångsställen för fartyg (hamn) gångsställen för luftfartyg Flygplats Handels- Färjefartyg Kryssnings- Fiskefartyg Fritidsfartyg   <<B8.5>>
-
-§ -
-fartyg ¦ fartyg
-
-Ystad ¦ Ystad ¦ Ystad ¦ Ystad ¦ Ystad (Småbåtshamnen)
-
-Älvkarleby ¦ Harnäs-Skutskär
-
-Ängelholm Örebro ¦ Ängelholm Helsingborg Airport Örebro Airport
-
-Örnsköldsvik Örnsköldsvik Husums hamn ¦ Örnsköldsviks
-
-Airport ¦ hamnar
-
-Örnsköldsviks hamnar
-
-Östhammar ¦ Hargshamn
-
-Östersund ¦ Åre Östersund Airport
+Östersund ¦ Flygplats: Åre Östersund Airport
 
 @transitions 
 1. Dessa föreskrifter träder i kraft den 15 april 2026.

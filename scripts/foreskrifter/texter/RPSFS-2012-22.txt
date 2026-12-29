@@ -22,7 +22,7 @@ I arkivlagen (1990:782) finns övergripande bestämmelser om myndigheternas arki
 # Systemförvaltning av videosystemen   <<B10.6>>
 
 § 3
-Rikspolisstyrelsen svarar för den centrala förvaltningen av videosyste- men. Varje polismyndighet svarar för den lokala förvaltningen av systemet.
+Rikspolisstyrelsen svarar för den centrala förvaltningen av videosystemen. Varje polismyndighet svarar för den lokala förvaltningen av systemet.
 
 # Ändamålen med videosystemen   <<B10.6>>
 
