@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CATALOG=ROOT/"data/catalog.json";LAWS=ROOT/"data/laws";REPORT=ROOT/"data/audit-report.md";BASE=ROOT/"data/audit-baseline.json"
 TODAY=os.environ.get("AUDIT_DATE") or dt.date.today().isoformat()
-def key(s):y,n=s.split(":");return (int(y),int(re.match(r"\d+",n).group()))
+def key(s):y,n=s.split()[-1].split(":") if re.match(r"[A-ZÅ]+ ",s) else s.split(":");return (int(y),int(re.match(r"\d+",n).group()))
 def status(v):
     f=(v.get("inForce") or {}).get("date");e=(v.get("expires") or {}).get("date")
     if v.get("inForce") and (not f or f>TODAY):return "kommande"
@@ -28,7 +28,7 @@ def run():
         (errors[kind] if error else examples[kind]).append(ex);info[kind]+=1
     sections={s["id"] for s in catalog["sections"]}
     for sfs,l in laws.items():
-        f=LAWS/(sfs.replace(":","-").replace(" ","-")+".json")
+        f=LAWS/(sfs.replace(":","-").replace(" ","-").replace("Å","A")+".json")
         if not f.exists():note("saknar lagtext",sfs);continue
         d=json.loads(f.read_text(encoding="utf-8"))
         if l["section"] not in sections:note("okänd avdelning",sfs)

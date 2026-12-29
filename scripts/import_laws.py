@@ -39,7 +39,7 @@ DATE=re.compile(r'\d{4}-\d{2}-\d{2}')
 TRANSITIONS=re.compile(r'\n\s*(?:Ikraftträdande- och )?[ÖO]vergångsbestämmelser\s*\n')
 TRANSITION_SFS=re.compile(r'^(\d{4}:\d+(?: \d)?)\s*$',re.M)
 LONG_PARAGRAPH=15000
-def slug(sfs):return sfs.replace(":","-").replace(" ","-")
+def slug(sfs):return sfs.replace(":","-").replace(" ","-").replace("Å","A")
 def clear(s):
     s=re.sub(r"<br\s*/?>","\n",s,flags=re.I)
     s=re.sub(r"</?(?:p|div|li|ol|ul)\b[^>]*>","\n",s,flags=re.I)
@@ -747,8 +747,9 @@ def run():
     catalog=json.loads(CATALOG.read_text(encoding="utf-8"));changed=False;fail=[];report=[];repealed=[];gone={};completeness={}
     # ONLY=new hämtar bara författningar som ännu saknar lagtext; ONLY=2010:1932,2011:154 bara de angivna.
     only=os.environ.get("ONLY","").strip()
+    # Myndighetsföreskrifterna (typ "föreskrift", PMFS och ÅFS) läggs in av scripts/foreskrifter/to_lagbok.py.
     # Konventionerna (typ "konvention") byggs av scripts/conventions.py ur lagarnas bilagor och hämtas inte här.
-    metas=[m for m in catalog["laws"] if m["type"]!="konvention"]
+    metas=[m for m in catalog["laws"] if m["type"] not in ("konvention","föreskrift")]
     if only=="new":metas=[m for m in metas if not (OUT/(slug(m["sfs"])+".json")).exists()]
     elif only:metas=[m for m in metas if m["sfs"] in set(x.strip() for x in only.split(","))]
     # Hämtningen sker parallellt; tolkningen sker i katalogens ordning.
