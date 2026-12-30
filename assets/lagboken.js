@@ -1495,6 +1495,35 @@
       href:urlFor
     });
   }
+  function fsImg(path,width){
+    return '<img class="fs-img" loading="lazy" decoding="async" alt="Bild ur originalet" src="data/foreskrifter/'+attr(path)+'"'+(width?' style="width:'+Number(width)+'px"':'')+'>';
+  }
+  function fsCell(text,meta,ch){
+    return text.split(/\s*¶\s*/).filter(Boolean).map(part=>{
+      const im=/^\[bild:([^\]@]+)(?:@(\d+))?\]$/.exec(part);
+      if(im)return '<div class="fs-cell-img">'+fsImg(im[1],im[2])+'</div>';
+      const sub=/^▫\s+(.*)$/.exec(part);
+      if(sub)return '<p class="fs-cell-sub"><strong>'+linkify(sub[1],meta.sfs,ch.number)+'</strong></p>';
+      return '<p>'+linkify(part,meta.sfs,ch.number).replace(/\s*¦\s*/g,'<br>')+'</p>';
+    }).join('');
+  }
+  function fsTable(block,meta,ch){
+    const rows=block.split('\n').map(l=>l.trim()).filter(l=>l.charAt(0)==='|').map(l=>{
+      const head=l.charAt(1)==='!';
+      return {head,cells:l.slice(head?2:1).replace(/\|\s*$/,'').split('|').map(c=>c.trim())};
+    });
+    // Kolumnbredder: bildkolumner smala, första kolumnen (namnet) lagom, resten delar på utrymmet.
+    const body=rows.filter(r=>!r.head),n=Math.max(1,...body.map(r=>r.cells.length),...(body.length?[]:rows.map(r=>r.cells.length)));
+    const onlyImg=k=>{const v=body.map(r=>r.cells[k]||'').filter(Boolean);return v.length>0&&v.every(c=>/^\[bild:[^\]]+\]$/.test(c));};
+    const imgW=k=>Math.max(...body.map(r=>{const m=/@(\d+)\]/.exec(r.cells[k]||'');return m?Number(m[1]):0;}));
+    const kinds=[...Array(n).keys()].map(k=>onlyImg(k)?'img':'txt'),txt=kinds.filter(k=>k==='txt').length;
+    const cols=kinds.map((kind,k)=>kind==='img'?'<col style="width:'+Math.min(140,imgW(k)+18)+'px">':'<col'+(n>1&&txt>1&&k===0?' style="width:'+(n>3?24:32)+'%"':'')+'>').join('');
+    const tr=rows.map(r=>'<tr>'+r.cells.map(c=>{
+      const span=/\s*\{(\d)\}$/.exec(c);if(span)c=c.slice(0,span.index);
+      return (r.head?'<th':'<td')+(span?' colspan="'+span[1]+'"':'')+'>'+(r.head?linkify(c,meta.sfs,ch.number):fsCell(c,meta,ch))+(r.head?'</th>':'</td>');
+    }).join('')+'</tr>');
+    return '<div class="fs-table-wrap"><table class="fs-table'+(n>3?' fs-wide':'')+'"><colgroup>'+cols+'</colgroup><tbody>'+tr.join('')+'</tbody></table></div>';
+  }
   function textHtml(text,meta,ch){
     const paragraphs=String(text||'').replace(/\r\n?/g,'\n').replace(/[ \t]+\n/g,'\n').split(/\n\s*\n+/).map(s=>s.trim()).filter(Boolean);
     const one=p=>{
@@ -1505,6 +1534,10 @@
       // Tabellrader i föreskrifter: "▪ Namn" är radens namn och "▫ Namn" en underpost; resten av stycket är vanlig text.
       const row=isFs(meta.sfs)&&/^([▪▫])\s+([^\n]*)(?:\n([\s\S]*))?$/.exec(p);
       if(row)return '<p class="'+(row[1]==='▪'?'row-name':'row-sub-name')+'"><strong>'+linkify(row[2],meta.sfs,ch.number)+'</strong>'+(row[3]?'<br>'+linkify(row[3],meta.sfs,ch.number).replace(/\n/g,'<br>'):'')+'</p>';
+      // Tabeller och bilder i föreskrifter visas som i originalet. Se scripts/foreskrifter/README.md för formatet.
+      if(isFs(meta.sfs)&&p.charAt(0)==='|')return fsTable(p,meta,ch);
+      const fig=isFs(meta.sfs)&&/^\[bild:([^\]@]+)(?:@(\d+))?\]$/.exec(p);
+      if(fig)return '<figure class="fs-figure">'+fsImg(fig[1],fig[2])+'</figure>';
       const dash=isFs(meta.sfs)&&/^(–|-|•|[a-zåäö]\))\s+([\s\S]*)$/.exec(p);
       if(dash)return '<div class="legal-item"><span class="legal-item-number">'+html(dash[1])+'</span>'+
         '<div class="legal-item-body">'+linkify(dash[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';
