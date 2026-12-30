@@ -402,7 +402,7 @@ Polismyndigheten får om särskilda skäl finns efter ansökan medge undantag fr
 
 De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra.
 
-Ämne: Introduktion
+▪ Ämne: Introduktion
 
 Innehåll: – Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
@@ -412,7 +412,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 2 timmar.
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Innehåll: – 2 kap. regeringsformen.
 
@@ -458,7 +458,7 @@ Genomförande: De nödvändiga juridiska kunskaperna ska inhämtas dels genom pr
 
 Beräknad tid: 26 timmar.
 
-Ämne: Risk- och hotbildsanalys
+▪ Ämne: Risk- och hotbildsanalys
 
 Innehåll: – Aktuella säkerhetshot mot skyddsobjekt.
 
@@ -482,7 +482,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 5 timmar.
 
-Ämne: Bevakningstjänst
+▪ Ämne: Bevakningstjänst
 
 Innehåll: – Polisens uppgifter, ansvarsfördelning och samverkan.
 
@@ -510,7 +510,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 8 timmar.
 
-Ämne: Brand
+▪ Ämne: Brand
 
 Innehåll: – Räddningstjänstens organisation och roll.
 
@@ -528,7 +528,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och genom att del
 
 Beräknad tid: 5 timmar.
 
-Ämne: Yrkesetik och moral
+▪ Ämne: Yrkesetik och moral
 
 Innehåll: – Värderingar.
 
@@ -542,7 +542,7 @@ Genomförande: Målet ska uppnås genom att deltagarna i diskussioner och rollsp
 
 Beräknad tid: 3 timmar.
 
-Ämne: Konflikthantering och självskydd
+▪ Ämne: Konflikthantering och självskydd
 
 Innehåll: – Konflikthantering och annan yrkespsykologi.
 
@@ -572,7 +572,7 @@ Genomförande: Med utgångspunkt från Polismyndighetens handbok i självskydd s
 
 Beräknad tid: 14 timmar.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Innehåll: – L-ABCDE.
 
@@ -588,7 +588,7 @@ Genomförande: Målet ska uppnås genom teori och praktiska övningar. Ämnet sk
 
 Beräknad tid: 6 timmar.
 
-Ämne: Beslutsträning
+▪ Ämne: Beslutsträning
 
 Innehåll: – Analysera teoretiska problem.
 
@@ -608,7 +608,7 @@ Genomförande: Teoretiska problem presenteras för deltagaren som därefter lös
 
 Beräknad tid: 4 timmar.
 
-Ämne: Praktisk övning
+▪ Ämne: Praktisk övning
 
 Innehåll: Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
 
@@ -618,7 +618,7 @@ Genomförande: Formell praktisk övning.
 
 Beräknad tid: 4 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -631,7 +631,7 @@ Beräknad tid: 3 timmar.
 
 De lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra.
 
-Ämne: Introduktion
+▪ Ämne: Introduktion
 
 Innehåll: – Definition av begreppen skyddsvakt och skyddsobjekt enligt skyddslagen (2010:305) och skyddsförordningen (2010:523).
 
@@ -641,7 +641,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 1 timme.
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Innehåll: – 2 kap. regeringsformen.
 
@@ -687,7 +687,7 @@ Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmels
 
 Beräknad tid: 16 timmar.
 
-Ämne: Risk- och hotbildsanalys
+▪ Ämne: Risk- och hotbildsanalys
 
 Innehåll: – Aktuella säkerhetshot mot skyddsobjekt.
 
@@ -711,7 +711,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 4 timmar.
 
-Ämne: Bevakningstjänst
+▪ Ämne: Bevakningstjänst
 
 Innehåll: – Polisens uppgifter, ansvarsfördelning och samverkan.
 
@@ -739,7 +739,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 8 timmar.
 
-Ämne: Beslutsträning
+▪ Ämne: Beslutsträning
 
 Innehåll: – Analysera teoretiska problem.
 
@@ -759,7 +759,7 @@ Genomförande: Teoretiska problem presenteras för deltagaren som därefter lös
 
 Beräknad tid: 4 timmar.
 
-Ämne: Praktisk övning
+▪ Ämne: Praktisk övning
 
 Innehåll: Lösa bevakningsuppgifter med hjälp av olika grundförfaranden vid olika typsituationer i skyddsvaktens arbete.
 
@@ -769,7 +769,7 @@ Genomförande: Praktisk övning.
 
 Beräknad tid: 4 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -784,7 +784,7 @@ Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt e
 
 Examination ska ske praktiskt och teoretiskt i olika moment under kursen. För att bli godkänd krävs närvaro vid samtliga moment och att deltagaren examinerats med godkänt resultat.
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Innehåll: – 8 och 10 §§ polislagen (1984:387).
 
@@ -802,7 +802,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning. Ämnet ska ledas av
 
 Beräknad tid: 2 timmar.
 
-Ämne: Teknik och taktik
+▪ Ämne: Teknik och taktik
 
 Innehåll: Information om
 
@@ -818,7 +818,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning. Utbildningsmomentet
 
 Beräknad tid: 2 timmar.
 
-Ämne: Praktisk övning
+▪ Ämne: Praktisk övning
 
 Innehåll: Målet ska nås genom praktisk övning med OC-spray.
 
@@ -837,7 +837,7 @@ Beräknad tid: 4 timmar.
 
 Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt enligt 2 kap. 1–2 §§ FAP 694-1 eller motsvarande utbildning enligt äldre bestämmelser får antas till utbildningen.
 
-Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
+▪ Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
 Innehåll: – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67).
 
@@ -853,7 +853,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning med utgångspunkt
 
 Beräknad tid: 5 timmar.
 
-Ämne: Skyddsvakts bärande och användande av skjutvapen
+▪ Ämne: Skyddsvakts bärande och användande av skjutvapen
 
 Innehåll: – 24 kap. 1 och 5 §§ brottsbalken.
 
@@ -865,7 +865,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning utifrån fingerad
 
 Beräknad tid: 8 timmar.
 
-Ämne: Vapenkunskap
+▪ Ämne: Vapenkunskap
 
 Innehåll: – Tjänstevapnets konstruktion och funktion.
 
@@ -879,7 +879,7 @@ Genomförande: Målet ska uppnås genom information om ammunitions verkan samt a
 
 Beräknad tid: 3 timmar.
 
-Ämne: Vapenhantering – Allmänna grunder
+▪ Ämne: Vapenhantering – Allmänna grunder
 
 Innehåll: – Ladda och patron ur.
 
@@ -907,7 +907,7 @@ Genomförande: Målet ska uppnås genom att deltagaren får praktisk övning i a
 
 Beräknad tid: 4 timmar.
 
-Ämne: Vapenhantering – Färdighetsträning
+▪ Ämne: Vapenhantering – Färdighetsträning
 
 Innehåll: – Nödvärnsdrag (med tidskrav).
 
@@ -927,7 +927,7 @@ Genomförande: Utbildningsmomentet ska ledas av en person behörig att vara vape
 
 Beräknad tid: 12 timmar.
 
-Ämne: Vapenhantering – Beslutsträning
+▪ Ämne: Vapenhantering – Beslutsträning
 
 Innehåll: – Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
@@ -943,7 +943,7 @@ Genomförande: En nödvärnssituation eller ett ingripande med stöd av laga bef
 
 Beräknad tid: 8 timmar.
 
-Ämne: Kompetensprov
+▪ Ämne: Kompetensprov
 
 Innehåll: – Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
@@ -960,7 +960,7 @@ Beräknad tid: 3 timmar.
 
 Endast den som med godkänt resultat har genomgått utbildning för skyddsvakt enligt 2 kap. 1–2 §§ FAP 694-1 eller motsvarande utbildning enligt äldre bestämmelser samt föreskriven utbildning i hantering av skjutvapen enligt FAP 573-1 eller motsvarande utbildning enligt äldre bestämmelser får antas till utbildningen.
 
-Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
+▪ Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
 Innehåll: – 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67).
 
@@ -976,7 +976,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning med utgångspunkt
 
 Beräknad tid: 1 timme.
 
-Ämne: Skyddsvakts bärande och användande av skjutvapen
+▪ Ämne: Skyddsvakts bärande och användande av skjutvapen
 
 Innehåll: – 24 kap. 1 och 5 §§ brottsbalken.
 
@@ -988,7 +988,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning utifrån fingerad
 
 Beräknad tid: 2 timmar.
 
-Ämne: Vapenhantering – Repetition
+▪ Ämne: Vapenhantering – Repetition
 
 Innehåll: – Ladda och patron ur.
 
@@ -1016,7 +1016,7 @@ Genomförande: Målet ska uppnås genom att deltagaren får praktisk övning i a
 
 Beräknad tid: 2 timmar.
 
-Ämne: Vapenhantering – Beslutsträning
+▪ Ämne: Vapenhantering – Beslutsträning
 
 Innehåll: – Vapenanvändning med stöd av 24 kap. 1 och 5 §§ brottsbalken samt 13 § skyddslagen.
 
@@ -1032,7 +1032,7 @@ Genomförande: En nödvärnssituation eller ett ingripande med stöd av laga bef
 
 Beräknad tid: 8 timmar.
 
-Ämne: Kompetensprov
+▪ Ämne: Kompetensprov
 
 Innehåll: Skriftligt prov på deltagarens kunskap om den del av nödvärnsrätten och laga befogenhet som ger stöd för skyddsvakt att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och skyddsvakts möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras. Praktiskt prov på deltagarens färdighet att bära och hantera skjutvapnet.
 
@@ -1094,7 +1094,7 @@ Låsfunktionen bör ha minst 19 låspositioner.
 @appendix Bilaga 7 – Utbildning i expanderbar batong
 10 lektionstimmar
 
-Ämne: Expanderbar batong och konflikthantering
+▪ Ämne: Expanderbar batong och konflikthantering
 
 Innehåll: – 24 kap. brottsbalken.
 
@@ -1148,6 +1148,8 @@ Skyddsvakt får när han eller hon utför bevakning endast bära och använda gu
 Färg: svart
 
 Format:
+
+[bild:pmfs-2017-09/p37.webp@360]
 
 Material:
 
@@ -1254,35 +1256,27 @@ Visir ska
 @appendix Bilaga 11 – Tjänstetecken för och utmärkning av skyddsvakt
 Skyddsvakt som är arbetsledare får även bära armbindel, axelmarkering eller bricka som visar hans eller hennes funktion.
 
-Funktionsbeckning bröst
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Funktionsbeckning bröst | Ska finnas på plaggets vänstra bröst. Inga andra funktionsbeteckningar är tillåtna att kombinera med denna. | SKYDDSVAKT ¦ Svart botten med gul text, maximalt yttermått 110 x 33 mm. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1. |
 
-Bärandeföreskrift: Ska finnas på plaggets vänstra bröst. Inga andra funktionsbeteckningar är tillåtna att kombinera med denna.
+Bild 1
 
-Beskrivning: SKYDDSVAKT ¦ Svart botten med gul text, maximalt yttermått 110 x 33 mm. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1.
+[bild:pmfs-2017-09/p41.webp@360]
 
-Ärmemblem
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Ärmemblem | Ärmemblem ska finnas på samtliga unifomsplagg som bärs synliga. De ska antingen vara ¦ – fast monterade som tygmärke på båda ärmar eller ¦ – löstagbar svart armbindel med tryckt ärmemblem på båda ärmar. Armbindel får vara försedd med bevakningsföretagets och/eller uppdragsgivarens logotyp. ¶ Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen. ¶ Ärmemblem får bäras på samtliga jackor, skjortor, pikétröjor etc. | SKYDDSVAKT, rektangulärt märke med böjd övre kant på svart botten bestående av en sköld med lilla riksvapnet lagd över två korsande fasces vilande på eklöv. Ovanför skölden texten SKYDDS och under skölden texten VAKT med gul text. Broderat i gult, svart och blått garn. ¶ Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2. |
 
-Bärandeföreskrift: Ärmemblem ska finnas på samtliga unifomsplagg som bärs synliga. De ska antingen vara ¦ – fast monterade som tygmärke på båda ärmar eller ¦ – löstagbar svart armbindel med tryckt ärmemblem på båda ärmar. Armbindel får vara försedd med bevakningsföretagets och/eller uppdragsgivarens logotyp.
+Bild 2
 
-Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen.
+[bild:pmfs-2017-09/p43.webp@315]
 
-Ärmemblem får bäras på samtliga jackor, skjortor, pikétröjor etc.
-
-Beskrivning: SKYDDSVAKT, rektangulärt märke med böjd övre kant på svart botten bestående av en sköld med lilla riksvapnet lagd över två korsande fasces vilande på eklöv. Ovanför skölden texten SKYDDS och under skölden texten VAKT med gul text. Broderat i gult, svart och blått garn.
-
-Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2.
-
-Företagsemblem
-
-Bärandeföreskrift: 10 mm nedanför ärmemblem ska, i förekommande fall, bevakningsföretagets och/eller uppdragsgivarens logotyp finnas. Valfria färger. Inga andra emblem är tillåtna.
-
-Beskrivning: Maximalt mått av 90 x 45 mm.
-
-Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt.
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Företagsemblem | 10 mm nedanför ärmemblem ska, i förekommande fall, bevakningsföretagets och/eller uppdragsgivarens logotyp finnas. Valfria färger. Inga andra emblem är tillåtna. | Maximalt mått av 90 x 45 mm. ¶ Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. |
 
 @appendix Bilaga 12 – Varselväst för skyddsvakt
-Varselväst
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Varselväst | Får bäras vid all tjänstgöring. Om tjänstgöring kräver synlighet enligt EN 471 klass 2 ska västen vara utformad enligt bild 3. I annat fall får en midjekort väst med synlighet enligt klass 1 bäras, se bild 4. Västen får även förses med text ”ARBETSLEDARE”. | Fluorescerande gul väst med reflexer. SKYDDSVAKT tryckt i reflekterande material på blå botten fram- och baktill på plagget. Bottenplattan ska vara blå enligt NCS27015-R90B. Se bild 3 och 4. |
 
-Bärandeföreskrift: Får bäras vid all tjänstgöring. Om tjänstgöring kräver synlighet enligt EN 471 klass 2 ska västen vara utformad enligt bild 3. I annat fall får en midjekort väst med synlighet enligt klass 1 bäras, se bild 4. Västen får även förses med text ”ARBETSLEDARE”.
+Bild 3 och Bild 4
 
-Beskrivning: Fluorescerande gul väst med reflexer. SKYDDSVAKT tryckt i reflekterande material på blå botten fram- och baktill på plagget. Bottenplattan ska vara blå enligt NCS27015-R90B. Se bild 3 och 4.
+[bild:pmfs-2017-09/p44.webp@295]

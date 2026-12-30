@@ -597,3 +597,25 @@ html[data-theme="dark"] .fav-star-mini{color:#264D39}
 /* Allmänna råd i myndighetsföreskrifter: egen ruta under föreskriftstexten. */
 .advice{margin:.9em 0 .2em;padding:.7em .9em .15em;border-left:3px solid var(--border);background:var(--soft);border-radius:0 10px 10px 0}
 .advice-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--secondary);margin:0 0 .5em}
+
+/* Tabellrader i föreskrifter som är omskrivna till text */
+.paragraph-content p.row-name{margin-top:1.15em;padding-top:.75em;border-top:1px solid var(--border)}
+.paragraph-content p.row-name strong{font-weight:700}
+.paragraph-content p.row-sub-name{margin-top:.9em;margin-bottom:.15em}
+.paragraph-content p.row-sub-name strong{font-weight:600}
+
+/* Tabeller och bilder i föreskrifter, uppställda som i originalet */
+.fs-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.2em 0 1em}
+.fs-table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:.9em;line-height:1.4;background:var(--panel)}
+.fs-table th,.fs-table td{border:1px solid var(--secondary);padding:6px 8px;vertical-align:top;text-align:left;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.fs-table th{font-weight:700;background:var(--soft)}
+.fs-table td:first-child{font-weight:600}
+.fs-table td p,.paragraph-content .fs-table td p{margin:0 0 .5em;font-weight:inherit}
+.fs-table td p:last-child,.paragraph-content .fs-table td p:last-child{margin-bottom:0}
+.fs-table td:first-child p~p,.fs-table td:first-child .fs-cell-img~p{font-weight:400}
+.fs-table p.fs-cell-sub{margin:.7em 0 .15em}.fs-table p.fs-cell-sub:first-child{margin-top:0}
+.fs-cell-img{margin:.3em 0 .5em}
+.fs-img{display:block;max-width:100%;height:auto;background:#fff;border-radius:2px}
+.fs-table .fs-img{max-width:100%}
+.fs-figure{margin:.6em 0 1em;overflow-x:auto}
+.fs-table.fs-wide{min-width:560px}

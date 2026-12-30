@@ -71,7 +71,7 @@ laws.forEach((law,li)=>{
       const group=groupOf.get(String(item.number));
       const heading=group&&group.origin!=='kapitel'?group.title:'';
       paras.push([li,ch.number,String(item.number),title||heading]);
-      const texts=(item.versions||[item]).map(v=>v.text);
+      const texts=(item.versions||[item]).map(v=>String(v.text||'').replace(/\[bild:[^\]]*\]/g,' '));
       const terms=new Set(words([...texts,title,heading,ch.title].join(' ')));
       for(const t of terms){if(!postings.has(t))postings.set(t,[]);postings.get(t).push(ordinal);}
       for(const text of texts){

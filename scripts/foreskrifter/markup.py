@@ -34,7 +34,8 @@ def read(text):
     def flush():
         nonlocal buf
         paras=[p for p in re.split(r'\n\s*\n','\n'.join(buf).strip()) if p.strip()]
-        paras=[re.sub(r'\s*\n\s*',' ',p).replace(' ¦ ','\n').strip() for p in paras]
+        # tabellstycken (rader som börjar med |) behåller sina rader och sina ¦
+        paras=[p.strip() if p.lstrip().startswith('|') else re.sub(r'\s*\n\s*',' ',p).replace(' ¦ ','\n').strip() for p in paras]
         text='\n\n'.join(paras);buf=[]
         if cur is None:return
         if cur[0]=='preamble':o['preamble']=text

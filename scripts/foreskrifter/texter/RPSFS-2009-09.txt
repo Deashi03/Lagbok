@@ -20,17 +20,12 @@ Regler om motorsport i terräng finns i Rikspolisstyrelsens föreskrifter och al
 § 1
 I dessa föreskrifter används följande beteckningar med nedan angiven betydelse.
 
-Beteckning ¦ Betydelse
-
-Bananläggning ¦ Det område som innefattar bana, publikområden, uppställningsplatser för tävlings-, uppvisningsutrycknings- och bärgningsfordon, utryckningsvägar och övriga anordningar som krävs enligt dessa föreskrifter.
-
-Bana ¦ Den del av bananläggningen på vilken tävling eller uppvisning i motorsport genomförs. I banan ingår även bandepå.
-
-Parkeringsdepå ¦ En plats för uppställning av tävlingsfordon eller uppvisningsfordon under pågående tävling eller uppvisning.
-
-Postering ¦ Den plats där flaggposter och/eller andra funktionärer enligt banritningen ska uppehålla sig under pågående tävling.
-
-Riskområde ¦ Det område på eller vid banan inom vilket tävlingsfordon eller uppvisningsfordon kan förekomma.
+|! Beteckning | Betydelse |
+| Bananläggning | Det område som innefattar bana, publikområden, uppställningsplatser för tävlings-, uppvisningsutrycknings- och bärgningsfordon, utryckningsvägar och övriga anordningar som krävs enligt dessa föreskrifter. |
+| Bana | Den del av bananläggningen på vilken tävling eller uppvisning i motorsport genomförs. I banan ingår även bandepå. |
+| Parkeringsdepå | En plats för uppställning av tävlingsfordon eller uppvisningsfordon under pågående tävling eller uppvisning. |
+| Postering | Den plats där flaggposter och/eller andra funktionärer enligt banritningen ska uppehålla sig under pågående tävling. |
+| Riskområde | Det område på eller vid banan inom vilket tävlingsfordon eller uppvisningsfordon kan förekomma. |
 
 = 3 kap. Banors lokalisering och tekniska utförande
 
@@ -83,17 +78,17 @@ Arrangören ansvarar för att åskådare eller andra personer som uppehåller si
 
 Riskområdets storlek bestäms genom att beräkna uppbromsningssträckan i varje punkt av banan för det snabbaste fordonet. Fordonet beräknas kunna avvika med 30 grader åt vardera sidan i fordonets körriktning.
 
-V² Uppbromsningssträckan (U) beräknas enligt formeln U =
+[bild:rpsfs-2009-09/b3-1.webp@221]
 
-K
+Uppbromsningssträckan (U) beräknas enligt formeln U = V²/K
 
 V är hastigheten uttryckt i km/h och K är en konstant för beräkning av stoppsträckan på plan mark med en viss friktion.
 
 För K ska följande värden användas.
 
-Hårt packad snö och is Lös snö (mindre än 30 cm) ¦ 50 75
-
-Övrigt ¦ 150
+| Hårt packad snö och is | 50 |
+| Lös snö (mindre än 30 cm) | 75 |
+| Övrigt | 150 |
 
 I bilagan finns tabell över uppbromsningssträckan vid olika hastigheter. Vid arrangemang där fordon enbart färdas rakt fram en kortare sträcka, högst 500 meter, får området beräknas med en vinkel av 30 grader, 15 grader åt vardera sidan från respektive ”körfälts” mitt (två banor, exempelvis dragracing). Längden av riskområdet efter mål ska minst motsvara uppbromsningssträckan för det snabbaste fordonet vid målgång.
 
@@ -147,9 +142,21 @@ Barriären ska vara förankrad om dess egenvikt inte är tillräcklig för att t
 Vid tävling eller uppvisning vintertid kan även snövallar av minst den omfattning som anges i 8-10 §§ användas som barriär.
 
 § 9
-Vid banavsnitt där fordonets hastighet är högre än 60 km/h ska skyddsvallar av snö samt bevakningsvägar anordnas enligt figur 1 vid orört snötäcke under en meter och vid orört snötäcke över en meter enligt figur 1 b. Vid banavsnitt där fordonens hastighet är lägre än 60 km/h, ska skyddsvallar av snö samt bevakningsvägar anordnas enligt fig. 2 vid orört snötäcke under en meter och vid orört snötäcke över en meter enligt figur 2 b.
+Vid banavsnitt där fordonets hastighet är högre än 60 km/h ska skyddsvallar av snö samt bevakningsvägar anordnas enligt figur 1 vid orört snötäcke under en meter och vid orört snötäcke över en meter enligt figur 1 b.
+
+[bild:rpsfs-2009-09/b5-2.webp@360]
+
+[bild:rpsfs-2009-09/b5-1.webp@360]
+
+Vid banavsnitt där fordonens hastighet är lägre än 60 km/h, ska skyddsvallar av snö samt bevakningsvägar anordnas enligt fig. 2 vid orört snötäcke under en meter och vid orört snötäcke över en meter enligt figur 2 b.
+
+[bild:rpsfs-2009-09/b6-2.webp@360]
+
+[bild:rpsfs-2009-09/b6-3.webp@360]
 
 Vid tävling med motorcykel på isbana får skyddsvallar och/eller upptagningsnät anordnas enligt fig. 3 och 4.
+
+[bild:rpsfs-2009-09/b6-1.webp@360]
 
 § 10
 En skyddsvall av snö får inte begjutas med vatten.
@@ -197,6 +204,8 @@ Avståndet mellan en bankant och avspärrningen ska vara minst sex meter. Mellan
 Allmänna råd
 
 Om den särskilda skyddsanordningen utgörs av ett naturligt hinder enligt 4 kap. 4 § och publiken befinner sig minst två meter över banan får avståndet mellan bankanten och avspärrningen minskas till tre meter och avståndet mellan skyddsanordningen (släntkrön) och avspärrningen minskas till en meter.
+
+[bild:rpsfs-2009-09/b8-1.webp@191]
 
 Vid en speedwaytävling med motorcykel får avståndet mellan bankanten eller den särskilda skyddsanordningen och avspärrningen minskas till två meter.
 
@@ -347,4 +356,34 @@ Rikspolisstyrelsen får, om särskilda skäl föreligger, medge undantag från d
 @transitions 
 Denna författning träder i kraft den 1 augusti 2010 då Rikspolisstyrelsens föreskrifter om motorsport på bana (RPSFS 2000:23, FAP 512-1), ska upphöra att gälla.
 
-@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Thomas Eriksson / (Rättsavdelningen) / Uppbromsningssträckan (U) i meter / vid olika hastigheter / V² / U = / ( ) / K / Konstant (K) / 150 75 50 / 6 12 18 / 11 21 32 / 17 32 49 / 24 48 72 / 33 65 98 / 43 85 128 / 54 108 162 / 67 133 200 / 81 161 242 / 96 192 288 / 113 225 338 / 131 261 392 / 151 300 450 / 171 341 512 / 193 385 578 / 216 432 648 / 241 481 722 / 267 533 800 / 294 588 882 / 323 645 968 / 353 705 1058 / 384 768 1152 / 417 833 1250 / 600 1200 1800
+@signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Thomas Eriksson / (Rättsavdelningen)
+
+@appendix Bilaga
+Uppbromsningssträckan (U) i meter vid olika hastigheter (U = V²/K)
+
+|! Hastighet (V) km/h | Konstant (K) {3} |
+|! | 150 | 75 | 50 |
+| 30 | 6 | 12 | 18 |
+| 40 | 11 | 21 | 32 |
+| 50 | 17 | 32 | 49 |
+| 60 | 24 | 48 | 72 |
+| 70 | 33 | 65 | 98 |
+| 80 | 43 | 85 | 128 |
+| 90 | 54 | 108 | 162 |
+| 100 | 67 | 133 | 200 |
+| 110 | 81 | 161 | 242 |
+| 120 | 96 | 192 | 288 |
+| 130 | 113 | 225 | 338 |
+| 140 | 131 | 261 | 392 |
+| 150 | 151 | 300 | 450 |
+| 160 | 171 | 341 | 512 |
+| 170 | 193 | 385 | 578 |
+| 180 | 216 | 432 | 648 |
+| 190 | 241 | 481 | 722 |
+| 200 | 267 | 533 | 800 |
+| 210 | 294 | 588 | 882 |
+| 220 | 323 | 645 | 968 |
+| 230 | 353 | 705 | 1058 |
+| 240 | 384 | 768 | 1152 |
+| 250 | 417 | 833 | 1250 |
+| 300 | 600 | 1200 | 1800 |

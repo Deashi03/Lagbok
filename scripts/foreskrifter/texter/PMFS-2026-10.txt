@@ -17,25 +17,16 @@ Funktionsvapen omfattas endast av bestämmelserna i 4–6, 9 och 11–16 §§. F
 § 2
 Ord och uttryck som används i dessa föreskrifter och allmänna råd har samma betydelse som i förordningen (1996:31) om statliga myndigheters skjutvapen m.m. Därutöver används följande uttryck med nedan angiven betydelse.
 
-Begrepp ¦ Innebörd
-
-Behörighetsprov ¦ Myndighetens prov för att kontrollera att den som ska tilldelas eller har tilldelats skjutvapen har tillräckliga kunskaper och färdigheter för att hantera vapnet.
-
-Funktionsvapen ¦ Skjutvapen som används för utskjutning av ickepenetrerande projektiler, t.ex. tårgas-, rök- eller distraktionsgranater, gummiprojektiler o.dyl.
-
-Förstärkningsvapen ¦ Gevär, automatkarbiner, kulsprutor, kulsprutepistoler och därmed jämförliga skjutvapen som inte är funktionsvapen eller endast används för att avliva djur med stöd av djurskyddslagen (2018:1192) eller jaktlagstiftningen (jaktvapen).
-
-Förvaring ¦ Ordinarie förvaring eller förvaring i vissa fall enligt 15–18 §§ dessa föreskrifter och allmänna råd.
-
-Mobil medförandeanordning ¦ Tillgreppsskyddad anordning för medförande av förstärkningsvapen och funktionsvapen i tjänstefordon eller tjänstebåt under tjänstgöring.
-
-Myndigheten ¦ Kustbevakningen, Polismyndigheten, Säkerhetspolisen eller Tullverket.
-
-Ordinarie förvaring ¦ Förvaring av skjutvapen i utrymmen som Polismyndigheten eller annan statlig myndighet disponerar enligt 11 § förordningen (1996:31) om statliga myndigheters skjutvapen m.m. respektive 4 kap. Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2005:9) om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition, FAP 943-1.
-
-Skjutvapen ¦ Tjänstepistol, förstärkningsvapen och funktionsvapen.
-
-Ständig uppsikt ¦ Den som tilldelats skjutvapnet eller någon annan befattningshavare som i sina arbetsuppgifter har ansvar för skjutvapnet, har kontroll över skjutvapnet och kan uppmärksamma och vidta åtgärder för att förhindra obehörig åtkomst eller annan förlust.
+|! Begrepp | Innebörd |
+| Behörighetsprov | Myndighetens prov för att kontrollera att den som ska tilldelas eller har tilldelats skjutvapen har tillräckliga kunskaper och färdigheter för att hantera vapnet. |
+| Funktionsvapen | Skjutvapen som används för utskjutning av ickepenetrerande projektiler, t.ex. tårgas-, rök- eller distraktionsgranater, gummiprojektiler o.dyl. |
+| Förstärkningsvapen | Gevär, automatkarbiner, kulsprutor, kulsprutepistoler och därmed jämförliga skjutvapen som inte är funktionsvapen eller endast används för att avliva djur med stöd av djurskyddslagen (2018:1192) eller jaktlagstiftningen (jaktvapen). |
+| Förvaring | Ordinarie förvaring eller förvaring i vissa fall enligt 15–18 §§ dessa föreskrifter och allmänna råd. |
+| Mobil medförandeanordning | Tillgreppsskyddad anordning för medförande av förstärkningsvapen och funktionsvapen i tjänstefordon eller tjänstebåt under tjänstgöring. |
+| Myndigheten | Kustbevakningen, Polismyndigheten, Säkerhetspolisen eller Tullverket. |
+| Ordinarie förvaring | Förvaring av skjutvapen i utrymmen som Polismyndigheten eller annan statlig myndighet disponerar enligt 11 § förordningen (1996:31) om statliga myndigheters skjutvapen m.m. respektive 4 kap. Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2005:9) om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition, FAP 943-1. |
+| Skjutvapen | Tjänstepistol, förstärkningsvapen och funktionsvapen. |
+| Ständig uppsikt | Den som tilldelats skjutvapnet eller någon annan befattningshavare som i sina arbetsuppgifter har ansvar för skjutvapnet, har kontroll över skjutvapnet och kan uppmärksamma och vidta åtgärder för att förhindra obehörig åtkomst eller annan förlust. |
 
 # Tilldelning av tjänstepistol eller förstärkningsvapen   <<B10.5>>
 

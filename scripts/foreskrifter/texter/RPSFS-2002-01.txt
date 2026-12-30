@@ -73,7 +73,7 @@ Denna författning träder i kraft den 1 april 2002 då Rikspolisstyrelsens för
 @appendix Bilaga 1
 Grundutbildning för parkeringsvakter
 
-Ämne: Yrkesetik
+▪ Ämne: Yrkesetik
 
 Mål: Deltagarna skall efter utbildningen ha fått en god yrkesetisk grund att utgå ifrån i sitt arbete. Deltagarna skall även i viss mån kunna förutse och identifiera de moraliska dilemman som en parkeringsvakt kan ställas inför vid tjänsteutövning.
 
@@ -83,7 +83,7 @@ Innehåll: - Värderingar, människosyn och bemötande
 
 Genomförande: Diskussioner och rollspel. Analys av situationer som bygger på verkliga händelser. Ämnet bör ledas av en utbildad etikhandledare.
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Mål: Deltagarna skall efter utbildningen ha sådana juridiska kunskaper att de på ett fullgott sätt kan tillämpa de regler som styr en parkeringsvakts arbete.
 
@@ -125,7 +125,7 @@ Genomförande: Problembaserad inlärning med utgångspunkt från verklighetsbase
 
 Undervisningen skall ledas av en person med minst tio poäng i juridik eller motsvarande, t.ex. genomgånget polisprogram vid Polishögskolan.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Mål: Efter genomgången utbildning skall deltagarna kunna ge första hjälpen.
 
@@ -135,7 +135,7 @@ Innehåll: - LABC (livshotande läge, andning, blödning och chock)
 
 Genomförande: Teori och praktiska övningar. Ämnet skall ledas av en legitimerad sjuksköterska eller annan person med motsvarande kunskap i ämnet.
 
-Ämne: Olaga diskriminering och mänskliga beteenden
+▪ Ämne: Olaga diskriminering och mänskliga beteenden
 
 Mål: Deltagarna skall efter utbildningen ha kunskap om vad som avses med olaga diskriminering och de värderingar som denna lagstiftning bygger på. De skall också ha fått kunskaper om olika mänskliga beteenden.
 
@@ -143,7 +143,7 @@ Innehåll: - 16 kap. 9 § brottsbalken m.m.
 
 Genomförande: Utifrån rättsfall skall brottet olaga diskriminering analyseras. Skillnader i tänkesätt och beteende som kan ha sin grund i människors trosbekännelse, nationella eller etniska ursprung belyses.
 
-Ämne: Konflikthantering med kommunikation
+▪ Ämne: Konflikthantering med kommunikation
 
 Mål: Målet är att ge deltagarna grundläggande kunskaper i konflikthantering och kommunikation.
 
@@ -155,7 +155,7 @@ Innehåll: - Konflikthantering och annan yrkespsykologi
 
 Genomförande: Rollspel, instruktion och teori. Momentet skall ledas av en instruktör som med godkänt resultat genomgått Rikspolisstyrelsens instruktörsutbildning i ämnet konflikthantering med kommunikation och självskydd.
 
-Ämne: Problemorienterat arbete / förebyggande arbete
+▪ Ämne: Problemorienterat arbete / förebyggande arbete
 
 Mål: Deltagarna skall förstå och kunna tillämpa ett problemorienterat förhållningssätt i arbetet som parkeringsvakt.
 
@@ -163,7 +163,7 @@ Innehåll: - Problemorienterad arbetsmetod
 
 Genomförande: Gruppdiskussioner om hur ordningsstörningar och andra problem som har anknytning till parkeringsvaktens arbetsområde kan förebyggas.
 
-Ämne: Myndigheters roller
+▪ Ämne: Myndigheters roller
 
 Mål: Deltagarna skall efter utbildningen ha fått en grundläggande kunskap om rättsväsendet i allmänhet och om Polisens, Vägverkets och kommunernas organisationer, roller och samverkansformer i parkeringsärenden i synnerhet.
 
@@ -181,7 +181,7 @@ Innehåll: - Polisens organisation och roll
 
 Genomförande: Föreläsningar och diskussioner.
 
-Ämne: Rapportering
+▪ Ämne: Rapportering
 
 Mål: Deltagarna skall efter utbildningen vara väl förtrogna med rapporteringsrutiner och metoder samt ha färdigheter i att utföra dem på ett korrekt sätt. Deltagarna skall dessutom ha förståelse för anledningar till bestridande och utredningsproblematiken.
 
@@ -189,7 +189,7 @@ Innehåll: Rapporteringsrutiner och metoder.
 
 Genomförande: Föreläsning, instruktion och problemlösning av verkliga fallbeskrivningar.
 
-Ämne: Praktik med handledning
+▪ Ämne: Praktik med handledning
 
 Mål: Deltagaren skall efter fullgjord praktik kunna omsätta de teoretiska kunskaperna till de arbetsuppgifter som ankommer på parkeringsvakt i kommunal parkeringsövervakning.
 
@@ -197,7 +197,7 @@ Innehåll: Praktisk handledning i övervakning av efterlevnanden av föreskrifte
 
 Genomförande: Praktiken leds av en erfaren och lämplig parkeringsvakt.
 
-Ämne: Kunskapsprov
+▪ Ämne: Kunskapsprov
 
 Genomförande: Deltagarna skall för att bli godkända klara såväl ett skriftligt som ett praktiskt prov. Det praktiska provet bör utformas som ett rollspel där deltagarna på ett lämpligt sätt skall lösa verklighetsbaserade händelser.
 
@@ -206,7 +206,7 @@ Beräknad tidsåtgång för grundutbildning: 18 dagar
 @appendix Bilaga 2
 Vidareutbildning för parkeringsvakter
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Mål: Deltagarna bör efter utbildningen ha förståelse för och känna till trafiklagstiftningen som gäller fordons vikt och dimensionsbestämmelser, vägars bärighetsklasser och föreskrifter därom samt villkor för transporter efter beslut om undantag från generella bestämmelser.
 
@@ -218,7 +218,7 @@ Innehåll: - Trafikförordning (1998:1276)
 
 Genomförande: Föreläsningar, problembaserad inlärning och seminariediskussioner med utgångspunkt från verklighetsbaserade händelser.
 
-Ämne: Trafiksäkerhet och bevakning av tunga, breda och långa transporter
+▪ Ämne: Trafiksäkerhet och bevakning av tunga, breda och långa transporter
 
 Mål: Deltagaren bör ha efter utbildningen ha goda kunskaper och färdigheter i att ge anvisningar för trafiken i syfte att garantera trafiksäkerheten vid bevakningen av tunga, långa och breda transporter.
 
@@ -236,7 +236,7 @@ Innehåll: - Metoder
 
 Genomförande: Föreläsning, instruktion, problemlösning av verkliga fallbeskrivningar och praktiska övningar. Momenten bör ledas av polis.
 
-Ämne: Kunskapsprov
+▪ Ämne: Kunskapsprov
 
 Genomförande: Deltagarna bör för att bli godkända klara ett skriftligt kunskapsprov bl. a. i form av verklighetsbaserade fallbeskrivningar.
 
@@ -245,31 +245,19 @@ Beräknad tidsåtgång för vidareutbildning: 4 dagar
 @appendix Bilaga 3
 Tjänstetecken för parkeringsvakter
 
-Emblem, broderat
+|! Typ | Placering |
+| Emblem, broderat ¶ Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara broderat i gult silke på en platta av svart kläde. | På kavaj och kappa. Fastsytt på vänster sida i brösthöjd. |
+| Emblem, vävt ¶ Samma som broderat emblem men vävt i gult och svart bomullsgarn. | På skjorta och skyddsbeklädnad. Fastsytt på vänster sida i brösthöjd. |
+| Emblem, dekal ¶ Samma som broderat emblem men utfört som dekal med screentryck i gul och svart färg. | På regnkappa. Fastsvetsat på bröstets vänstra sida i bröstfickshöjd. |
 
-Typ: Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara broderat i gult silke på en platta av svart kläde.
-
-Placering: På kavaj och kappa. Fastsytt på vänster sida i brösthöjd.
-
-Emblem, vävt
-
-Typ: Samma som broderat emblem men vävt i gult och svart bomullsgarn.
-
-Placering: På skjorta och skyddsbeklädnad. Fastsytt på vänster sida i brösthöjd.
-
-Emblem, dekal
-
-Typ: Samma som broderat emblem men utfört som dekal med screentryck i gul och svart färg.
-
-Placering: På regnkappa. Fastsvetsat på bröstets vänstra sida i bröstfickshöjd.
+[bild:rpsfs-2002-01/b10-1.webp@275]
 
 @appendix Bilaga 4
 Tjänstetecken för väktare hos ett auktoriserat bevakningsföretag som förordnats som parkeringsvakt
 
-Emblem, metall
+|! Typ | Placering |
+| Emblem, metall ¶ Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara utfört i metall på svart botten med gul text och bård samt försedd med fästanordning. | Emblemet skall bäras synligt på väster sida i brösthöjd. |
 
-Typ: Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara utfört i metall på svart botten med gul text och bård samt försedd med fästanordning.
-
-Placering: Emblemet skall bäras synligt på väster sida i brösthöjd.
+[bild:rpsfs-2002-01/b11-1.webp@242]
 
 @signature På Rikspolisstyrelsens vägnar / STEN HECKSCHER / Ken Petersson / (Polishögskolan)

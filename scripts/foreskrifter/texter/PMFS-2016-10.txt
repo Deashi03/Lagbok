@@ -31,9 +31,21 @@ I Arbetsmiljöverkets föreskrifter om åtgärder mot våld och hot i arbetsmilj
 § 6
 Vid ingripande som syftar till att med hjälpmedel stoppa ett fordon eller annat transportmedel ska följande beteckningar med nedan angiven betydelse användas.
 
-Endast sådan spikmatta respektive sådant fordonsnät som godkänts av Polismyndigheten får användas.¹ Betydelse Spikmatta, fordonsnät och fast hinder. En anordning som syftar till att väsentligt försvåra ett fordons fortsatta färd genom att punktera fordonets däck. En anordning som fångar upp ett fordon i rörelse i syfte att hindra dess fortsatta färd. En av polisen tillfälligt placerad anordning som blockerar vägen och som syftar till att hindra ett fordons fortsatta färd. Körning med ett polisfordon efter ett flyende fordon i syfte att stoppa den flyendes fortsatta färd eller att ta reda på vart den flyende tar vägen. Fordon där föraren medvetet försöker undkomma polismän som förföljer fordonet. Ett fordon där föraren endast utför manövrar för att undkomma oupptäckta polismän som utför spaning mot fordonet omfattas inte av definitionen. Åtgärd som syftar till att hindra fortsatt färd med ett fordon genom att polisen med hjälp av fordon, under färd, stänger in det förföljda fordonet, mellan flera polisfordon eller mellan ett eller flera polisfordon och en annan avgränsning och därigenom hindrar fortsatt färd. Åtgärd som syftar till att hindra fortsatt färd med ett fordon. Det sker genom att polisen med fordon fysiskt tränger ett flyende fordon och därigenom tvingar det att stanna.
+Endast sådan spikmatta respektive sådant fordonsnät som godkänts av Polismyndigheten får användas.¹
+
+|! Beteckning | Betydelse |
+| Tekniska hjälpmedel | Spikmatta, fordonsnät och fast hinder. |
+| Spikmatta | En anordning som syftar till att väsentligt försvåra ett fordons fortsatta färd genom att punktera fordonets däck. |
+| Fordonsnät² | En anordning som fångar upp ett fordon i rörelse i syfte att hindra dess fortsatta färd. |
+| Fast hinder | En av polisen tillfälligt placerad anordning som blockerar vägen och som syftar till att hindra ett fordons fortsatta färd. |
+| Förföljande | Körning med ett polisfordon efter ett flyende fordon i syfte att stoppa den flyendes fortsatta färd eller att ta reda på vart den flyende tar vägen. |
+| Flyende fordon | Fordon där föraren medvetet försöker undkomma polismän som förföljer fordonet. Ett fordon där föraren endast utför manövrar för att undkomma oupptäckta polismän som utför spaning mot fordonet omfattas inte av definitionen. |
+| Stängning | Åtgärd som syftar till att hindra fortsatt färd med ett fordon genom att polisen med hjälp av fordon, under färd, stänger in det förföljda fordonet, mellan flera polisfordon eller mellan ett eller flera polisfordon och en annan avgränsning och därigenom hindrar fortsatt färd. |
+| Prejning | Åtgärd som syftar till att hindra fortsatt färd med ett fordon. Det sker genom att polisen med fordon fysiskt tränger ett flyende fordon och därigenom tvingar det att stanna. |
 
 ¹ Polismyndighetens förteckning över godkända särskilda hjälpmedel vid våldsanvändning inom Polisen, A239.092/2015.
+
+² Får användas endast av Nationella insatsstyrkan.
 
 # Förföljande, stängning och prejning   <<B14.0>>
 

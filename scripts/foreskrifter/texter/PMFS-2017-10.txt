@@ -1195,7 +1195,7 @@ Polismyndigheten får om särskilda skäl finns efter ansökan medge undantag fr
 @appendix Bilaga 1 – Väktargrundutbildning
 Del 1 (88) och del 2 (40) 128 lektionstimmar Del 1 = 88 lektionstimmar
 
-Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet.
+▪ Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet.
 
 Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningsföretag, FAP 573-1.
 
@@ -1207,7 +1207,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning i grupp. Syftet m
 
 Beräknad tid: 8 timmar.
 
-Ämne: Bevakningsjuridik
+▪ Ämne: Bevakningsjuridik
 
 Innehåll: 2 kap. regeringsformen, FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1.
 
@@ -1223,7 +1223,7 @@ Deltagaren ska också kunna redogöra för vad som särskilt ska beaktas vid ing
 
 Beräknad tid: 16 timmar.
 
-Ämne: Arbetsmiljö
+▪ Ämne: Arbetsmiljö
 
 Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö
 
@@ -1233,7 +1233,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussion i 
 
 Beräknad tid: 2 timmar
 
-Ämne: Bevakningstjänst
+▪ Ämne: Bevakningstjänst
 
 Innehåll: Stationär och ronderande bevakning såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
 
@@ -1243,7 +1243,7 @@ Genomförande: Målet ska uppnås dels genom teoretisk undervisning, dels genom 
 
 Beräknad tid: 10 timmar.
 
-Ämne: Tekniska hjälpmedel vid bevakningen
+▪ Ämne: Tekniska hjälpmedel vid bevakningen
 
 Innehåll: Tekniska hjälpmedel vid bevakningen såsom fordon, värdeväskor, övervakningskameror, larmcentral, larmbågar och andra förekommande larmanordningar.
 
@@ -1253,7 +1253,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och genom praktis
 
 Beräknad tid: 8 timmar.
 
-Ämne: Brand
+▪ Ämne: Brand
 
 Innehåll: Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
 
@@ -1265,7 +1265,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och genom att del
 
 Beräknad tid: 10 timmar.
 
-Ämne: Yrkesetik och moral
+▪ Ämne: Yrkesetik och moral
 
 Innehåll: Värderingar, människosyn, mental förberedelse för frestelser i bevakningsarbetet.
 
@@ -1277,7 +1277,7 @@ Genomförande: Målet ska uppnås genom att man i diskussioner och rollspel anal
 
 Beräknad tid: 8 timmar.
 
-Ämne: Olaga diskriminering och mänskliga beteenden
+▪ Ämne: Olaga diskriminering och mänskliga beteenden
 
 Innehåll: 16 kap. 10 § brottsbalken och diskrimineringslagen (2008:567).
 
@@ -1289,7 +1289,7 @@ Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning 
 
 Beräknad tid: 4 timmar.
 
-Ämne: Konflikthantering och självskydd
+▪ Ämne: Konflikthantering och självskydd
 
 Innehåll: Konflikthantering och annan yrkespsykologi.
 
@@ -1303,7 +1303,7 @@ Samtliga delar i självskyddsdelen ska ledas av en person som med godkänt resul
 
 Beräknad tid: 8 timmar.
 
-Ämne: Handfängsel
+▪ Ämne: Handfängsel
 
 Innehåll: – 10 § polislagen (1984:387), 4 § Häkteslagen (2010:611) och 9 kap. 12 § denna författning,
 
@@ -1333,7 +1333,7 @@ Eleven ska innan ämnet påbörjas ha genomgått ämnet Konflikthantering och sj
 
 Beräknad tid: 4 timmar.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
@@ -1343,7 +1343,7 @@ Genomförande: Målet ska uppnås genom teori och praktiska övningar och följa
 
 Beräknad tid: 6 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -1359,7 +1359,7 @@ Väktargrundutbildning del 2
 
 Behörig att få tillträde till del 2 är den som har genomgått del 1 enligt denna föreskrift (eller enligt RPSFS 2012:18) med godkänt resultat och som genomgått praktisk yrkesträning enligt 7 kap. 1–2 §§ eller arbetsplatsförlagt lärande enligt 7 kap. 3 §.
 
-Ämne: Bevakningsjuridik
+▪ Ämne: Bevakningsjuridik
 
 Innehåll: 2 kap. regeringsformen, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation över frihetsberövande enligt 10 kap. 1–3 §§ FAP 573-1.
 
@@ -1371,7 +1371,7 @@ Genomförande: Målet ska nås genom att de nödvändiga juridiska kunskaperna l
 
 Beräknad tid: 8 timmar.
 
-Ämne: Bevakningstjänst
+▪ Ämne: Bevakningstjänst
 
 Innehåll: Personligt uppträdande vid stationär och ronderande bevakning, såsom in- och utpasseringskontroll samt industri- och områdesbevakning. Bevakningsinstruktioner, legitimationskontroll och rapportskrivning.
 
@@ -1381,7 +1381,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariedisk
 
 Beräknad tid: 8 timmar.
 
-Ämne: Konflikthantering och självskydd
+▪ Ämne: Konflikthantering och självskydd
 
 Innehåll: Konflikthantering och annan yrkespsykologi.
 
@@ -1395,7 +1395,7 @@ Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resu
 
 Beräknad tid: 8 timmar.
 
-Ämne: Arbetsmiljö
+▪ Ämne: Arbetsmiljö
 
 Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö.
 
@@ -1405,7 +1405,7 @@ Genomförande: Målet ska uppnås genom undervisning och genom att diskutera del
 
 Beräknad tid: 8 timmar.
 
-Ämne: Samhällets rättsvårdande myndigheter
+▪ Ämne: Samhällets rättsvårdande myndigheter
 
 Innehåll: Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation och roll i rättskedjan.
 
@@ -1415,7 +1415,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussioner 
 
 Beräknad tid: 2 timmar.
 
-Ämne: Droger
+▪ Ämne: Droger
 
 Innehåll: Svensk narkotikapolitik, preparatkännedom och symptom.
 
@@ -1425,7 +1425,7 @@ Genomförande: Målet ska uppnås genom undervisning. De vanligaste preparaten s
 
 Beräknad tid: 2 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -1442,7 +1442,7 @@ Beräknad tid: 4 timmar.
 
 Behörig att få tillträde till kursen är den som är tidigare genomgått föreskriven grund- eller fortbildning för väktare.
 
-Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
+▪ Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
 
 Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag samt Polismyndigheten föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
@@ -1452,7 +1452,7 @@ Genomförande: Målet uppnås genom undervisning i grupp. Syftet med bestämmels
 
 Beräknad tid: 2 timmar.
 
-Ämne: Bevakningsjuridik
+▪ Ämne: Bevakningsjuridik
 
 Innehåll: 2 kap. regeringsformen, FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 23 och 24 kap. brottsbalken samt kriterierna för de mest relevanta brotten i denna balk, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387), lagen (1998:150) om allmän kameraövervakning samt dokumentation enligt 10 kap. 1–3 §§ FAP 573-1.
 
@@ -1470,7 +1470,7 @@ Deltagaren ska vidare, med hänsyn till föreskriven rapporterings- och dokument
 
 Beräknad tid: 6 timmar.
 
-Ämne: Arbetsmiljö
+▪ Ämne: Arbetsmiljö
 
 Innehåll: Arbetsmiljölagen (1977:1160) och väktarens arbetsmiljö
 
@@ -1480,7 +1480,7 @@ Genomförande: Målet ska uppnås genom dels teoretisk undervisning och diskussi
 
 Beräknad tid: 2 timmar.
 
-Ämne: Tekniska hjälpmedel vid bevakningen
+▪ Ämne: Tekniska hjälpmedel vid bevakningen
 
 Innehåll: Information om utvecklingen av tekniska hjälpmedel vid bevakning såsom fordon, värdeväskor, övervakningskameror, larmcentraler, larmbågar och andra förekommande larmanordningar.
 
@@ -1490,7 +1490,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och, vid behov, g
 
 Beräknad tid: 2 timmar.
 
-Ämne: Brand
+▪ Ämne: Brand
 
 Innehåll: Räddningstjänstens organisation och roll, brandförlopp, släckteknik, släckmedel och brandsyn.
 
@@ -1502,7 +1502,7 @@ Genomförande: Målet ska uppnås genom undervisning och genom att deltagarna pr
 
 Beräknad tid: 6 timmar.
 
-Ämne: Yrkesetik och moral
+▪ Ämne: Yrkesetik och moral
 
 Innehåll: Värderingar, människosyn samt mental förberedelse för frestelser i bevakningsarbetet.
 
@@ -1514,7 +1514,7 @@ Genomförande: Målet ska uppnås genom att i diskussioner och rollspel analyser
 
 Beräknad tid: 2 timmar.
 
-Ämne: Olaga diskriminering och mänskliga beteenden
+▪ Ämne: Olaga diskriminering och mänskliga beteenden
 
 Innehåll: 16 kap. 9 § brottsbalken och diskrimineringslagen (2008:567).
 
@@ -1526,7 +1526,7 @@ Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning 
 
 Beräknad tid: 1 timme.
 
-Ämne: Konflikthantering och självskydd
+▪ Ämne: Konflikthantering och självskydd
 
 Innehåll: – Konflikthantering och annan yrkespsykologi,
 
@@ -1548,7 +1548,7 @@ Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resu
 
 Beräknad tid: 4 timmar.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
@@ -1560,7 +1560,7 @@ Genomförande: Målet ska uppnås genom teori och praktiska övningar.
 
 Beräknad tid: 3 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -1573,7 +1573,7 @@ Beräknad tid: 2 timmar.
 @appendix Bilaga 3 – Utbildning för föreståndare
 44 lektionstimmar
 
-Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
+▪ Ämne: Regler som styr bevakningsföretagens bevakningsverksamhet
 
 Innehåll: Lag (1974:191) och förordning (1989:149) om bevakningsföretag samt Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal.
 
@@ -1585,7 +1585,7 @@ Utbildningsmomentet ska ledas av en person med 15 högskolepoäng i juridik elle
 
 Beräknad tid: 16 timmar.
 
-Ämne: Föreståndarens roll och ansvar
+▪ Ämne: Föreståndarens roll och ansvar
 
 Innehåll: Föreståndarens ansvar för att företagets verksamhet utförs på ett sakkunnigt och omdömesgillt sätt samt i överensstämmelse med god sed. Föreståndarens skyldighet att se till att företagets personal är laglydig och lämplig, har föreskriven utbildning, uniform och utrustning i övrigt. Föreståndarens kontakter med och ansvar mot länsstyrelsen och kunder.
 
@@ -1599,7 +1599,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och genom rollspe
 
 Beräknad tid: 6 timmar.
 
-Ämne: Arbetsrätt
+▪ Ämne: Arbetsrätt
 
 Innehåll: Lagen (1982:80) om anställningsskydd, lagen (1976:580) om medbestämmande i arbetslivet, arbetsmiljölagen (1977:1160), arbetstidslagen (1982:673), arbetstidsavtal och för bevakningsarbetet relevanta föreskrifter i Arbetsmiljöverkets författningssamling.
 
@@ -1611,7 +1611,7 @@ Utbildningsmomentet ska ledas av en person med 15 poäng i juridik eller med min
 
 Beräknad tid: 6 timmar.
 
-Ämne: Samhällets rättsvårdande myndigheter
+▪ Ämne: Samhällets rättsvårdande myndigheter
 
 Innehåll: Polisens, åklagarmyndighetens, domstolarnas och kriminalvårdens organisation, roller och uppgifter i rättskedjan.
 
@@ -1621,7 +1621,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och diskussioner.
 
 Beräknad tid: 4 timmar.
 
-Ämne: Redovisning och skatterätt
+▪ Ämne: Redovisning och skatterätt
 
 Innehåll: Bokföringslagen (1999:1078), inkomstskattelagen (1999:1229) och lagen (1968:430) om mervärdesskatt m.fl.
 
@@ -1633,7 +1633,7 @@ Utbildningsmomentet ska ledas av en person med 10 poäng i ekonomi eller skatter
 
 Beräknad tid: 8 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -1648,7 +1648,7 @@ Beräknad tid: 4 timmar.
 
 Endast den som är behörig att utföra arbete som väktare eller genomgår utbildning i särskild ordning enligt 7 kap. 2 § 3 st. får antas till utbildningen.
 
-Ämne: Allmänt om värdetransporter
+▪ Ämne: Allmänt om värdetransporter
 
 Innehåll: Lagen (1974:191) och förordningen (1989:149) om bevakningsföretag, arbetsmiljölagen (1977:1160) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
@@ -1658,7 +1658,7 @@ Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridi
 
 Beräknad tid: 4 timmar.
 
-Ämne: Tekniska hjälpmedel vid bevakningen
+▪ Ämne: Tekniska hjälpmedel vid bevakningen
 
 Innehåll: 9 kap. FAP 573-1 med inriktning på värdeväskor, larmcentraler, infärgning m.m.
 
@@ -1668,7 +1668,7 @@ Genomförande: Målet ska uppnås genom både teoretisk och praktiskt undervisni
 
 Beräknad tid: 8 timmar.
 
-Ämne: Arbetsetik och moral
+▪ Ämne: Arbetsetik och moral
 
 Innehåll: Värderingar samt mental förberedelse för de frestelser som kan uppstå i samband med värdetransportarbete. Kunskap om relationen bevakningsföretag, väktare och kund. Hantering av känslig information.
 
@@ -1678,7 +1678,7 @@ Genomförande: Målet ska uppnås genom diskussioner i grupp och rollspel.
 
 Beräknad tid: 6 timmar.
 
-Ämne: Brottsliga angrepp
+▪ Ämne: Brottsliga angrepp
 
 Innehåll: 8 kap. 1, 4, 5, 6, 8 och 12 §§ brottsbalken, rättegångsbalken, Polismyndighetens föreskrifter och allmänna råd om fingeravtryck och annan signalementsupptagning, FAP 473-1 och Polisens och larmcentralers rutiner.
 
@@ -1688,7 +1688,7 @@ Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridi
 
 Beräknad tid: 6 timmar.
 
-Ämne: Riskanalys
+▪ Ämne: Riskanalys
 
 Innehåll: Analys av risker vid värdetransporter, mental förberedelse, trafikförordningen (1998:1276).
 
@@ -1702,7 +1702,7 @@ I den praktiska delen ska deltagaren agera i ett rollspel där deltagaren får t
 
 Beräknad tid: 12 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Skriftligt och praktiskt prov
 
@@ -1719,7 +1719,7 @@ Beräknad tid: 14 timmar.
 
 Endast den som är behörig att utföra arbete som väktare eller genomgår utbildning i särskild ordning enligt 7 kap. 2 § 3 st. får antas till utbildningen.
 
-Ämne: Butikskontroll
+▪ Ämne: Butikskontroll
 
 Innehåll: Begreppen svinn och butikskontroll. Butikskontrollantens uppgifter och roll i arbetet med att minska svinnet i varuhus och butiker.
 
@@ -1731,7 +1731,7 @@ Genomförande: Målet bör uppnås genom teoretisk undervisning i grupp.
 
 Beräknad tid: 2 timmar.
 
-Ämne: Bevakningsjuridik
+▪ Ämne: Bevakningsjuridik
 
 Innehåll: FN:s konvention om barnets rättigheter, 24 kap. 7 § andra stycket rättegångsbalken, 35 § lagen (1964:167) med särskilda bestämmelser om unga lagöverträdare, 27 kap. 4 § RB, 8, 12, 23 och 24 kap. brottsbalken, 14 § lagen (1964:163) om införande av brottsbalken, 10 § första stycket 2, 19 § första stycket 1 och 29 § polislagen (1984:387).
 
@@ -1747,7 +1747,7 @@ Genomförande: Målet ska uppnås genom att innehållet i de nämnda bestämmels
 
 Beräknad tid: 10 timmar.
 
-Ämne: Dokumentationsskyldighet
+▪ Ämne: Dokumentationsskyldighet
 
 Innehåll: 10 kap. Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
@@ -1757,7 +1757,7 @@ Genomförande: Deltagaren ska, med beaktande av föreskriven rapporteringsskyldi
 
 Beräknad tid: 4 timmar.
 
-Ämne: Förenklad handläggningsrutin vid snatteri
+▪ Ämne: Förenklad handläggningsrutin vid snatteri
 
 Innehåll: Polismyndighetens föreskrifter och allmänna råd om en förenklad handläggningsrutin avseende snatteribrott, FAP 400-3.
 
@@ -1767,7 +1767,7 @@ Genomförande: Målet ska uppnås genom dels teoretisk undervisning genom att de
 
 Beräknad tid: 4 timmar.
 
-Ämne: Konflikthantering och självskydd i butiksmiljö
+▪ Ämne: Konflikthantering och självskydd i butiksmiljö
 
 Innehåll: Konflikthantering, taktiskt uppträdande och agerande i samband med ingripande i butiksmiljö. Säkerhetstänkande och placering av gripen i väntan på polis. Självskydd och användande av handfängsel.
 
@@ -1781,7 +1781,7 @@ Samtliga moment i självskyddsdelen ska ledas av en person som med godkänt resu
 
 Beräknad tid: 8 timmar.
 
-Ämne: Butikskontrollens utförande och tillvägagångssätt vid snatteri
+▪ Ämne: Butikskontrollens utförande och tillvägagångssätt vid snatteri
 
 Innehåll: Information om de vanligaste tillvägagångssätten vid snatteri i butik, vilka som snattar och varför. Butikskontrollens utförande. Uppdragsgivarens önskemål om butikskontrollens utförande och de gränser lagstiftningen anger.
 
@@ -1795,7 +1795,7 @@ Utbildningsmomentet ska läras ut av en person med god erfarenhet av arbete som 
 
 Beräknad tid: 8 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -1810,7 +1810,7 @@ Beräknad tid: 4 timmar.
 
 Endast den som är behörig att utföra arbete som väktare och har utfört bevakning i minst två år får antas till utbildningen.
 
-Ämne: Regler som styr bevakning av enskild person för dennes skydd
+▪ Ämne: Regler som styr bevakning av enskild person för dennes skydd
 
 Innehåll: 24 kap. 1, 4, 5 och 6 §§ brottsbalken, 24 kap. 7 § andra stycket rättegångsbalken, 10 § första stycket 2 och 29 § polislagen (1984:387) och Polismyndighetens föreskrifter och allmänna råd om bevakningsföretag och bevakningspersonal, FAP 573-1.
 
@@ -1822,7 +1822,7 @@ Genomförande: Utbildningsmomentet ska ledas av en person med 15 poäng i juridi
 
 Beräknad tid: 8 timmar.
 
-Ämne: Arbetsetik och moral
+▪ Ämne: Arbetsetik och moral
 
 Innehåll: Förtroendet, förhållandet och integritet mellan kunden och personskyddsväktaren. Information om s.k. insiderbrott och sekretess.
 
@@ -1832,7 +1832,7 @@ Genomförande: Målet ska nås genom seminariediskussioner och rollspel.
 
 Beräknad tid: 8 timmar.
 
-Ämne: Risk- och hotbildsanalys
+▪ Ämne: Risk- och hotbildsanalys
 
 Innehåll: Analys av hotbilder och risker.
 
@@ -1844,7 +1844,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariedisk
 
 Beräknad tid: 6 timmar.
 
-Ämne: Förarutbildning
+▪ Ämne: Förarutbildning
 
 Innehåll: Trafiklagstiftning, 24 kap. 1, 4, 5 och 6 §§ brottsbalken och bilförarutbildning.
 
@@ -1858,7 +1858,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och praktisk övn
 
 Beräknad tid: 16 timmar.
 
-Ämne: Konflikthantering och självskydd
+▪ Ämne: Konflikthantering och självskydd
 
 Innehåll: Övning i konflikthantering och självskydd. Mental förberedelse och stresshantering.
 
@@ -1870,7 +1870,7 @@ Med utgångspunkt i Polismyndighetens handbok i självskydd ska lämpliga metode
 
 Beräknad tid: 6 timmar.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Innehåll: ABCDE och grundläggande HLR bestående av HLR-utbildning, hjärtstartarutbildning (AED) samt luftvägsstopputbildning.
 
@@ -1880,7 +1880,7 @@ Genomförande: Målet ska uppnås genom teori och praktiska övningar. Ämnet sk
 
 Beräknad tid: 4 timmar.
 
-Ämne: Taktiskt uppträdande
+▪ Ämne: Taktiskt uppträdande
 
 Innehåll: Taktiskt utförande av bevakning av enskild person för dennes skydd.
 
@@ -1892,7 +1892,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning och seminariediskuss
 
 Beräknad tid: 8 timmar.
 
-Ämne: Avrapportering och dokumentation
+▪ Ämne: Avrapportering och dokumentation
 
 Innehåll: Avrapportering och dokumentation.
 
@@ -1902,7 +1902,7 @@ Genomförande: Teoretisk undervisning och praktisk övning.
 
 Beräknad tid: 4 timmar.
 
-Ämne: Samverkan med polis
+▪ Ämne: Samverkan med polis
 
 Innehåll: Samverkan med polis vid bevakning av enskild person för dennes skydd.
 
@@ -1914,7 +1914,7 @@ Genomförande: Teoretisk undervisning.
 
 Beräknad tid: 2 timmar.
 
-Ämne: Praktisk övning
+▪ Ämne: Praktisk övning
 
 Innehåll: En sammanfattning av samtliga ämnen.
 
@@ -1926,7 +1926,7 @@ Genomförande: Deltagaren ska genomföra ett fingerat personskyddsuppdrag. Uppdr
 
 Beräknad tid: 14 timmar.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Skriftligt och praktiskt prov.
 
@@ -1942,6 +1942,8 @@ Batonger som uppfyller kraven i avsnitt 1 och 2 får bäras av väktare som geno
 1. Teknisk beskrivning av gummibatong för väktare
 
 Väktare får när han eller hon utför bevakning endast bära och använda gummibatong med egenskaper enligt följande. Färg: svart Format:
+
+[bild:pmfs-2017-10/p74.webp@360]
 
 Material:
 
@@ -1980,7 +1982,7 @@ Väktare får när han eller hon utför bevakning endast bära och använda expa
 @appendix Bilaga 8 – Utbildning i expanderbar batong
 10 lektionstimmar
 
-Ämne: Expanderbar batong och konflikthantering
+▪ Ämne: Expanderbar batong och konflikthantering
 
 Innehåll: 24 kap. brottsbalken och 10 § 2 polislagen (1984:387), jfr 29 § samma lag, samt batongtekniker och moment i form av
 
@@ -2025,7 +2027,7 @@ Beräknad tid: 10 timmar.
 
 Endast den som är behörig att utföra arbete som väktare, ordningsvakt eller skyddsvakt får antas till utbildningen.
 
-Ämne: Allmän hundkunskap
+▪ Ämne: Allmän hundkunskap
 
 Innehåll: Hundens sinnen, fattningsförmåga och beteenden.
 
@@ -2037,7 +2039,7 @@ Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning m
 
 Beräknad tid: 6 timmar.
 
-Ämne: Hunden och lagen
+▪ Ämne: Hunden och lagen
 
 Innehåll: 24 kap. 1 § brottsbalken, lagen (2007:1150) om tillsyn över hundar och katter, jaktlagen (1987:259) och andra författningar som innehåller bestämmelser om hundar.
 
@@ -2049,7 +2051,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och seminariedisk
 
 Beräknad tid: 4 timmar.
 
-Ämne: Lydnadsdressyr
+▪ Ämne: Lydnadsdressyr
 
 Innehåll: Genomgång av momenten platsliggning, skottoberördhet, linförighet, framförgående, inkallning, hopp över hinder m.m.
 
@@ -2061,7 +2063,7 @@ Utbildningsmomentet ska ledas av en person, med god erfarenhet från bevakning m
 
 Beräknad tid: 8 timmar.
 
-Ämne: Skyddstjänst
+▪ Ämne: Skyddstjänst
 
 Innehåll: Avvärjande av överfall, visitation, transport av frihetsberövad.
 
@@ -2071,7 +2073,7 @@ Genomförande: Målet ska uppnås genom praktisk träning i avvärjande av över
 
 Beräknad tid: 13 timmar.
 
-Ämne: Tillämpade övningar
+▪ Ämne: Tillämpade övningar
 
 Innehåll: Lydnadsdressyr och skyddstjänst.
 
@@ -2279,7 +2281,7 @@ Endast den som får antas till utbildningen som är behörig att utföra arbete 
 
 – skyddsvakt.
 
-Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
+▪ Ämne: Innehav och förvaring av bevaknings- och utbildningsföretags och väktares skjutvapen
 
 Innehåll: 2 kap. 3, 13 §§, 3 kap. 7 §, 9 kap. 2 § vapenlagen (1996:67), 1 kap. 3 § och 17 kap. 1 § vapenförordningen (1996:70) samt 6 kap. Polismyndighetens föreskrifter och allmänna råd om vapenlagstiftningen, FAP 551-3 m.fl. 4 kap. 2–5 §§, 10 §, 7 kap. 1 § 1-5 Polismyndighetens föreskrifter och allmänna råd om Polisens och andra statliga myndigheters förvaring och transport av skjutvapen och ammunition, FAP 943-1) och bilaga 12 i denna författning.
 
@@ -2291,7 +2293,7 @@ Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridi
 
 Beräknad tid: 5 timmar.
 
-Ämne: Väktares bärande och användande av skjutvapen
+▪ Ämne: Väktares bärande och användande av skjutvapen
 
 Innehåll: 24 kap. 1 och 5 §§ brottsbalken, 9 kap. 8 § och bilaga 12 till denna författning.
 
@@ -2303,7 +2305,7 @@ Utbildningsmomentet ska ledas av en person med minst 15 högskolepoäng i juridi
 
 Beräknad tid: 8 timmar.
 
-Ämne: Vapenkunskap
+▪ Ämne: Vapenkunskap
 
 Innehåll: Tjänstevapnets konstruktion och funktion. Vapenvård, ammunitionsverkan och säkerhetsregler vid vapenhantering.
 
@@ -2315,7 +2317,7 @@ Utbildningsmomentet ska ledas av en person som med godkänt resultat har genomg�
 
 Beräknad tid: 3 timmar.
 
-Ämne: Vapenhantering – Allmänna grunder
+▪ Ämne: Vapenhantering – Allmänna grunder
 
 Innehåll: Ladda och patron ur. Riktmedel, siktbild, grepp om vapnet, skjutställning, avfyringsteknik, precisionsskjutning, nödvärnsdrag (utan tidskrav), uppföljning av skottet och andning. Åtgärder vid eldavbrott och magasinsbyte. Repetition av generella säkerhetsregler samt säkerhetsregler på skjutbanan.
 
@@ -2327,7 +2329,7 @@ Utbildningsmomentet ska ledas av en person som med godkänt resultat har genomg�
 
 Beräknad tid: 4 timmar.
 
-Ämne: Vapenhantering – Färdighetsträning
+▪ Ämne: Vapenhantering – Färdighetsträning
 
 Innehåll: Se ”Allmänna grunder i vapenhantering”. Tillkommer nödvärnsdrag (med tidskrav) eldgivning från låg färdigställning (med tidskrav), alternativa skjutställningar, enhandsskjutning, ficklampstekniker (skjutning under sämre ljusförhållanden), skydd och skyl. Genom drillen som metod bygga upp ett automatiserat beteende vid färdighetsträningen och på så sätt uppnå stresstålighet i vapenhanteringen hos deltagaren.
 
@@ -2337,7 +2339,7 @@ Genomförande: Utbildningsmomentet ska i denna del ledas av en person som med go
 
 Beräknad tid: 12 timmar.
 
-Ämne: Vapenhantering – Beslutsträning
+▪ Ämne: Vapenhantering – Beslutsträning
 
 Innehåll: Vapenanvändning med stöd av 24 kap 1 och 5 §§ brottsbalken. Teoretisk kunskap om adekvata nödvärnssituationer förstärks genom att deltagaren får uppleva att agera i motsvarande situation på ett så verklighetsnära sätt som möjligt. Deltagaren får i realistiska övningar träna på att tolka situationen, fatta adekvata beslut och därefter verkställa dem i syfte att lösa situationen. Upplevelsebaserade övningar i syfte att tydliggöra mänsklig förmåga respektive begränsning.
 
@@ -2349,7 +2351,7 @@ Deltagaren ska öva på sådana situationer under så realistiska förhållanden
 
 Beräknad tid: 8 timmar.
 
-Ämne: Kompetensprov
+▪ Ämne: Kompetensprov
 
 Innehåll: Skriftligt prov på deltagarnas kunskap om den del av nödvärnsrätten som ger stöd för väktare att i vissa fall använda skjutvapen och de författningsbestämmelser som reglerar bevaknings- och utbildningsföretags och väktares möjligheter att få tillstånd att inneha skjutvapen och hur vapnen ska förvaras.
 
@@ -2457,7 +2459,7 @@ Den som ska genomgå kursen ska först ha läst in Polishögskolans utbildningsm
 
 Examination ska ske praktiskt och teoretiskt i olika moment under kursen. För att bli godkänd krävs närvaro vid samtliga moment och att deltagaren examinerats med godkänt resultat.
 
-Ämne: Juridik
+▪ Ämne: Juridik
 
 Innehåll: – Polislagen 8,10 §§.
 
@@ -2471,7 +2473,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning. Ämnet ska ledas av
 
 Beräknad tid: 2 timmar.
 
-Ämne: Teknik och taktik
+▪ Ämne: Teknik och taktik
 
 Innehåll: Information om
 
@@ -2493,7 +2495,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning. Utbildningsmomentet
 
 Beräknad tid: 2 timmar.
 
-Ämne: Praktisk övning
+▪ Ämne: Praktisk övning
 
 Innehåll: Målet ska nås genom praktisk övning med OC-spray.
 
@@ -2736,6 +2738,8 @@ Anteckna i förekommande fall beträffande bevakning med hund;
 – hund, registreringsnummer, prövad och godkänd, datum.
 
 @appendix Bilaga 16 – Funktionsbeteckning för väktare
+[bild:pmfs-2017-10/p103.webp@269]
+
 Funktionsbeteckning
 
 1. Funktionsbeteckningens bottenplatta ska vara 90 millimeter lång och 30 millimeter hög.
