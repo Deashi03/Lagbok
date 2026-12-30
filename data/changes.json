@@ -6258,5 +6258,35 @@
 ],
 "changed": [],
 "removed": []
+},
+{
+"date": "2026-12-30",
+"sfs": "2009:1426",
+"name": "Förordningen med instruktion för Livsmedelsverket",
+"new": false,
+"amendedBy": "2026:1912",
+"added": [],
+"changed": [
+[
+"0",
+"8 a"
+]
+],
+"removed": []
+},
+{
+"date": "2026-12-30",
+"sfs": "2009:1464",
+"name": "Förordningen med instruktion för Statens jordbruksverk",
+"new": false,
+"amendedBy": "2026:1911",
+"added": [],
+"changed": [
+[
+"0",
+"14 a"
+]
+],
+"removed": []
 }
 ]
