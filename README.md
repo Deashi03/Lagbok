@@ -242,3 +242,7 @@ Läsaren har en enda innehållsknapp, utan föregående/nästa länkar eller ver
 - **Tidigare PDF-visning av FAP är borttagen.** Gamla länkar till `#/fap/…` leder till texten. Varje föreskrift har en länk till originalet hos myndigheten.
 - Texterna är omvandlade från myndigheternas PDF-filer och granskade. Tabeller är omskrivna till löpande text, och bilder och blanketter återges inte. Källtexterna ligger i `scripts/foreskrifter/texter/` och beskrivs i `scripts/foreskrifter/README.md`. Föreskrifterna uppdateras inte automatiskt.
 - Ny version och serviceworker-cache så att befintliga installationer får uppdateringen.
+
+## Version 1.8.1
+- **Tydligare tabeller i föreskrifterna:** tabeller som är omskrivna till text visar nu varje rads namn i fetstil med en avdelare, och underposter (t.ex. Byxa m/07, SPT) och stycken i cellerna står för sig i stället för att flyta ihop. Gäller bl.a. polisens uniformer, ordningsvakter, skyddsvakter och bevakningsföretag. I källtexterna märks radnamn med `▪` och underposter med `▫`.
+- Ny version och serviceworker-cache.

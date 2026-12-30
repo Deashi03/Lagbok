@@ -1,6 +1,6 @@
 # Granskning av lagtexten
 
-Datum: 2026-12-29. 5164 författningar.
+Datum: 2026-12-30. 5164 författningar.
 
 ## Siffror
 
@@ -8,7 +8,7 @@ Datum: 2026-12-29. 5164 författningar.
 - förordningar med lag: 1902
 - länkade hänvisningar %: 98.0
 - kommande upphävande: 19
-- paragraf som ännu inte trätt i kraft: 2381
+- paragraf som ännu inte trätt i kraft: 2380
 - tidigare lydelse utan datum (visas som tidigare): 46
 - träder i kraft när regeringen bestämmer: 379
 - upphävd paragraf (visas förminskad): 3597
@@ -60,7 +60,7 @@ Datum: 2026-12-29. 5164 författningar.
 - 2004:46 10:11
 - 1995:1554 4:16
 
-### paragraf som ännu inte trätt i kraft (2381)
+### paragraf som ännu inte trätt i kraft (2380)
 - 2014:801 13:11 a
 - 2014:801 13:13.11 a.1
 - 2014:801 13:25

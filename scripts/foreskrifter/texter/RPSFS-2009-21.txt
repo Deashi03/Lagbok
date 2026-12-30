@@ -279,7 +279,7 @@ Grundutbildning för sjöfarts- och/eller hamnskyddskontrollanter
 
 I denna författning avses med en lektionstimme 45 minuter. Det antal lektionstimmar som anvisas hindrar inte att olika ämnen integreras med varandra. Vid behov får innehållet i utbildningen kompletteras med andra relevanta författningar vilka här ej har angivits.
 
-Ämne: Introduktion till ämnet sjöfartsskydd och hamnskydd och funktionen som sjöfarts- och/eller hamnskyddskontrollant
+▪ Ämne: Introduktion till ämnet sjöfartsskydd och hamnskydd och funktionen som sjöfarts- och/eller hamnskyddskontrollant
 
 Innehåll: Bl.a. Europaparlamentets och rådets förordning (EG) nr 725/2004 av den 31 mars 2004 om förbättrat sjöfartsskydd på fartyg och i hamnanläggningar, lagen (2004:487) om sjöfartsskydd, förordningen (2004:283) om sjöfartsskydd, lagen (2006:1209) om hamnskydd och förordningen (2006:1213) om hamnskydd, 13 kap. brottsbalken och lagen (2003:148) om straff för terroristbrott.
 
@@ -289,7 +289,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 2 lektionstimmar.
 
-Ämne: Specifika regler som styr sjöfarts- och hamnskyddskontrollanternas arbeten
+▪ Ämne: Specifika regler som styr sjöfarts- och hamnskyddskontrollanternas arbeten
 
 Innehåll: Bl.a. EG-förordningen nr 725/2004 inklusive SOLAS och ISPS-koden, lagen om sjöfartsskydd, förordningen om sjöfartsskydd, lagen om hamnskydd, förordningen om hamnskydd, förarbeten inom sjöfarts- och hamnskyddet samt Rikspolisstyrelsens föreskrifter och allmänna råd om förordnande av sjöfarts- och hamnskyddskontrollanter, tystnadsplikt enl. 30 § lagen om sjöfartsskydd och 8 kap. 3 § lagen om hamnskydd samt skyddsplaner.
 
@@ -299,7 +299,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 16 lektionstimmar.
 
-Ämne: Allmänna regler för sjöfarts- och hamnskyddskontrollanternas arbete
+▪ Ämne: Allmänna regler för sjöfarts- och hamnskyddskontrollanternas arbete
 
 Innehåll: Bl.a. Europakonventionen, 2 kap. regeringsformen, 24 kap. 7 § andra stycket rättegångsbalken (RB) (envarsgripande), 27 kap. 4 § RB (beslag), 19 § lagen om sjöfartsskydd och 4 kap. 6 § lagen om hamnskydd (dokumentation), 17 kap. 1 § brottsbalken (BrB) (våld och hot mot tjänsteman), 23 och 24 kap. BrB (bl.a. nödvärn och nöd), 13 kap. BrB, lagen (2003:148) om straff för terroristbrott m.m. samt rekvisiten för andra för kontrollverksamheten relevanta brott, 10 § första stycket 4 och andra stycket, 19 § första stycket 1 och 29 § polislagen (1984:387) (rätten att bruka våld och skyddsvisitation).
 
@@ -309,7 +309,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 19 lektionstimmar.
 
-Ämne: Säkerhetshot, hotbilder, profilering m.m.
+▪ Ämne: Säkerhetshot, hotbilder, profilering m.m.
 
 Innehåll: Aktuella säkerhetshot och hotbilder, igenkännande av egenskaper och beteendemönster hos personer som sannolikt hotar säkerheten, inspektions-, kontroll- och övervakningsteknik, metoder för hantering av och kontroll av folkmassor.
 
@@ -319,7 +319,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning.
 
 Beräknad tid: 4 lektionstimmar.
 
-Ämne: Dokumentkontroll
+▪ Ämne: Dokumentkontroll
 
 Innehåll: Dokument som kan förekomma i kontrollverksamheten, t.ex. rese-, gods- och identitetshandlingar.
 
@@ -329,7 +329,7 @@ Genomförande: Genomgång och förevisning av dokument som kan förekomma i kont
 
 Beräknad tid: 2 lektionstimmar.
 
-Ämne: Förbjudna/farliga föremål och ämnen, metoder och tekniska hjälpmedel i kontrollarbetet m.m.
+▪ Ämne: Förbjudna/farliga föremål och ämnen, metoder och tekniska hjälpmedel i kontrollarbetet m.m.
 
 Innehåll: Igenkännande och upptäckt av vapen samt andra farliga och förbjudna föremål, farliga ämnen och anordningar, CBRNE, metoder för visitation av personer, personliga tillhörigheter, bagage, last och fartygsförråd, användning av utrustning och system, d.v.s. tekniska hjälpmedel, som används i kontrollarbetet, teknik och tillvägagångssätt för att kringgå skyddsåtgärder, provning, kalibrering och underhåll av utrustning och system, inspektions-, kontroll och övervakningsteknik.
 
@@ -339,7 +339,7 @@ Genomförande: Målet ska nås genom teoretisk undervisning och praktiska övnin
 
 Beräknad tid: 16 lektionstimmar.
 
-Ämne: Yrkesetik
+▪ Ämne: Yrkesetik
 
 Innehåll: Värderingar, människosyn, begreppsdefinitioner t.ex. etik och moral.
 
@@ -347,7 +347,7 @@ Mål: Deltagarna ska efter utbildningsmomentet ha fått en god yrkesetisk grund 
 
 Beräknad tid: 2 lektionstimmar.
 
-Ämne: Olaga diskriminering och mänskliga beteenden
+▪ Ämne: Olaga diskriminering och mänskliga beteenden
 
 Innehåll: 16 kap. 9 § BrB och diskrimineringslagen (2008:567).
 
@@ -357,7 +357,7 @@ Genomförande: Målet ska uppnås genom problembaserad inlärning, undervisning 
 
 Beräknad tid: 2 lektionstimmar.
 
-Ämne: Konflikthantering, självskydd, handfängsel och expanderbar batong
+▪ Ämne: Konflikthantering, självskydd, handfängsel och expanderbar batong
 
 Innehåll: - konflikthantering och annan yrkespsykologi,
 
@@ -395,7 +395,7 @@ Förflyttningsövningar och händelsestyrda övningar ska ingå som metod.
 
 Beräknad tid: 14 lektionstimmar.
 
-Ämne: Akutsjukvård
+▪ Ämne: Akutsjukvård
 
 Innehåll: - LABC (livshotande läge, andning, blödning och chock),
 
@@ -407,7 +407,7 @@ Genomförande: Målet ska uppnås genom teoretisk undervisning och om möjligt p
 
 Beräknad tid: 1 lektionstimme.
 
-Ämne: Skriftligt och praktiskt prov
+▪ Ämne: Skriftligt och praktiskt prov
 
 Innehåll: Ett skriftligt prov med frågor som tar sikte på de ämnen som behandlats under utbildningen och ett praktiskt prov.
 
@@ -420,13 +420,13 @@ Totalt 80 lektionstimmar
 @appendix Bilaga 2
 Tjänstetecken för sjöfartsskyddskontrollanter
 
-Funktionsbeteckningar
+▪ Funktionsbeteckningar
 
 Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
 
 Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
 
-Emblem
+▪ Emblem
 
 Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
 
@@ -435,13 +435,13 @@ Placering: Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför fu
 @appendix Bilaga 3
 Tjänstetecken för hamnskyddskontrollanter
 
-Funktionsbeteckningar
+▪ Funktionsbeteckningar
 
 Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
 
 Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
 
-Emblem
+▪ Emblem
 
 Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
 

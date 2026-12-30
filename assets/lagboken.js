@@ -990,7 +990,7 @@
 /* Lagboken: snabb offlinevänlig juridisk läsapp utan externa JavaScript-beroenden. */
 (function () {
   'use strict';
-  const APP_VERSION='1.8.0';
+  const APP_VERSION='1.8.1';
   const $ = (sel, root=document) => root.querySelector(sel);
   const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
   const view = $('#view');
@@ -1502,6 +1502,9 @@
       if(ordered)return '<div class="legal-item"><span class="legal-item-number">'+html(ordered[1])+'.</span>'+
         '<div class="legal-item-body">'+linkify(ordered[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';
       // Strecksatser och bokstavspunkter i föreskrifter ("– text", "a) text") får hängande indrag.
+      // Tabellrader i föreskrifter: "▪ Namn" är radens namn och "▫ Namn" en underpost; resten av stycket är vanlig text.
+      const row=isFs(meta.sfs)&&/^([▪▫])\s+([^\n]*)(?:\n([\s\S]*))?$/.exec(p);
+      if(row)return '<p class="'+(row[1]==='▪'?'row-name':'row-sub-name')+'"><strong>'+linkify(row[2],meta.sfs,ch.number)+'</strong>'+(row[3]?'<br>'+linkify(row[3],meta.sfs,ch.number).replace(/\n/g,'<br>'):'')+'</p>';
       const dash=isFs(meta.sfs)&&/^(–|-|•|[a-zåäö]\))\s+([\s\S]*)$/.exec(p);
       if(dash)return '<div class="legal-item"><span class="legal-item-number">'+html(dash[1])+'</span>'+
         '<div class="legal-item-body">'+linkify(dash[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';

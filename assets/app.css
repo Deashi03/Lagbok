@@ -597,3 +597,9 @@ html[data-theme="dark"] .fav-star-mini{color:#264D39}
 /* Allmänna råd i myndighetsföreskrifter: egen ruta under föreskriftstexten. */
 .advice{margin:.9em 0 .2em;padding:.7em .9em .15em;border-left:3px solid var(--border);background:var(--soft);border-radius:0 10px 10px 0}
 .advice-label{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--secondary);margin:0 0 .5em}
+
+/* Tabellrader i föreskrifter som är omskrivna till text */
+.paragraph-content p.row-name{margin-top:1.15em;padding-top:.75em;border-top:1px solid var(--border)}
+.paragraph-content p.row-name strong{font-weight:700}
+.paragraph-content p.row-sub-name{margin-top:.9em;margin-bottom:.15em}
+.paragraph-content p.row-sub-name strong{font-weight:600}
