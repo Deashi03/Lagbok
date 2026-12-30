@@ -54,10 +54,12 @@ Bilagor: Pupillometer bilaga 1 Protokoll över ögonundersökning vid misstanke 
 @signature På Rikspolisstyrelsens vägnar / STEN HECKSCHER / Lennart Bernhardsson / (Polisbyrån)
 
 @appendix Bilaga 1
-Lagbokens anmärkning: Bilagan består av en bild eller blankett och återges inte här. Se originalet.
+[bild:rpsfs-1999-04/s3.webp@700]
+
+[bild:rpsfs-1999-04/s4.webp@700]
 
 @appendix Bilaga 2
-Lagbokens anmärkning: Bilagan består av en bild eller blankett och återges inte här. Se originalet.
+[bild:rpsfs-1999-04/s5.webp@700]
 
 @appendix Bilaga 3
-Lagbokens anmärkning: Bilagan består av en bild eller blankett och återges inte här. Se originalet.
+[bild:rpsfs-1999-04/s6.webp@700]

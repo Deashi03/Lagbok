@@ -420,32 +420,32 @@ Totalt 80 lektionstimmar
 @appendix Bilaga 2
 Tjänstetecken för sjöfartsskyddskontrollanter
 
-▪ Funktionsbeteckningar
+|! Typ | Placering |
+| Funktionsbeteckningar ¶ Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”. | Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats. |
+| Emblem ¶ Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”. | Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen. |
 
-Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
+Bild nr 1
 
-Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
+[bild:rpsfs-2009-21/b15-1.webp@360]
 
-▪ Emblem
+Bild nr 2
 
-Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
-
-Placering: Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen.
+[bild:rpsfs-2009-21/b15-2.webp@193]
 
 @appendix Bilaga 3
 Tjänstetecken för hamnskyddskontrollanter
 
-▪ Funktionsbeteckningar
+|! Typ | Placering |
+| Funktionsbeteckningar ¶ Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”. | Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats. |
+| Emblem ¶ Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”. | Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen. |
 
-Typ: Funktionsbeteckningar i metall eller tyg. Funktionsbeteckningen ska vara utförd på svart botten med gul text och bård samt försedd med fästanordning. ”Bild nr 1”.
+Bild nr 1
 
-Placering: Funktionsbeteckningen ska bäras fastsatt på bröstets vänstra sida ovanför bröstfickan eller på motsvarande plats.
+[bild:rpsfs-2009-21/b16-2.webp@360]
 
-▪ Emblem
+Bild nr 2
 
-Typ: Emblem i metall eller tyg. Emblemet ska vara utfört på svart botten med gult emblem och bård samt försett med fästanordning. ”Bild nr 2”.
-
-Placering: Emblemet ska bäras fastsatt på bröstets vänstra sida nedanför funktionsbeteckningen.
+[bild:rpsfs-2009-21/b16-1.webp@193]
 
 @appendix Bilaga 4
 1. Teknisk beskrivning av expanderbar batong
@@ -548,12 +548,27 @@ Kriterier för godkännande av expanderbar batong enligt tabell 1.
 
 Tabell 1
 
-Böjprovning: Fbp, tvärsnitt 1 > 11,0 kN ¦ Fbm, tvärsnitt 1 > 1,5 kN ¦ Fbp, tvärsnitt 2 > 12,5 kN ¦ Fbm, tvärsnitt 2 > 15,0 kN
-
-Dragprovning: Fdm > 25,0 kN
-
-Hårdhetsprovning: HV30 > 350
+|! Provningsmetod | Storhet | Godkännande kriterium |
+| Böjprovning | Fbp, tvärsnitt 1 ¦ Fbm, tvärsnitt 1 ¦ Fbp, tvärsnitt 2 ¦ Fbm, tvärsnitt 2 | > 11,0 kN ¦ > 1,5 kN ¦ > 12,5 kN ¦ > 15,0 kN |
+| Dragprovning | Fdm | > 25,0 kN |
+| Hårdhetsprovning | HV30 | > 350 |
 
 Kravspecifikation mekaniska prov, expanderbar batong
+
+Figur A1.
+
+[bild:rpsfs-2009-21/a1.webp@360]
+
+Figur A2.
+
+[bild:rpsfs-2009-21/a2.webp@359]
+
+Figur A3.
+
+[bild:rpsfs-2009-21/a3.webp@360]
+
+Figur A4.
+
+[bild:rpsfs-2009-21/a4.webp@276]
 
 @signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Lars Sjöberg / (Rättsavdelningen)

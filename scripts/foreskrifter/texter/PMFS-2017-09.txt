@@ -1149,6 +1149,8 @@ Färg: svart
 
 Format:
 
+[bild:pmfs-2017-09/p37.webp@360]
+
 Material:
 
 1. Gummi – homogent utan blåsor ¦ för handtaget: svart yt- eller genomfärgat naturgummi hårdhetsgrad 70–75 grader IRH ¦ för övrigt: svart naturgummi, hårdhetsgrad ca 60 grader IRH.
@@ -1254,35 +1256,27 @@ Visir ska
 @appendix Bilaga 11 – Tjänstetecken för och utmärkning av skyddsvakt
 Skyddsvakt som är arbetsledare får även bära armbindel, axelmarkering eller bricka som visar hans eller hennes funktion.
 
-▪ Funktionsbeckning bröst
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Funktionsbeckning bröst | Ska finnas på plaggets vänstra bröst. Inga andra funktionsbeteckningar är tillåtna att kombinera med denna. | SKYDDSVAKT ¦ Svart botten med gul text, maximalt yttermått 110 x 33 mm. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1. |
 
-Bärandeföreskrift: Ska finnas på plaggets vänstra bröst. Inga andra funktionsbeteckningar är tillåtna att kombinera med denna.
+Bild 1
 
-Beskrivning: SKYDDSVAKT ¦ Svart botten med gul text, maximalt yttermått 110 x 33 mm. Broderat märke eller bricka av metall med gul text och svart botten. Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får funktionsbeteckningen utföras på ett för uppgiften lämpligt sätt. Se bild 1.
+[bild:pmfs-2017-09/p41.webp@360]
 
-▪ Ärmemblem
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Ärmemblem | Ärmemblem ska finnas på samtliga unifomsplagg som bärs synliga. De ska antingen vara ¦ – fast monterade som tygmärke på båda ärmar eller ¦ – löstagbar svart armbindel med tryckt ärmemblem på båda ärmar. Armbindel får vara försedd med bevakningsföretagets och/eller uppdragsgivarens logotyp. ¶ Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen. ¶ Ärmemblem får bäras på samtliga jackor, skjortor, pikétröjor etc. | SKYDDSVAKT, rektangulärt märke med böjd övre kant på svart botten bestående av en sköld med lilla riksvapnet lagd över två korsande fasces vilande på eklöv. Ovanför skölden texten SKYDDS och under skölden texten VAKT med gul text. Broderat i gult, svart och blått garn. ¶ Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2. |
 
-Bärandeföreskrift: Ärmemblem ska finnas på samtliga unifomsplagg som bärs synliga. De ska antingen vara ¦ – fast monterade som tygmärke på båda ärmar eller ¦ – löstagbar svart armbindel med tryckt ärmemblem på båda ärmar. Armbindel får vara försedd med bevakningsföretagets och/eller uppdragsgivarens logotyp.
+Bild 2
 
-Ärmemblem ska alltid vara placerade centrerat 50 mm nedanför ärmkullen.
+[bild:pmfs-2017-09/p43.webp@315]
 
-Ärmemblem får bäras på samtliga jackor, skjortor, pikétröjor etc.
-
-Beskrivning: SKYDDSVAKT, rektangulärt märke med böjd övre kant på svart botten bestående av en sköld med lilla riksvapnet lagd över två korsande fasces vilande på eklöv. Ovanför skölden texten SKYDDS och under skölden texten VAKT med gul text. Broderat i gult, svart och blått garn.
-
-Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. Se bild 2.
-
-▪ Företagsemblem
-
-Bärandeföreskrift: 10 mm nedanför ärmemblem ska, i förekommande fall, bevakningsföretagets och/eller uppdragsgivarens logotyp finnas. Valfria färger. Inga andra emblem är tillåtna.
-
-Beskrivning: Maximalt mått av 90 x 45 mm.
-
-Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt.
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Företagsemblem | 10 mm nedanför ärmemblem ska, i förekommande fall, bevakningsföretagets och/eller uppdragsgivarens logotyp finnas. Valfria färger. Inga andra emblem är tillåtna. | Maximalt mått av 90 x 45 mm. ¶ Om bevakningsuppdraget innebär krav på flamskyddad klädsel eller liknande får emblemet utföras på ett för uppgiften lämpligt sätt. |
 
 @appendix Bilaga 12 – Varselväst för skyddsvakt
-▪ Varselväst
+|! Tjänstetecken | Bärandeföreskrift | Beskrivning |
+| Varselväst | Får bäras vid all tjänstgöring. Om tjänstgöring kräver synlighet enligt EN 471 klass 2 ska västen vara utformad enligt bild 3. I annat fall får en midjekort väst med synlighet enligt klass 1 bäras, se bild 4. Västen får även förses med text ”ARBETSLEDARE”. | Fluorescerande gul väst med reflexer. SKYDDSVAKT tryckt i reflekterande material på blå botten fram- och baktill på plagget. Bottenplattan ska vara blå enligt NCS27015-R90B. Se bild 3 och 4. |
 
-Bärandeföreskrift: Får bäras vid all tjänstgöring. Om tjänstgöring kräver synlighet enligt EN 471 klass 2 ska västen vara utformad enligt bild 3. I annat fall får en midjekort väst med synlighet enligt klass 1 bäras, se bild 4. Västen får även förses med text ”ARBETSLEDARE”.
+Bild 3 och Bild 4
 
-Beskrivning: Fluorescerande gul väst med reflexer. SKYDDSVAKT tryckt i reflekterande material på blå botten fram- och baktill på plagget. Bottenplattan ska vara blå enligt NCS27015-R90B. Se bild 3 och 4.
+[bild:pmfs-2017-09/p44.webp@295]

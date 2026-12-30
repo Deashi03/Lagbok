@@ -1,7 +1,7 @@
 /* Lagboken: snabb offlinevänlig juridisk läsapp utan externa JavaScript-beroenden. */
 (function () {
   'use strict';
-  const APP_VERSION='1.8.1';
+  const APP_VERSION='1.9.0';
   const $ = (sel, root=document) => root.querySelector(sel);
   const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
   const view = $('#view');
@@ -399,7 +399,7 @@
       '<a class="button" href="'+attr(sourceUrl(meta.sfs))+'" target="_blank" rel="noopener noreferrer">Officiell källa ↗</a></div>'+
       (readTarget(meta.sfs)&&readTarget(meta.sfs).label?'<a class="continue-row compact" data-link="1" href="'+attr(readTarget(meta.sfs).url)+'"><span class="continue-icon" aria-hidden="true">↻</span><div class="grow"><div class="row-title">Fortsätt där du var</div><div class="row-sub">'+html(readTarget(meta.sfs).label)+'</div></div><span class="chevron">›</span></a>':'')+
       futureNotice(data)+repealNotice(data)+preambleHtml(data)+lawRelations(meta)+
-      '<p class="small muted">Appen visar den lydelse som gäller i dag enligt källans markeringar. Kommande lydelser visas under respektive paragraf. '+(isFs(meta.sfs)?'Texten är omvandlad från myndighetens PDF; tabeller, bilder och bilagor kan vara förenklade. Kontrollera alltid mot originalet under Officiell källa.':'Kontrollera alltid mot Svensk författningssamling vid rättslig användning.')+'</p></div>';
+      '<p class="small muted">Appen visar den lydelse som gäller i dag enligt källans markeringar. Kommande lydelser visas under respektive paragraf. '+(isFs(meta.sfs)?'Texten är omvandlad från myndighetens PDF; tabeller och bilder visas som i originalet. Kontrollera alltid mot originalet under Officiell källa.':'Kontrollera alltid mot Svensk författningssamling vid rättslig användning.')+'</p></div>';
   }
   // Föreskrifter utan kapitel öppnas direkt i läsvyn: beteckning, senaste ändring och länk till myndighetens original.
   function fsSource(meta,data){
@@ -529,11 +529,14 @@
     const imgW=k=>Math.max(...body.map(r=>{const m=/@(\d+)\]/.exec(r.cells[k]||'');return m?Number(m[1]):0;}));
     const kinds=[...Array(n).keys()].map(k=>onlyImg(k)?'img':'txt'),txt=kinds.filter(k=>k==='txt').length;
     const cols=kinds.map((kind,k)=>kind==='img'?'<col style="width:'+Math.min(140,imgW(k)+18)+'px">':'<col'+(n>1&&txt>1&&k===0?' style="width:'+(n>3?24:32)+'%"':'')+'>').join('');
+    // Breda tabeller med text rullas i sidled; rena siffertabeller får plats ändå.
+    const longest=Math.max(0,...body.map(r=>Math.max(0,...r.cells.map(c=>c.replace(/\[bild:[^\]]*\]/g,'').length))));
+    const wide=n>3&&(n>5||longest>12);
     const tr=rows.map(r=>'<tr>'+r.cells.map(c=>{
       const span=/\s*\{(\d)\}$/.exec(c);if(span)c=c.slice(0,span.index);
       return (r.head?'<th':'<td')+(span?' colspan="'+span[1]+'"':'')+'>'+(r.head?linkify(c,meta.sfs,ch.number):fsCell(c,meta,ch))+(r.head?'</th>':'</td>');
     }).join('')+'</tr>');
-    return '<div class="fs-table-wrap"><table class="fs-table'+(n>3?' fs-wide':'')+'"><colgroup>'+cols+'</colgroup><tbody>'+tr.join('')+'</tbody></table></div>';
+    return '<div class="fs-table-wrap"><table class="fs-table'+(wide?' fs-wide" style="min-width:'+Math.max(560,n*112)+'px':'')+'"><colgroup>'+cols+'</colgroup><tbody>'+tr.join('')+'</tbody></table></div>';
   }
   function textHtml(text,meta,ch){
     const paragraphs=String(text||'').replace(/\r\n?/g,'\n').replace(/[ \t]+\n/g,'\n').split(/\n\s*\n+/).map(s=>s.trim()).filter(Boolean);
@@ -548,7 +551,7 @@
       // Tabeller och bilder i föreskrifter visas som i originalet. Se scripts/foreskrifter/README.md för formatet.
       if(isFs(meta.sfs)&&p.charAt(0)==='|')return fsTable(p,meta,ch);
       const fig=isFs(meta.sfs)&&/^\[bild:([^\]@]+)(?:@(\d+))?\]$/.exec(p);
-      if(fig)return '<figure class="fs-figure">'+fsImg(fig[1],fig[2])+'</figure>';
+      if(fig)return '<figure class="fs-figure"><a href="data/foreskrifter/'+attr(fig[1])+'" target="_blank" rel="noopener" aria-label="Öppna bilden i full storlek">'+fsImg(fig[1],fig[2])+'</a></figure>';
       const dash=isFs(meta.sfs)&&/^(–|-|•|[a-zåäö]\))\s+([\s\S]*)$/.exec(p);
       if(dash)return '<div class="legal-item"><span class="legal-item-number">'+html(dash[1])+'</span>'+
         '<div class="legal-item-body">'+linkify(dash[2],meta.sfs,ch.number).replace(/\n/g,'<br>')+'</div></div>';
@@ -997,7 +1000,7 @@
       'Texten kan ligga efter eller innehålla fel. Kontrollera alltid mot <b>Svensk författningssamling</b> innan du använder den rättsligt.</div>'+
       '<div class="section-title">Var texten kommer ifrån</div><p class="small">Lagtexten hämtas från riksdagen.se via deras öppna data och kontrolleras automatiskt den 1 varje månad.'+
       (checked?' Senaste kontroll: '+html(checked)+'.':'')+' Varje lag visas i den lydelse riksdagen.se anger ("Ändrad t.o.m. SFS …"), och vid varje import jämförs texten ord för ord med riksdagen.se så att inget faller bort.</p>'+
-      '<p class="small">Polismyndighetens föreskrifter och allmänna råd (PMFS, RPSFS och FAP) och Åklagarmyndighetens (ÅFS) är omvandlade till text från myndigheternas egna PDF-filer'+(state.fsChecked?', senast hämtade '+html(lawModel.formatDate(state.fsChecked)):'')+'. De uppdateras inte automatiskt. Tabeller, bilder och bilagor kan vara förenklade; originalet nås under Officiell källa i varje föreskrift.</p>'+
+      '<p class="small">Polismyndighetens föreskrifter och allmänna råd (PMFS, RPSFS och FAP) och Åklagarmyndighetens (ÅFS) är omvandlade till text från myndigheternas egna PDF-filer'+(state.fsChecked?', senast hämtade '+html(lawModel.formatDate(state.fsChecked)):'')+'. De uppdateras inte automatiskt. Tabeller och bilder visas som i originalet, som också nås under Officiell källa i varje föreskrift.</p>'+
       '<div class="section-title">Rubriker och kopplingar</div><p class="small muted">En del rubriker, förkortningar och kopplingar mellan lagar och förordningar är tillagda för att göra det lättare att hitta. De är inte en del av lagtexten.</p>'+
       '<div class="section-title">Det du sparar</div><p class="small muted">Favoriter, understrykningar och anteckningar sparas bara i din telefon. Appen har inga konton och ingen spårning.</p>'+
       '<div class="section-title">Kontakt</div><p class="small">Hittar du ett fel eller har en idé? Skriv till <a href="mailto:'+CONTACT+'">'+CONTACT+'</a>, eller välj <b>Rapportera fel i texten</b> i menyn vid en paragraf.</p>'+

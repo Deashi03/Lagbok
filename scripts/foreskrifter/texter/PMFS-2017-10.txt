@@ -1943,6 +1943,8 @@ Batonger som uppfyller kraven i avsnitt 1 och 2 får bäras av väktare som geno
 
 Väktare får när han eller hon utför bevakning endast bära och använda gummibatong med egenskaper enligt följande. Färg: svart Format:
 
+[bild:pmfs-2017-10/p74.webp@360]
+
 Material:
 
 1. Gummi – homogent utan blåsor för handtaget: svart yt- eller genomfärgat naturgummi hårdhetsgrad 70–75 grader IRH för övrigt: svart naturgummi, hårdhetsgrad ca 60 grader IRH.
@@ -2736,6 +2738,8 @@ Anteckna i förekommande fall beträffande bevakning med hund;
 – hund, registreringsnummer, prövad och godkänd, datum.
 
 @appendix Bilaga 16 – Funktionsbeteckning för väktare
+[bild:pmfs-2017-10/p103.webp@269]
+
 Funktionsbeteckning
 
 1. Funktionsbeteckningens bottenplatta ska vara 90 millimeter lång och 30 millimeter hög.

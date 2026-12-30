@@ -246,3 +246,10 @@ Läsaren har en enda innehållsknapp, utan föregående/nästa länkar eller ver
 ## Version 1.8.1
 - **Tydligare tabeller i föreskrifterna:** tabeller som är omskrivna till text visar nu varje rads namn i fetstil med en avdelare, och underposter (t.ex. Byxa m/07, SPT) och stycken i cellerna står för sig i stället för att flyta ihop. Gäller bl.a. polisens uniformer, ordningsvakter, skyddsvakter och bevakningsföretag. I källtexterna märks radnamn med `▪` och underposter med `▫`.
 - Ny version och serviceworker-cache.
+
+## Version 1.9.0
+- **Tabeller och bilder som i originalet:** föreskrifternas tabeller visas nu som riktiga tabeller med samma kolumner och rubriker som i myndighetens PDF, och bilderna står på sin plats i tabellen eller texten. Gäller bl.a. polisens uniformer och gradbeteckningar, ordningsvakter, skyddsvakter, väktare, gränsövergångsställen, skjutbanor, motorsport på bana och sjöfartsskydd. Breda tabeller rullas i sidled, och en bild kan öppnas i full storlek.
+- **Blanketter och bildbilagor** som tidigare bara hade en hänvisning till originalet visas nu som bild (RPSFS 1999:4 och RPSFS 2000:59).
+- **Rättat innehåll:** bilagan till PMFS 2025:9 (säkerhetsbestämmelser för skjutbanor) och bilagan till RPSFS 2009:9 (uppbromsningssträckor) saknades som läsbar text och är nu inlagda. Begreppstabellen i 6 § PMFS 2016:10 hade tappat sin första kolumn.
+- Bilderna ligger i `data/foreskrifter/` (cirka 2 MB) och sparas för offlineläsning när de har visats. Formatet beskrivs i `scripts/foreskrifter/README.md`.
+- Ny version och serviceworker-cache.

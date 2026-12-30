@@ -245,31 +245,19 @@ Beräknad tidsåtgång för vidareutbildning: 4 dagar
 @appendix Bilaga 3
 Tjänstetecken för parkeringsvakter
 
-▪ Emblem, broderat
+|! Typ | Placering |
+| Emblem, broderat ¶ Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara broderat i gult silke på en platta av svart kläde. | På kavaj och kappa. Fastsytt på vänster sida i brösthöjd. |
+| Emblem, vävt ¶ Samma som broderat emblem men vävt i gult och svart bomullsgarn. | På skjorta och skyddsbeklädnad. Fastsytt på vänster sida i brösthöjd. |
+| Emblem, dekal ¶ Samma som broderat emblem men utfört som dekal med screentryck i gul och svart färg. | På regnkappa. Fastsvetsat på bröstets vänstra sida i bröstfickshöjd. |
 
-Typ: Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara broderat i gult silke på en platta av svart kläde.
-
-Placering: På kavaj och kappa. Fastsytt på vänster sida i brösthöjd.
-
-▪ Emblem, vävt
-
-Typ: Samma som broderat emblem men vävt i gult och svart bomullsgarn.
-
-Placering: På skjorta och skyddsbeklädnad. Fastsytt på vänster sida i brösthöjd.
-
-▪ Emblem, dekal
-
-Typ: Samma som broderat emblem men utfört som dekal med screentryck i gul och svart färg.
-
-Placering: På regnkappa. Fastsvetsat på bröstets vänstra sida i bröstfickshöjd.
+[bild:rpsfs-2002-01/b10-1.webp@275]
 
 @appendix Bilaga 4
 Tjänstetecken för väktare hos ett auktoriserat bevakningsföretag som förordnats som parkeringsvakt
 
-▪ Emblem, metall
+|! Typ | Placering |
+| Emblem, metall ¶ Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara utfört i metall på svart botten med gul text och bård samt försedd med fästanordning. | Emblemet skall bäras synligt på väster sida i brösthöjd. |
 
-Typ: Emblemet består av symbol (enligt bild) och texten PARKERINGSVAKT. Emblemet skall vara utfört i metall på svart botten med gul text och bård samt försedd med fästanordning.
-
-Placering: Emblemet skall bäras synligt på väster sida i brösthöjd.
+[bild:rpsfs-2002-01/b11-1.webp@242]
 
 @signature På Rikspolisstyrelsens vägnar / STEN HECKSCHER / Ken Petersson / (Polishögskolan)

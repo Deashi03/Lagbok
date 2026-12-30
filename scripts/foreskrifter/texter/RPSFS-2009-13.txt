@@ -826,23 +826,15 @@ Med delad förvaring förstås i dessa föreskrifter att vapnets huvuddel, vital
 
 Med en för vapnets funktion vital del förstås sådan del till vapnet som krävs för att vapnet ska fungera. Vitala delar är för:
 
-Vapen ¦ Vitala delar
-
-Kul- och hagelgevär med slut- ¦ Slutstycke och pipa stycke
-
-Vapen av bryttyp (exempelvis hagelgevär) ¦ Kolv, baskyl och pipor. Om vapnet har blindavfyrats utgör framstock eller underbeslag vital vapendel om det inte är fråga om vapen med yttre hanar
-
-Automatkarbin (Ak4, Ak5) ¦ Underbeslag och slutstycke
-
-Automatgevär (Ag M/42) ¦ Bakstycke och kåpa med framföringsfjäder
-
-Kulsprutegevär/kulspruta ¦ Underbeslag, pipa och slutstycke
-
-Kulsprutepistol ¦ Slutstycke och pipa
-
-Revolver ¦ Trumma
-
-Pistol ¦ Slutstycke, mantel och pipa
+|! Vapen | Vitala delar |
+| Kul- och hagelgevär med slutstycke | Slutstycke och pipa |
+| Vapen av bryttyp (exempelvis hagelgevär) | Kolv, baskyl och pipor. Om vapnet har blindavfyrats utgör framstock eller underbeslag vital vapendel om det inte är fråga om vapen med yttre hanar |
+| Automatkarbin (Ak4, Ak5) | Underbeslag och slutstycke |
+| Automatgevär (Ag M/42) | Bakstycke och kåpa med framföringsfjäder |
+| Kulsprutegevär/kulspruta | Underbeslag, pipa och slutstycke |
+| Kulsprutepistol | Slutstycke och pipa |
+| Revolver | Trumma |
+| Pistol | Slutstycke, mantel och pipa |
 
 # Förvaring under transport i övrigt   <<B12.5>>
 
@@ -1002,16 +994,9 @@ Krav på skjutskicklighet
 
 Följande krav på skjutskicklighet gäller för tillstånd till innehav av vapen för målskjutning. Gäller olika krav på skjutskicklighet för olika ålderskategorier (t.ex. veteranklass eller motsvarande) tillämpas dessa.
 
-▪ Enhandsvapen med undantag av kolsyre-, luft- eller fjädervapen.
-
-Krav: International Practical Shooting Confederation Sveriges silvermärke, Svenska Pistolskytteförbundets pistolskyttemärke i guld, Svenska Svartkruts Skytte Federationens pistolskyttemärke i guld eller Svenska Skyttesportförbundets silvermärke för internationell sportpistol, grovpistol eller fripistol eller bevis om att han eller hon uppfyller motsvarande krav.
-
-▪ Enhands halvautomatiskt kolsyre-, luft- eller fjädervapen som inte är effektbegränsat.
-
-Krav: Samma krav som ovan eller Svenska Skyttesportförbundets silvermärke för luftpistol, påbyggnadsmärke.
-
-▪ Kulsprutepistol eller annat helautomatiskt vapen.
-
-Krav: Uppfyllt kraven för innehav av automatvapenskyttemärket i guld under tre år.
+|! Vapentyp | Krav |
+| Enhandsvapen med undantag av kolsyre-, luft- eller fjädervapen. | International Practical Shooting Confederation Sveriges silvermärke, Svenska Pistolskytteförbundets pistolskyttemärke i guld, Svenska Svartkruts Skytte Federationens pistolskyttemärke i guld eller Svenska Skyttesportförbundets silvermärke för internationell sportpistol, grovpistol eller fripistol eller bevis om att han eller hon uppfyller motsvarande krav. |
+| Enhands halvautomatiskt kolsyre-, luft- eller fjädervapen som inte är effektbegränsat. | Samma krav som ovan eller Svenska Skyttesportförbundets silvermärke för luftpistol, påbyggnadsmärke. |
+| Kulsprutepistol eller annat helautomatiskt vapen. | Uppfyllt kraven för innehav av automatvapenskyttemärket i guld under tre år. |
 
 @signature På Rikspolisstyrelsens vägnar / BENGT SVENSON / Carina Vangstad / (Rättsavdelningen)
