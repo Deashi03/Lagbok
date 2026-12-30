@@ -235,3 +235,10 @@ Läsaren har en enda innehållsknapp, utan föregående/nästa länkar eller ver
 - **Rättad tolkning av källan:** korta författningar delas inte längre vid en rad som råkar börja med ett paragrafnummer, paragrafer och rubriker som saknar ankare i källan (t.ex. 1 kap. 4 § vapenlagen) visas för sig, och författningar som ännu inte trätt i kraft visas som kommande. "Ny beteckning" räknas som att den gamla paragrafen upphör.
 - **Lydelse vid datum** använder datumen i källan när en ersatt lydelse sparas, inte importdagen. Ändringar som bara beror på tolkningen loggas inte som lagändringar.
 - **Granskningen** godtar det som har löpt ut sedan senaste importen, så att den inte blir röd bara för att ett datum passerar.
+
+## Version 1.8.0
+- **Polisens och åklagarnas föreskrifter som text:** alla gällande föreskrifter och allmänna råd från Polismyndigheten (PMFS, RPSFS, FAP) och Åklagarmyndigheten (ÅFS) finns nu i lagboken som vanlig text, 100 stycken, med kapitel, paragrafer, sökning, sparade markeringar och länkade hänvisningar som för övriga författningar. De ligger i två nya avdelningar och nås också från Polisens FAP under Om Lagboken. Snabbkoder som `FAP 104-4`, `PMFS 2016:6` och `ÅFS 2005:9` öppnar texten direkt.
+- **Allmänna råd** visas i en egen ruta under den paragraf de hör till.
+- **Tidigare PDF-visning av FAP är borttagen.** Gamla länkar till `#/fap/…` leder till texten. Varje föreskrift har en länk till originalet hos myndigheten.
+- Texterna är omvandlade från myndigheternas PDF-filer och granskade. Tabeller är omskrivna till löpande text, och bilder och blanketter återges inte. Källtexterna ligger i `scripts/foreskrifter/texter/` och beskrivs i `scripts/foreskrifter/README.md`. Föreskrifterna uppdateras inte automatiskt.
+- Ny version och serviceworker-cache så att befintliga installationer får uppdateringen.
