@@ -16,3 +16,5 @@ Originalförfattningar: https://svenskforfattningssamling.se/ (sök respektive S
 
 ## Kvar
 Detta är en partiell avstämning, inte ett intyg för alla författningar från 2026-08-01. Inventering av tidigare importerad framtidslista, samtliga beslut, övergångsregler och korslänkar återstår. Verifiera särskilt framtida odaterade ikraftträdanden, beroenden i Brottskatalogen och fullständig Desktop-synk. Kör repoernas fullständiga verifiering och dokumentera resultat/commit innan publicering. Nästa körning ska återuppta detta arbete (inte flytta kontrollstarten). Inget kontroll-/uppdateringsdatum ska flyttas och ingen backup tas bort förrän användaren godkänt fullständigt resultat.
+
+Den importerade PR #22 ändrade även catalog.generated; återställt i käll- och indexkatalog, eftersom fältet faktiskt visas som Senaste kontroll. Förändrade enskilda lagtexter och sökindex bibehålls. Full CI med den nya committen måste verifieras.
