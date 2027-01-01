@@ -1,22 +1,45 @@
 # Granskning av lagtexten
 
-Datum: 2026-12-30. 5164 författningar.
+Datum: 2027-01-01. 5148 författningar.
 
 ## Siffror
 
-- författningar: 5164
-- förordningar med lag: 1902
+- författningar: 5148
+- förordningar med lag: 1898
 - länkade hänvisningar %: 98.0
-- kommande upphävande: 19
-- paragraf som ännu inte trätt i kraft: 2380
-- tidigare lydelse utan datum (visas som tidigare): 46
+- kommande upphävande: 3
+- paragraf som ännu inte trätt i kraft: 657
+- tidigare lydelse utan datum (visas som tidigare): 51
 - träder i kraft när regeringen bestämmer: 379
-- upphävd paragraf (visas förminskad): 3597
-- utgången lydelse sparad (visas inte): 2
+- upphävd paragraf (visas förminskad): 3595
+- upphört sedan senaste importen: 60
+- utgången lydelse sparad (visas inte): 1297
 
 ## Upplysningar (inte fel)
 
-### upphävd paragraf (visas förminskad) (3597)
+### utgången lydelse sparad (visas inte) (1297)
+- 1974:152 2:7
+- 1974:152 2:12
+- 1974:152 2:13
+- 1974:152 2:24
+- 1974:152 2:25
+- 1974:152 4:1
+- 1974:152 13:6
+- 1974:152 15:2
+- 1974:152 15:3
+- 1974:152 15:6
+- 1949:105 2:14
+- 1949:105 7:6
+- 2014:801 7:8
+- 2014:801 9:13
+- 2014:801 9:15
+- 2014:801 12:8
+- 2014:801 13:4
+- 2014:801 13:11
+- 2014:801 13:13.11.1
+- 2014:801 13:13.11.2
+
+### upphävd paragraf (visas förminskad) (3595)
 - 1949:105 4:7
 - 2014:801 13:19
 - 1991:1559 3:6 a
@@ -38,10 +61,11 @@ Datum: 2026-12-30. 5164 författningar.
 - 1949:381 5:2
 - 1949:381 5:3
 
-### tidigare lydelse utan datum (visas som tidigare) (46)
+### tidigare lydelse utan datum (visas som tidigare) (51)
 - 2014:801 13:7
 - 1949:381 19:3
 - 1998:899 0:24 a
+- 2012:259 11:13
 - 2013:319 0:7
 - 2014:509 0:20
 - 1962:700 34:11
@@ -58,17 +82,33 @@ Datum: 2026-12-30. 5164 författningar.
 - 2000:192 4:9 a
 - 1996:1006 0:4
 - 2004:46 10:11
-- 1995:1554 4:16
 
-### paragraf som ännu inte trätt i kraft (2380)
-- 2014:801 13:11 a
-- 2014:801 13:13.11 a.1
+### upphört sedan senaste importen (60)
+- 2014:801 13:13.11.1
+- 2014:801 13:13.11.2
+- 2005:1095 0:14
+- 2020:614 3:17
+- 2020:614 9:7
+- 1996:271 0:32
+- 2013:390 0:16
+- 2009:400 24:8 a
+- 2023:457 2:1
+- 2023:457 2:2
+- 2023:457 4:2
+- 2016:1108 3:15
+- 2016:1108 3:17
+- 2023:456 0:2
+- 1992:318 0:5
+- 1992:318 0:9
+- 1992:318 0:12
+- 1976:1046 0:3
+- 2023:463 0:6
+- 2023:463 0:9
+
+### paragraf som ännu inte trätt i kraft (657)
 - 2014:801 13:25
 - 2009:1514 0:1
-- 1949:381 2:10
 - 1949:381 11:12 b
-- 2026:1703 0:1
-- 2026:1703 0:2
 - 2026:667 3:7
 - 2026:667 3:9
 - 2026:667 4:1
@@ -81,6 +121,11 @@ Datum: 2026-12-30. 5164 författningar.
 - 2026:667 4:8
 - 2026:667 5:1
 - 2026:667 5:2
+- 2026:667 5:3
+- 2026:667 5:4
+- 2026:667 5:5
+- 2026:667 5:6
+- 2026:667 5:7
 
 ### träder i kraft när regeringen bestämmer (379)
 - 2009:1514 0:1
@@ -104,27 +149,7 @@ Datum: 2026-12-30. 5164 författningar.
 - 1962:700 26:4 c
 - 1962:700 26:4 d
 
-### kommande upphävande (19)
+### kommande upphävande (3)
 - 1998:603 2030-07-01
 - 2010:1390 2027-04-01
 - ÅFS 2005:9 2027-02-01
-- 2023:454 2027-01-01
-- 2021:400 2027-01-01
-- 2023:462 2027-01-01
-- 1992:18 2027-01-01
-- 1990:52 2027-01-01
-- 2020:126 2027-01-01
-- 2020:1003 2027-01-01
-- 2020:193 2027-01-01
-- 2023:233 2027-01-01
-- 2023:66 2027-01-01
-- 2015:213 2027-01-01
-- 2006:544 2027-01-01
-- 2006:637 2027-01-01
-- 2017:153 2027-01-01
-- 2016:1048 2027-01-01
-- 2010:186 2027-01-01
-
-### utgången lydelse sparad (visas inte) (2)
-- 2016:1283 0:3
-- 2016:1283 0:7
