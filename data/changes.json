@@ -6307,16 +6307,15 @@
 "name": "Brottsbalken",
 "new": false,
 "amendedBy": "2026:1605",
-"added": [
-[
-"32",
-"1 a"
-]
-],
+"added": [],
 "changed": [
 [
 "32",
 "1"
+],
+[
+"32",
+"1 a"
 ]
 ],
 "removed": []
@@ -7060,6 +7059,29 @@
 ]
 ],
 "changed": [],
+"removed": []
+},
+{
+"date": "2027-01-01",
+"sfs": "1962:700",
+"name": "Brottsbalken",
+"new": false,
+"amendedBy": "2026:1640",
+"added": [],
+"changed": [
+[
+"32",
+"1"
+],
+[
+"32",
+"1 a"
+],
+[
+"32",
+"4"
+]
+],
 "removed": []
 }
 ]
